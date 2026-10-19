@@ -119,3 +119,19 @@ class TestRequirement9LongDelimiter:
     def test_three_dashes(self):
         """A multi-character delimiter that looks like minus signs."""
         assert add("//[---]\n1---2---3") == 6
+
+
+class TestRequirement10MultipleDelimiters:
+    """Requirement 10: several bracketed delimiters can be declared."""
+
+    def test_two_single_character_delimiters(self):
+        """One-character delimiters."""
+        assert add("//[*][%]\n1*2%3") == 6
+
+    def test_two_long_delimiters(self):
+        """Multi-character delimiters."""
+        assert add("//[**][%%]\n1**2%%3") == 6
+
+    def test_delimiter_that_contains_another(self):
+        """The longer "**" must win over "*", or "1**2" splits into "1", "", "2"."""
+        assert add("//[*][**]\n1**2*3") == 6
