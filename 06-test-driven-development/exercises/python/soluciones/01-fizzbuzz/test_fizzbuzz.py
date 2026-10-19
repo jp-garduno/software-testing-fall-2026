@@ -33,3 +33,19 @@ class TestRule2Buzz:
     def test_returns_buzz_for_one_hundred(self):
         """100 is the largest multiple of 5 in the 1-100 range."""
         assert fizzbuzz(100) == "Buzz"
+
+
+class TestRule3FizzBuzz:
+    """Rule 3: if the number is divisible by both 3 and 5, return "FizzBuzz"."""
+
+    def test_returns_fizzbuzz_for_fifteen(self):
+        """15 is the smallest multiple of both 3 and 5."""
+        assert fizzbuzz(15) == "FizzBuzz"
+
+    def test_returns_fizzbuzz_for_thirty(self):
+        """30 is another multiple of 15."""
+        assert fizzbuzz(30) == "FizzBuzz"
+
+    def test_returns_fizzbuzz_for_ninety(self):
+        """90 is the largest multiple of 15 in the 1-100 range."""
+        assert fizzbuzz(90) == "FizzBuzz"
