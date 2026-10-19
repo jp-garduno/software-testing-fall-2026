@@ -49,3 +49,23 @@ class TestRule3FizzBuzz:
     def test_returns_fizzbuzz_for_ninety(self):
         """90 is the largest multiple of 15 in the 1-100 range."""
         assert fizzbuzz(90) == "FizzBuzz"
+
+
+class TestRule4Number:
+    """Rule 4: otherwise, return the number as a string."""
+
+    def test_returns_one_as_string(self):
+        """1 is the first number in the range."""
+        assert fizzbuzz(1) == "1"
+
+    def test_returns_two_as_string(self):
+        """2 is not a multiple of 3 or 5."""
+        assert fizzbuzz(2) == "2"
+
+    def test_returns_ninety_eight_as_string(self):
+        """98 is the largest non-multiple in the 1-100 range."""
+        assert fizzbuzz(98) == "98"
+
+    def test_returns_a_string_not_an_int(self):
+        """The result is the text "7", not the integer 7."""
+        assert isinstance(fizzbuzz(7), str)
