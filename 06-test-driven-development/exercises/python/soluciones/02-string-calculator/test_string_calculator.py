@@ -52,3 +52,15 @@ class TestRequirement4UnknownAmount:
     def test_five_numbers(self):
         """A longer list."""
         assert add("1,2,3,4,5") == 15
+
+
+class TestRequirement5NewlineDelimiter:
+    """Requirement 5: a newline also separates numbers."""
+
+    def test_newline_mixed_with_comma(self):
+        """Newline and comma in the same input."""
+        assert add("1\n2,3") == 6
+
+    def test_only_newlines(self):
+        """Newline alone as the separator."""
+        assert add("1\n2\n3") == 6
