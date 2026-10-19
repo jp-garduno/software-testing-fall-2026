@@ -28,3 +28,15 @@ class TestRequirement2SingleNumber:
     def test_multi_digit_number(self):
         """A number with more than one digit is still one number."""
         assert add("42") == 42
+
+
+class TestRequirement3TwoNumbers:
+    """Requirement 3: two numbers separated by a comma are added."""
+
+    def test_one_and_two(self):
+        """The smallest pair."""
+        assert add("1,2") == 3
+
+    def test_five_and_ten(self):
+        """A pair with a two-digit number."""
+        assert add("5,10") == 15
