@@ -5,4 +5,4 @@ def add(numbers):
     """Return the sum of the numbers in the string."""
     if numbers == "":
         return 0
-    return None
+    return int(numbers)
