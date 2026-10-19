@@ -64,3 +64,19 @@ class TestRequirement5NewlineDelimiter:
     def test_only_newlines(self):
         """Newline alone as the separator."""
         assert add("1\n2\n3") == 6
+
+
+class TestRequirement6CustomDelimiter:
+    """Requirement 6: "//[delimiter]\\n[numbers]" sets a custom delimiter."""
+
+    def test_semicolon(self):
+        """The example from the kata."""
+        assert add("//;\n1;2") == 3
+
+    def test_pipe(self):
+        """A delimiter that is special in regular expressions."""
+        assert add("//|\n1|2|3") == 6
+
+    def test_asterisk(self):
+        """Another regex metacharacter."""
+        assert add("//*\n1*2*3") == 6
