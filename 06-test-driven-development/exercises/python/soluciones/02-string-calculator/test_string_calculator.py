@@ -107,3 +107,15 @@ class TestRequirement8IgnoreAboveThousand:
     def test_1000_is_still_added(self):
         """The limit itself counts; only numbers above it are dropped."""
         assert add("1000,1001,2") == 1002
+
+
+class TestRequirement9LongDelimiter:
+    """Requirement 9: a delimiter in brackets can be any length."""
+
+    def test_three_asterisks(self):
+        """A multi-character delimiter made of regex metacharacters."""
+        assert add("//[***]\n1***2***3") == 6
+
+    def test_three_dashes(self):
+        """A multi-character delimiter that looks like minus signs."""
+        assert add("//[---]\n1---2---3") == 6
