@@ -15,4 +15,4 @@ def add(numbers):
         raise ValueError(
             "negatives not allowed: " + ", ".join(str(value) for value in negatives)
         )
-    return sum(values)
+    return sum(value for value in values if value <= 1000)
