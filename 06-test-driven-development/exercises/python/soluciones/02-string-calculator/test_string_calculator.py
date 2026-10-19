@@ -3,6 +3,7 @@
 # Tests are grouped by requirement, and some requirements need a single case.
 # pylint: disable=too-few-public-methods
 
+import pytest
 from string_calculator import add
 
 
@@ -80,3 +81,17 @@ class TestRequirement6CustomDelimiter:
     def test_asterisk(self):
         """Another regex metacharacter."""
         assert add("//*\n1*2*3") == 6
+
+
+class TestRequirement7Negatives:
+    """Requirement 7: negative numbers raise an exception that lists them."""
+
+    def test_single_negative_is_reported(self):
+        """One negative among positives."""
+        with pytest.raises(ValueError, match="^negatives not allowed: -1$"):
+            add("-1,2")
+
+    def test_all_negatives_are_reported(self):
+        """Every negative is listed, in order, not just the first one."""
+        with pytest.raises(ValueError, match="^negatives not allowed: -2, -3$"):
+            add("1,-2,-3")
