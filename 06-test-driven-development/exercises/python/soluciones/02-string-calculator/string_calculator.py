@@ -9,4 +9,10 @@ def add(numbers):
         delimiter, numbers = numbers[2:].split("\n", 1)
         numbers = numbers.replace(delimiter, ",")
     numbers = numbers.replace("\n", ",")
-    return sum(int(part) for part in numbers.split(","))
+    values = [int(part) for part in numbers.split(",")]
+    negatives = [value for value in values if value < 0]
+    if negatives:
+        raise ValueError(
+            "negatives not allowed: " + ", ".join(str(value) for value in negatives)
+        )
+    return sum(values)
