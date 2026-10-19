@@ -7,6 +7,8 @@ def add(numbers):
         return 0
     if numbers.startswith("//"):
         delimiter, numbers = numbers[2:].split("\n", 1)
+        if delimiter.startswith("[") and delimiter.endswith("]"):
+            delimiter = delimiter[1:-1]
         numbers = numbers.replace(delimiter, ",")
     numbers = numbers.replace("\n", ",")
     values = [int(part) for part in numbers.split(",")]
