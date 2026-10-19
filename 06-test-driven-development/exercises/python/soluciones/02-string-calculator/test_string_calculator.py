@@ -12,3 +12,19 @@ class TestRequirement1EmptyString:
     def test_empty_string_returns_zero(self):
         """Nothing to add means a sum of 0."""
         assert add("") == 0
+
+
+class TestRequirement2SingleNumber:
+    """Requirement 2: a single number returns that number."""
+
+    def test_one_returns_one(self):
+        """The smallest positive number."""
+        assert add("1") == 1
+
+    def test_five_returns_five(self):
+        """Another single digit."""
+        assert add("5") == 5
+
+    def test_multi_digit_number(self):
+        """A number with more than one digit is still one number."""
+        assert add("42") == 42
