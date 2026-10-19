@@ -5,4 +5,5 @@ def add(numbers):
     """Return the sum of the numbers in the string."""
     if numbers == "":
         return 0
+    numbers = numbers.replace("\n", ",")
     return sum(int(part) for part in numbers.split(","))
