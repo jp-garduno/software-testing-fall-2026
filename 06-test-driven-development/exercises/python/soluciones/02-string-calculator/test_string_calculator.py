@@ -40,3 +40,15 @@ class TestRequirement3TwoNumbers:
     def test_five_and_ten(self):
         """A pair with a two-digit number."""
         assert add("5,10") == 15
+
+
+class TestRequirement4UnknownAmount:
+    """Requirement 4: any amount of comma-separated numbers is added."""
+
+    def test_three_numbers(self):
+        """One more than a pair."""
+        assert add("1,2,3") == 6
+
+    def test_five_numbers(self):
+        """A longer list."""
+        assert add("1,2,3,4,5") == 15
