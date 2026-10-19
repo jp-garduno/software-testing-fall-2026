@@ -95,3 +95,15 @@ class TestRequirement7Negatives:
         """Every negative is listed, in order, not just the first one."""
         with pytest.raises(ValueError, match="^negatives not allowed: -2, -3$"):
             add("1,-2,-3")
+
+
+class TestRequirement8IgnoreAboveThousand:
+    """Requirement 8: numbers greater than 1000 are ignored."""
+
+    def test_1001_is_ignored(self):
+        """Just above the limit."""
+        assert add("2,1001") == 2
+
+    def test_1000_is_still_added(self):
+        """The limit itself counts; only numbers above it are dropped."""
+        assert add("1000,1001,2") == 1002
