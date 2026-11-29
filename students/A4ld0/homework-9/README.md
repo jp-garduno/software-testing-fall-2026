@@ -17,7 +17,7 @@ Los reportes de [carga](results/load_test_report/index.html), [estrés](results/
 
 Se necesita el repositorio completo, Node.js 24, Java 17 y Apache JMeter 5.6.3. La API importa `orderCalculator.js` de la tarea 7 presente en el repositorio. No se necesitan paquetes de npm ni plugins de JMeter. La distribución de JMeter y la configuración del dashboard están documentadas por Apache. [Descarga de Apache JMeter](https://jmeter.apache.org/download_jmeter.cgi) · [Dashboard de JMeter](https://jmeter.apache.org/usermanual/generating-dashboard.html)
 
-Desde `students/A4ld0/homework-09`, en PowerShell:
+Desde `students/A4ld0/homework-9`, en PowerShell:
 
 ```powershell
 $env:JMETER_HOME = 'C:\Tools\apache-jmeter-5.6.3' # Ajusta la ruta a tu instalación.
