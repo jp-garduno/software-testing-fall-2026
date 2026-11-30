@@ -1,0 +1,3 @@
+# JMeter dashboards need these bundled assets; the repository ignores dist/.
+!results/**/dist/
+!results/**/dist/**
