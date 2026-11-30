@@ -39,8 +39,8 @@ homework-9/
 │   ├── hw9.properties            result-file columns and dashboard settings (-q)
 │   └── data/posts.csv            200 rows of test data (CSV Data Set Config)
 ├── results/
-│   ├── {load,stress,spike}_test_results.jtl     raw samples (CSV)
-│   ├── {load,stress,spike}_test_report/         JMeter HTML dashboards (open index.html)
+│   ├── {load,stress,spike}_test_results.jtl     raw samples (CSV) - local only, not committed
+│   ├── {load,stress,spike}_test_report/         JMeter HTML dashboards - local only, not committed
 │   ├── {load,stress,spike}_client_metrics.csv   load generator CPU / memory every 2 s
 │   ├── environment.txt                          machine, Java, JMeter and network details
 │   └── summary/                                 tables and JSON written by analyze_results.py
@@ -223,9 +223,9 @@ The job:
 
 - **Responsible testing:** JSONPlaceholder is a free shared service. The loads stay at 300 concurrent users or less
   and 7 minutes per test or less, with cool-downs. Every request carries a `User-Agent` that names this course.
-- **Large file:** `results/stress_test_results.jtl` is 5.3 MB, above the repository's `check-added-large-files` pre-commit
-  limit (1,000 KB). It is the raw data the assignment asks for, so commit it with that one hook skipped. In PowerShell:
-  `$env:SKIP='check-added-large-files'; git commit ...`. Every other file is under 1 MB.
+- **Not committed:** the raw `.jtl` files and the HTML dashboards (about 200,000 generated lines) stay on the test
+  machine; `.gitignore` keeps them out. `results/summary/` (tables and JSON) and `screenshots/` (charts and dashboard
+  captures), generated from them, are committed. A new run with `scripts/run-tests.ps1` recreates both locally.
 - **Dashboard percentiles:** by default the HTML dashboard computes percentiles over only the last 20,000 samples
   (`jmeter.reportgenerator.statistic_window`). `hw9.properties` raises that window to 200,000. The stress dashboard (60,889
   samples) was regenerated from its `.jtl` with the new setting, so its numbers match RESULTS.md.

@@ -2,6 +2,8 @@
 results/ci/
 __pycache__/
 
-# The HTML dashboards need their bundled CSS and JavaScript, which JMeter puts in
-# dist/ folders, and the repository's root .gitignore ignores every dist/ folder.
-!results/*_report/**/dist/
+# Raw results and HTML dashboards: about 200,000 generated lines, kept on the
+# test machine only. The summaries in results/summary/ and the images in
+# screenshots/ are generated from them and are committed.
+results/*.jtl
+results/*_test_report/

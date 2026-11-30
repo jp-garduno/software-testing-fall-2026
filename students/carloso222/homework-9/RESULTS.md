@@ -14,11 +14,17 @@ The target was `https://jsonplaceholder.typicode.com`. The command was:
 powershell -ExecutionPolicy Bypass -File .\scripts\run-tests.ps1 -Test all -JMeterHome C:\...\apache-jmeter-5.6.3
 ```
 
-| Test   | Raw results                                                          | HTML dashboard                                                         | Summary tables                                                           |
-| ------ | -------------------------------------------------------------------- | ---------------------------------------------------------------------- | ------------------------------------------------------------------------ |
-| Load   | [`results/load_test_results.jtl`](results/load_test_results.jtl)     | [`results/load_test_report/index.html`](results/load_test_report/)     | [`results/summary/load_summary.md`](results/summary/load_summary.md)     |
-| Stress | [`results/stress_test_results.jtl`](results/stress_test_results.jtl) | [`results/stress_test_report/index.html`](results/stress_test_report/) | [`results/summary/stress_summary.md`](results/summary/stress_summary.md) |
-| Spike  | [`results/spike_test_results.jtl`](results/spike_test_results.jtl)   | [`results/spike_test_report/index.html`](results/spike_test_report/)   | [`results/summary/spike_summary.md`](results/summary/spike_summary.md)   |
+| Test   | Raw results (local)               | HTML dashboard (local)                  | Summary tables                                                           |
+| ------ | --------------------------------- | --------------------------------------- | ------------------------------------------------------------------------ |
+| Load   | `results/load_test_results.jtl`   | `results/load_test_report/index.html`   | [`results/summary/load_summary.md`](results/summary/load_summary.md)     |
+| Stress | `results/stress_test_results.jtl` | `results/stress_test_report/index.html` | [`results/summary/stress_summary.md`](results/summary/stress_summary.md) |
+| Spike  | `results/spike_test_results.jtl`  | `results/spike_test_report/index.html`  | [`results/summary/spike_summary.md`](results/summary/spike_summary.md)   |
+
+The raw `.jtl` files (82,425 lines) and the HTML dashboards (381 generated files, 117,000 lines) are kept on the test
+machine and are not committed, to keep the repository small. Everything in this document, `results/summary/` and
+`screenshots/` was generated from them: the tables by `scripts/analyze_results.py`, the dashboard images by
+`scripts/capture_report_screenshots.py`. The load generator metrics (`results/*_client_metrics.csv`) and
+`results/environment.txt` are committed.
 
 How to read the numbers:
 
