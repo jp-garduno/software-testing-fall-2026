@@ -13,6 +13,18 @@ servicio público y poder medir el servidor; la prueba de carga también se corr
 | [ANALYSIS_REPORT.md](ANALYSIS_REPORT.md) | Parte 4: análisis, cuellos de botella y recomendaciones |
 | [PERFORMANCE_REPORT.md](PERFORMANCE_REPORT.md) | Parte 5: reporte final |
 
+## Resultados (30 nov 2026)
+
+| Prueba | Peticiones | p95 | Errores | Resultado |
+| --- | ---: | ---: | ---: | --- |
+| Load – 100 usuarios, 5 min | 8,300 | 59 ms | 0 % | ✅ Cumple todos los objetivos (28 req/s, sin cola) |
+| Stress – 50 → 350 usuarios | 71,373 | 1,079 ms | 2.2 % HTTP (503) + violaciones de SLA | Pico de 285 req/s con 150 usuarios; SLA roto con 200; **quiebre con 300**; se detuvo solo |
+| Spike – 50 + 400 usuarios | 13,304 | 1,029 ms | 5.5 % HTTP en total | Sin caídas; **recuperación en 2 s** |
+| Load vs JSONPlaceholder – 20 usuarios | 633 | 184 ms | 0.16 % | La red real triplica el p95 (59 → 184 ms) |
+
+**Cuello de botella**: el pool de 8 conexiones a la BD (la Ley de Little predice ~250–330 req/s), no el CPU.
+Detalles en [RESULTS.md](RESULTS.md), [ANALYSIS_REPORT.md](ANALYSIS_REPORT.md) y [PERFORMANCE_REPORT.md](PERFORMANCE_REPORT.md).
+
 ## Estructura
 
 ```
