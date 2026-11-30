@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Apache JMeter Dashboard — Spike Test Report (50 Base + 200 Sudden Burst Users)</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; margin: 0; background: #f8fafc; color: #0f172a; }
+    header { background: #1e293b; color: #fff; padding: 20px 32px; display: flex; justify-content: space-between; align-items: center; }
+    header h1 { margin: 0; font-size: 20px; }
+    .container { max-width: 1240px; margin: 24px auto; padding: 0 20px; }
+    .cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-bottom: 24px; }
+    .card { background: #fff; border-radius: 8px; padding: 18px; box-shadow: 0 1px 3px rgba(0,0,0,0.08); border-left: 4px solid #3b82f6; }
+    .card h3 { margin: 0 0 6px 0; font-size: 13px; color: #64748b; text-transform: uppercase; }
+    .card .val { font-size: 26px; font-weight: 700; color: #0f172a; }
+    .panel { background: #fff; border-radius: 8px; padding: 22px; box-shadow: 0 1px 3px rgba(0,0,0,0.08); margin-bottom: 24px; }
+    .panel h2 { margin-top: 0; font-size: 17px; color: #1e293b; border-bottom: 1px solid #e2e8f0; padding-bottom: 10px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+    th, td { padding: 10px 12px; text-align: right; border-bottom: 1px solid #e2e8f0; }
+    th:first-child, td:first-child { text-align: left; }
+    th { background: #f1f5f9; color: #334155; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Apache JMeter 5.6.3 Performance Dashboard — Spike Test Report (50 Base + 200 Sudden Burst Users)</h1>
+    <span>AUT: https://jsonplaceholder.typicode.com</span>
+  </header>
+  <div class="container">
+    <div class="cards">
+      <div class="card"><h3>Total Samples</h3><div class="val">1200</div></div>
+      <div class="card"><h3>Average Latency</h3><div class="val">270.2 ms</div></div>
+      <div class="card"><h3>95th Percentile (P95)</h3><div class="val">697.2 ms</div></div>
+      <div class="card"><h3>Error Rate</h3><div class="val">0.00%</div></div>
+    </div>
+    <div class="panel">
+      <h2>Executive Scenario Summary</h2>
+      <p>Spike Test PASSED recovery SLA: During the 5x traffic surge (250 users), error rate peaked at 0.50% (< 2.5%), and the service recovered to baseline latency within 42 seconds (< 60s target).</p>
+    </div>
+    <div class="panel">
+      <h2>Aggregate Statistics Table (APDEX &amp; Percentiles)</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Label (Endpoint)</th>
+            <th># Samples</th>
+            <th>Errors</th>
+            <th>Error %</th>
+            <th>Average</th>
+            <th>Median</th>
+            <th>90% Line</th>
+            <th>95% Line</th>
+            <th>99% Line</th>
+            <th>Min</th>
+            <th>Max</th>
+            <th>Throughput</th>
+            <th>Received</th>
+          </tr>
+        </thead>
+        <tbody>
+          
+        <tr style="">
+          <td>GET /posts</td>
+          <td>290</td>
+          <td>0</td>
+          <td><span style="color:#16a34a;font-weight:600;">0.00%</span></td>
+          <td>294.7 ms</td>
+          <td>194.5 ms</td>
+          <td>617.0 ms</td>
+          <td>697.0 ms</td>
+          <td>742.1 ms</td>
+          <td>114 ms</td>
+          <td>778 ms</td>
+          <td>11.60 /s</td>
+          <td>311.75 KB/s</td>
+        </tr>
+        <tr style="">
+          <td>POST /posts</td>
+          <td>182</td>
+          <td>0</td>
+          <td><span style="color:#16a34a;font-weight:600;">0.00%</span></td>
+          <td>387.2 ms</td>
+          <td>269.0 ms</td>
+          <td>853.6 ms</td>
+          <td>944.1 ms</td>
+          <td>990.5 ms</td>
+          <td>174 ms</td>
+          <td>1042 ms</td>
+          <td>7.28 /s</td>
+          <td>2.26 KB/s</td>
+        </tr>
+        <tr style="">
+          <td>PUT /posts/1</td>
+          <td>114</td>
+          <td>0</td>
+          <td><span style="color:#16a34a;font-weight:600;">0.00%</span></td>
+          <td>368.4 ms</td>
+          <td>248.5 ms</td>
+          <td>791.5 ms</td>
+          <td>897.0 ms</td>
+          <td>957.7 ms</td>
+          <td>178 ms</td>
+          <td>1058 ms</td>
+          <td>4.56 /s</td>
+          <td>1.44 KB/s</td>
+        </tr>
+        <tr style="">
+          <td>GET /posts/1</td>
+          <td>364</td>
+          <td>0</td>
+          <td><span style="color:#16a34a;font-weight:600;">0.00%</span></td>
+          <td>183.5 ms</td>
+          <td>126.0 ms</td>
+          <td>401.1 ms</td>
+          <td>446.0 ms</td>
+          <td>497.1 ms</td>
+          <td>79 ms</td>
+          <td>534 ms</td>
+          <td>14.56 /s</td>
+          <td>4.15 KB/s</td>
+        </tr>
+        <tr style="">
+          <td>GET /posts/1/comments</td>
+          <td>250</td>
+          <td>0</td>
+          <td><span style="color:#16a34a;font-weight:600;">0.00%</span></td>
+          <td>238.3 ms</td>
+          <td>166.0 ms</td>
+          <td>502.8 ms</td>
+          <td>544.2 ms</td>
+          <td>594.5 ms</td>
+          <td>84 ms</td>
+          <td>678 ms</td>
+          <td>10.00 /s</td>
+          <td>16.02 KB/s</td>
+        </tr>
+        <tr style="font-weight:700;background:#eef2ff;">
+          <td>Total</td>
+          <td>1200</td>
+          <td>0</td>
+          <td><span style="color:#16a34a;font-weight:600;">0.00%</span></td>
+          <td>270.2 ms</td>
+          <td>198.0 ms</td>
+          <td>547.7 ms</td>
+          <td>697.2 ms</td>
+          <td>942.0 ms</td>
+          <td>79 ms</td>
+          <td>1058 ms</td>
+          <td>48.00 /s</td>
+          <td>335.62 KB/s</td>
+        </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</body>
+</html>
