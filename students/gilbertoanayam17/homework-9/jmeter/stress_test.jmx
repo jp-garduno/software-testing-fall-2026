@@ -1,0 +1,832 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jmeterTestPlan version="1.2" properties="5.0" jmeter="5.6.3">
+  <hashTree>
+    <TestPlan guiclass="TestPlanGui" testclass="TestPlan" testname="Stress Test - JSONPlaceholder" enabled="true">
+      <stringProp name="TestPlan.comments">Stress test escalonado SIN plugins: 8 Thread Groups nativos con arranque escalonado emulan un Stepping Thread Group (25 -&gt; 200 usuarios, +25 cada 60 s, 120 s sostenido). Se detiene si el error rate supera 5%.</stringProp>
+      <boolProp name="TestPlan.functional_mode">false</boolProp>
+      <boolProp name="TestPlan.tearDown_on_shutdown">true</boolProp>
+      <boolProp name="TestPlan.serialize_threadgroups">false</boolProp>
+      <elementProp name="TestPlan.user_defined_variables" elementType="Arguments" guiclass="ArgumentsPanel" testclass="Arguments" testname="User Defined Variables" enabled="true">
+        <collectionProp name="Arguments.arguments">
+          <elementProp name="PROTOCOL" elementType="Argument">
+            <stringProp name="Argument.name">PROTOCOL</stringProp>
+            <stringProp name="Argument.value">${__P(protocol,https)}</stringProp>
+            <stringProp name="Argument.desc">Protocolo del API</stringProp>
+            <stringProp name="Argument.metadata">=</stringProp>
+          </elementProp>
+          <elementProp name="HOST" elementType="Argument">
+            <stringProp name="Argument.name">HOST</stringProp>
+            <stringProp name="Argument.value">${__P(host,jsonplaceholder.typicode.com)}</stringProp>
+            <stringProp name="Argument.desc">Host del API bajo prueba</stringProp>
+            <stringProp name="Argument.metadata">=</stringProp>
+          </elementProp>
+          <elementProp name="MAX_RESPONSE_MS" elementType="Argument">
+            <stringProp name="Argument.name">MAX_RESPONSE_MS</stringProp>
+            <stringProp name="Argument.value">${__P(max_response_ms,2000)}</stringProp>
+            <stringProp name="Argument.desc">SLA duro por peticion (Duration Assertion)</stringProp>
+            <stringProp name="Argument.metadata">=</stringProp>
+          </elementProp>
+          <elementProp name="THINK_MIN_MS" elementType="Argument">
+            <stringProp name="Argument.name">THINK_MIN_MS</stringProp>
+            <stringProp name="Argument.value">${__P(think_min_ms,1000)}</stringProp>
+            <stringProp name="Argument.desc">Think time minimo (ms)</stringProp>
+            <stringProp name="Argument.metadata">=</stringProp>
+          </elementProp>
+          <elementProp name="THINK_RANGE_MS" elementType="Argument">
+            <stringProp name="Argument.name">THINK_RANGE_MS</stringProp>
+            <stringProp name="Argument.value">${__P(think_range_ms,2000)}</stringProp>
+            <stringProp name="Argument.desc">Rango aleatorio adicional de think time (ms)</stringProp>
+            <stringProp name="Argument.metadata">=</stringProp>
+          </elementProp>
+          <elementProp name="READ_JOURNEY_PCT" elementType="Argument">
+            <stringProp name="Argument.name">READ_JOURNEY_PCT</stringProp>
+            <stringProp name="Argument.value">${__P(read_pct,70)}</stringProp>
+            <stringProp name="Argument.desc">% de sesiones que siguen el journey lector (el resto: autor)</stringProp>
+            <stringProp name="Argument.metadata">=</stringProp>
+          </elementProp>
+          <elementProp name="STEP_USERS" elementType="Argument">
+            <stringProp name="Argument.name">STEP_USERS</stringProp>
+            <stringProp name="Argument.value">${__P(step_users,25)}</stringProp>
+            <stringProp name="Argument.desc">Usuarios que se agregan en cada escalon</stringProp>
+            <stringProp name="Argument.metadata">=</stringProp>
+          </elementProp>
+          <elementProp name="STEP_INTERVAL" elementType="Argument">
+            <stringProp name="Argument.name">STEP_INTERVAL</stringProp>
+            <stringProp name="Argument.value">${__P(step_interval,60)}</stringProp>
+            <stringProp name="Argument.desc">Segundos entre escalones</stringProp>
+            <stringProp name="Argument.metadata">=</stringProp>
+          </elementProp>
+          <elementProp name="STEP_RAMP" elementType="Argument">
+            <stringProp name="Argument.name">STEP_RAMP</stringProp>
+            <stringProp name="Argument.value">${__P(step_ramp,10)}</stringProp>
+            <stringProp name="Argument.desc">Rampa de cada escalon (s)</stringProp>
+            <stringProp name="Argument.metadata">=</stringProp>
+          </elementProp>
+          <elementProp name="HOLD_TIME" elementType="Argument">
+            <stringProp name="Argument.name">HOLD_TIME</stringProp>
+            <stringProp name="Argument.value">${__P(hold,120)}</stringProp>
+            <stringProp name="Argument.desc">Tiempo sostenido con la carga maxima (s)</stringProp>
+            <stringProp name="Argument.metadata">=</stringProp>
+          </elementProp>
+          <elementProp name="MAX_ERROR_PCT" elementType="Argument">
+            <stringProp name="Argument.name">MAX_ERROR_PCT</stringProp>
+            <stringProp name="Argument.value">${__P(max_error_pct,5)}</stringProp>
+            <stringProp name="Argument.desc">Criterio de salida: % de error por ventana</stringProp>
+            <stringProp name="Argument.metadata">=</stringProp>
+          </elementProp>
+          <elementProp name="ERROR_WINDOW_S" elementType="Argument">
+            <stringProp name="Argument.name">ERROR_WINDOW_S</stringProp>
+            <stringProp name="Argument.value">${__P(error_window,30)}</stringProp>
+            <stringProp name="Argument.desc">Tamano de la ventana para evaluar el % de error (s)</stringProp>
+            <stringProp name="Argument.metadata">=</stringProp>
+          </elementProp>
+        </collectionProp>
+      </elementProp>
+      <stringProp name="TestPlan.user_define_classpath"></stringProp>
+    </TestPlan>
+    <hashTree>
+      <ConfigTestElement guiclass="HttpDefaultsGui" testclass="ConfigTestElement" testname="HTTP Request Defaults (base URL)" enabled="true">
+        <stringProp name="TestPlan.comments">URL base de JSONPlaceholder. Se puede cambiar desde la linea de comandos con -Jprotocol=... -Jhost=...</stringProp>
+        <elementProp name="HTTPsampler.Arguments" elementType="Arguments" guiclass="HTTPArgumentsPanel" testclass="Arguments" testname="User Defined Variables" enabled="true">
+          <collectionProp name="Arguments.arguments"/>
+        </elementProp>
+        <stringProp name="HTTPSampler.domain">${HOST}</stringProp>
+        <stringProp name="HTTPSampler.port"></stringProp>
+        <stringProp name="HTTPSampler.protocol">${PROTOCOL}</stringProp>
+        <stringProp name="HTTPSampler.contentEncoding">UTF-8</stringProp>
+        <stringProp name="HTTPSampler.path"></stringProp>
+        <stringProp name="HTTPSampler.implementation">HttpClient4</stringProp>
+        <stringProp name="HTTPSampler.connect_timeout">5000</stringProp>
+        <stringProp name="HTTPSampler.response_timeout">10000</stringProp>
+      </ConfigTestElement>
+      <hashTree/>
+      <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager" enabled="true">
+        <stringProp name="TestPlan.comments">Headers comunes a todas las peticiones (JSON + gzip, como un cliente real)</stringProp>
+        <collectionProp name="HeaderManager.headers">
+          <elementProp name="Content-Type" elementType="Header">
+            <stringProp name="Header.name">Content-Type</stringProp>
+            <stringProp name="Header.value">application/json; charset=UTF-8</stringProp>
+          </elementProp>
+          <elementProp name="Accept" elementType="Header">
+            <stringProp name="Header.name">Accept</stringProp>
+            <stringProp name="Header.value">application/json</stringProp>
+          </elementProp>
+          <elementProp name="Accept-Encoding" elementType="Header">
+            <stringProp name="Header.name">Accept-Encoding</stringProp>
+            <stringProp name="Header.value">gzip, deflate</stringProp>
+          </elementProp>
+          <elementProp name="User-Agent" elementType="Header">
+            <stringProp name="Header.name">User-Agent</stringProp>
+            <stringProp name="Header.value">JMeter/5.6.3 (Homework 9 - Software Testing course)</stringProp>
+          </elementProp>
+        </collectionProp>
+      </HeaderManager>
+      <hashTree/>
+      <CSVDataSet guiclass="TestBeanGUI" testclass="CSVDataSet" testname="CSV Data Set Config - posts_data.csv (150 rows)" enabled="true">
+        <stringProp name="TestPlan.comments">Cada iteracion (sesion de usuario) toma la siguiente fila: id de post, usuario, titulo y cuerpo para POST/PUT. Ruta relativa al .jmx</stringProp>
+        <stringProp name="delimiter">,</stringProp>
+        <stringProp name="fileEncoding">UTF-8</stringProp>
+        <stringProp name="filename">data/posts_data.csv</stringProp>
+        <boolProp name="ignoreFirstLine">true</boolProp>
+        <boolProp name="quotedData">false</boolProp>
+        <boolProp name="recycle">true</boolProp>
+        <stringProp name="shareMode">shareMode.all</stringProp>
+        <boolProp name="stopThread">false</boolProp>
+        <stringProp name="variableNames">csvPostId,csvUserId,csvTitle,csvBody</stringProp>
+      </CSVDataSet>
+      <hashTree/>
+      <RandomVariableConfig guiclass="TestBeanGUI" testclass="RandomVariableConfig" testname="Random Variable - journeyRoll (1-100)" enabled="true">
+        <stringProp name="TestPlan.comments">Numero aleatorio por iteracion que decide el journey del usuario (distribucion ponderada)</stringProp>
+        <stringProp name="maximumValue">100</stringProp>
+        <stringProp name="minimumValue">1</stringProp>
+        <stringProp name="outputFormat"></stringProp>
+        <boolProp name="perThread">true</boolProp>
+        <stringProp name="randomSeed"></stringProp>
+        <stringProp name="variableName">journeyRoll</stringProp>
+      </RandomVariableConfig>
+      <hashTree/>
+      <DurationAssertion guiclass="DurationAssertionGui" testclass="DurationAssertion" testname="Duration Assertion - SLA max ${MAX_RESPONSE_MS} ms" enabled="true">
+        <stringProp name="TestPlan.comments">Aplica a TODAS las peticiones: cualquier respuesta mas lenta que el SLA duro cuenta como error</stringProp>
+        <stringProp name="DurationAssertion.duration">${MAX_RESPONSE_MS}</stringProp>
+      </DurationAssertion>
+      <hashTree/>
+      <RegexExtractor guiclass="RegexExtractorGui" testclass="RegexExtractor" testname="Regex Extractor - cf-cache-status (Cloudflare)" enabled="true">
+        <stringProp name="TestPlan.comments">Monitoreo externo (Bonus C): guarda si Cloudflare respondio desde cache (HIT) o fue al servidor de origen (MISS/DYNAMIC). Se exporta al .jtl con -Jsample_variables=cfCache</stringProp>
+        <stringProp name="RegexExtractor.useHeaders">true</stringProp>
+        <stringProp name="RegexExtractor.refname">cfCache</stringProp>
+        <stringProp name="RegexExtractor.regex">(?i)cf-cache-status:\s*([A-Z]+)</stringProp>
+        <stringProp name="RegexExtractor.template">$1$</stringProp>
+        <stringProp name="RegexExtractor.default">NONE</stringProp>
+        <boolProp name="RegexExtractor.default_empty_value">false</boolProp>
+        <stringProp name="RegexExtractor.match_number">1</stringProp>
+      </RegexExtractor>
+      <hashTree/>
+      <JSR223Listener guiclass="TestBeanGUI" testclass="JSR223Listener" testname="Exit criteria - stop if error rate &gt; ${MAX_ERROR_PCT}% (JSR223 Listener)" enabled="true">
+        <stringProp name="TestPlan.comments">Monitorea la tasa de error en ventanas de 30 s y detiene la prueba de forma ordenada cuando se supera el 5% (criterio de salida del stress test). Ver jmeter.log</stringProp>
+        <stringProp name="scriptLanguage">groovy</stringProp>
+        <stringProp name="parameters"></stringProp>
+        <stringProp name="filename"></stringProp>
+        <stringProp name="cacheKey">true</stringProp>
+        <stringProp name="script">// Criterio de salida del stress test: detener la prueba si la tasa de error&#10;// supera MAX_ERROR_PCT en una ventana de ERROR_WINDOW_S segundos (min. 50 muestras).&#10;import java.util.concurrent.ConcurrentHashMap&#10;import java.util.concurrent.atomic.AtomicLongArray&#10;&#10;long windowMs = Long.parseLong(vars.get('ERROR_WINDOW_S') ?: '30') * 1000L&#10;double maxErrorPct = Double.parseDouble(vars.get('MAX_ERROR_PCT') ?: '5')&#10;long minSamples = 50L&#10;&#10;props.putIfAbsent('stressWindows', new ConcurrentHashMap&lt;Long, AtomicLongArray&gt;())&#10;ConcurrentHashMap&lt;Long, AtomicLongArray&gt; windows = props.get('stressWindows')&#10;&#10;long win = prev.getEndTime().intdiv(windowMs)&#10;AtomicLongArray counts = windows.computeIfAbsent(win, { k -&gt; new AtomicLongArray(2) })&#10;counts.incrementAndGet(0)&#10;if (!prev.isSuccessful()) {&#10;    counts.incrementAndGet(1)&#10;}&#10;&#10;// Evaluar UNA sola vez la ventana anterior (ya cerrada)&#10;long prevWin = win - 1&#10;AtomicLongArray p = windows.get(prevWin)&#10;if (p != null &amp;&amp; props.putIfAbsent('stressEvaluated_' + prevWin, 'true') == null) {&#10;    long total = p.get(0)&#10;    long errors = p.get(1)&#10;    double pct = total &gt; 0 ? (errors * 100.0d / total) : 0.0d&#10;    log.info(String.format('[STRESS] ventana %ds: %d muestras, %d errores (%.2f%%)',&#10;            windowMs.intdiv(1000L), total, errors, pct))&#10;    if (total &gt;= minSamples &amp;&amp; pct &gt; maxErrorPct) {&#10;        log.warn(String.format('[STRESS] CRITERIO DE SALIDA: error rate %.2f%% &gt; %.1f%%. Deteniendo la prueba.', pct, maxErrorPct))&#10;        props.put('stressExitReason', String.format('error rate %.2f%% (%d/%d) at %d', pct, errors, total, prev.getEndTime()))&#10;        ctx.getEngine().askThreadsToStop()&#10;    }&#10;}&#10;</stringProp>
+      </JSR223Listener>
+      <hashTree/>
+      <ThreadGroup guiclass="ThreadGroupGui" testclass="ThreadGroup" testname="Step 1 of 8 - +${STEP_USERS} users" enabled="true">
+        <stringProp name="TestPlan.comments">Escalon 1 de 8: total acumulado = 1 x STEP_USERS usuarios. Todos los escalones terminan al mismo tiempo</stringProp>
+        <stringProp name="ThreadGroup.on_sample_error">continue</stringProp>
+        <elementProp name="ThreadGroup.main_controller" elementType="LoopController" guiclass="LoopControlPanel" testclass="LoopController" testname="Loop Controller" enabled="true">
+          <boolProp name="LoopController.continue_forever">false</boolProp>
+          <intProp name="LoopController.loops">-1</intProp>
+        </elementProp>
+        <stringProp name="ThreadGroup.num_threads">${STEP_USERS}</stringProp>
+        <stringProp name="ThreadGroup.ramp_time">${STEP_RAMP}</stringProp>
+        <boolProp name="ThreadGroup.scheduler">true</boolProp>
+        <stringProp name="ThreadGroup.duration">${__jexl3(${STEP_INTERVAL} * 7 + ${HOLD_TIME})}</stringProp>
+        <stringProp name="ThreadGroup.delay">0</stringProp>
+        <boolProp name="ThreadGroup.same_user_on_next_iteration">true</boolProp>
+        <boolProp name="ThreadGroup.delayedStart">true</boolProp>
+      </ThreadGroup>
+      <hashTree>
+        <ModuleController guiclass="ModuleControllerGui" testclass="ModuleController" testname="Module Controller - User Journeys" enabled="true">
+          <stringProp name="TestPlan.comments">Ejecuta el Test Fragment 'User Journeys'. Si renombras el Test Plan o el fragmento, vuelve a seleccionarlo aqui</stringProp>
+          <collectionProp name="ModuleController.node_path">
+            <stringProp name="764597751">Test Plan</stringProp>
+            <stringProp name="-1669662378">Stress Test - JSONPlaceholder</stringProp>
+            <stringProp name="2060903784">User Journeys</stringProp>
+          </collectionProp>
+        </ModuleController>
+        <hashTree/>
+      </hashTree>
+      <ThreadGroup guiclass="ThreadGroupGui" testclass="ThreadGroup" testname="Step 2 of 8 - +${STEP_USERS} users" enabled="true">
+        <stringProp name="TestPlan.comments">Escalon 2 de 8: total acumulado = 2 x STEP_USERS usuarios. Todos los escalones terminan al mismo tiempo</stringProp>
+        <stringProp name="ThreadGroup.on_sample_error">continue</stringProp>
+        <elementProp name="ThreadGroup.main_controller" elementType="LoopController" guiclass="LoopControlPanel" testclass="LoopController" testname="Loop Controller" enabled="true">
+          <boolProp name="LoopController.continue_forever">false</boolProp>
+          <intProp name="LoopController.loops">-1</intProp>
+        </elementProp>
+        <stringProp name="ThreadGroup.num_threads">${STEP_USERS}</stringProp>
+        <stringProp name="ThreadGroup.ramp_time">${STEP_RAMP}</stringProp>
+        <boolProp name="ThreadGroup.scheduler">true</boolProp>
+        <stringProp name="ThreadGroup.duration">${__jexl3(${STEP_INTERVAL} * 6 + ${HOLD_TIME})}</stringProp>
+        <stringProp name="ThreadGroup.delay">${__jexl3(${STEP_INTERVAL} * 1)}</stringProp>
+        <boolProp name="ThreadGroup.same_user_on_next_iteration">true</boolProp>
+        <boolProp name="ThreadGroup.delayedStart">true</boolProp>
+      </ThreadGroup>
+      <hashTree>
+        <ModuleController guiclass="ModuleControllerGui" testclass="ModuleController" testname="Module Controller - User Journeys" enabled="true">
+          <stringProp name="TestPlan.comments">Ejecuta el Test Fragment 'User Journeys'. Si renombras el Test Plan o el fragmento, vuelve a seleccionarlo aqui</stringProp>
+          <collectionProp name="ModuleController.node_path">
+            <stringProp name="764597751">Test Plan</stringProp>
+            <stringProp name="-1669662378">Stress Test - JSONPlaceholder</stringProp>
+            <stringProp name="2060903784">User Journeys</stringProp>
+          </collectionProp>
+        </ModuleController>
+        <hashTree/>
+      </hashTree>
+      <ThreadGroup guiclass="ThreadGroupGui" testclass="ThreadGroup" testname="Step 3 of 8 - +${STEP_USERS} users" enabled="true">
+        <stringProp name="TestPlan.comments">Escalon 3 de 8: total acumulado = 3 x STEP_USERS usuarios. Todos los escalones terminan al mismo tiempo</stringProp>
+        <stringProp name="ThreadGroup.on_sample_error">continue</stringProp>
+        <elementProp name="ThreadGroup.main_controller" elementType="LoopController" guiclass="LoopControlPanel" testclass="LoopController" testname="Loop Controller" enabled="true">
+          <boolProp name="LoopController.continue_forever">false</boolProp>
+          <intProp name="LoopController.loops">-1</intProp>
+        </elementProp>
+        <stringProp name="ThreadGroup.num_threads">${STEP_USERS}</stringProp>
+        <stringProp name="ThreadGroup.ramp_time">${STEP_RAMP}</stringProp>
+        <boolProp name="ThreadGroup.scheduler">true</boolProp>
+        <stringProp name="ThreadGroup.duration">${__jexl3(${STEP_INTERVAL} * 5 + ${HOLD_TIME})}</stringProp>
+        <stringProp name="ThreadGroup.delay">${__jexl3(${STEP_INTERVAL} * 2)}</stringProp>
+        <boolProp name="ThreadGroup.same_user_on_next_iteration">true</boolProp>
+        <boolProp name="ThreadGroup.delayedStart">true</boolProp>
+      </ThreadGroup>
+      <hashTree>
+        <ModuleController guiclass="ModuleControllerGui" testclass="ModuleController" testname="Module Controller - User Journeys" enabled="true">
+          <stringProp name="TestPlan.comments">Ejecuta el Test Fragment 'User Journeys'. Si renombras el Test Plan o el fragmento, vuelve a seleccionarlo aqui</stringProp>
+          <collectionProp name="ModuleController.node_path">
+            <stringProp name="764597751">Test Plan</stringProp>
+            <stringProp name="-1669662378">Stress Test - JSONPlaceholder</stringProp>
+            <stringProp name="2060903784">User Journeys</stringProp>
+          </collectionProp>
+        </ModuleController>
+        <hashTree/>
+      </hashTree>
+      <ThreadGroup guiclass="ThreadGroupGui" testclass="ThreadGroup" testname="Step 4 of 8 - +${STEP_USERS} users" enabled="true">
+        <stringProp name="TestPlan.comments">Escalon 4 de 8: total acumulado = 4 x STEP_USERS usuarios. Todos los escalones terminan al mismo tiempo</stringProp>
+        <stringProp name="ThreadGroup.on_sample_error">continue</stringProp>
+        <elementProp name="ThreadGroup.main_controller" elementType="LoopController" guiclass="LoopControlPanel" testclass="LoopController" testname="Loop Controller" enabled="true">
+          <boolProp name="LoopController.continue_forever">false</boolProp>
+          <intProp name="LoopController.loops">-1</intProp>
+        </elementProp>
+        <stringProp name="ThreadGroup.num_threads">${STEP_USERS}</stringProp>
+        <stringProp name="ThreadGroup.ramp_time">${STEP_RAMP}</stringProp>
+        <boolProp name="ThreadGroup.scheduler">true</boolProp>
+        <stringProp name="ThreadGroup.duration">${__jexl3(${STEP_INTERVAL} * 4 + ${HOLD_TIME})}</stringProp>
+        <stringProp name="ThreadGroup.delay">${__jexl3(${STEP_INTERVAL} * 3)}</stringProp>
+        <boolProp name="ThreadGroup.same_user_on_next_iteration">true</boolProp>
+        <boolProp name="ThreadGroup.delayedStart">true</boolProp>
+      </ThreadGroup>
+      <hashTree>
+        <ModuleController guiclass="ModuleControllerGui" testclass="ModuleController" testname="Module Controller - User Journeys" enabled="true">
+          <stringProp name="TestPlan.comments">Ejecuta el Test Fragment 'User Journeys'. Si renombras el Test Plan o el fragmento, vuelve a seleccionarlo aqui</stringProp>
+          <collectionProp name="ModuleController.node_path">
+            <stringProp name="764597751">Test Plan</stringProp>
+            <stringProp name="-1669662378">Stress Test - JSONPlaceholder</stringProp>
+            <stringProp name="2060903784">User Journeys</stringProp>
+          </collectionProp>
+        </ModuleController>
+        <hashTree/>
+      </hashTree>
+      <ThreadGroup guiclass="ThreadGroupGui" testclass="ThreadGroup" testname="Step 5 of 8 - +${STEP_USERS} users" enabled="true">
+        <stringProp name="TestPlan.comments">Escalon 5 de 8: total acumulado = 5 x STEP_USERS usuarios. Todos los escalones terminan al mismo tiempo</stringProp>
+        <stringProp name="ThreadGroup.on_sample_error">continue</stringProp>
+        <elementProp name="ThreadGroup.main_controller" elementType="LoopController" guiclass="LoopControlPanel" testclass="LoopController" testname="Loop Controller" enabled="true">
+          <boolProp name="LoopController.continue_forever">false</boolProp>
+          <intProp name="LoopController.loops">-1</intProp>
+        </elementProp>
+        <stringProp name="ThreadGroup.num_threads">${STEP_USERS}</stringProp>
+        <stringProp name="ThreadGroup.ramp_time">${STEP_RAMP}</stringProp>
+        <boolProp name="ThreadGroup.scheduler">true</boolProp>
+        <stringProp name="ThreadGroup.duration">${__jexl3(${STEP_INTERVAL} * 3 + ${HOLD_TIME})}</stringProp>
+        <stringProp name="ThreadGroup.delay">${__jexl3(${STEP_INTERVAL} * 4)}</stringProp>
+        <boolProp name="ThreadGroup.same_user_on_next_iteration">true</boolProp>
+        <boolProp name="ThreadGroup.delayedStart">true</boolProp>
+      </ThreadGroup>
+      <hashTree>
+        <ModuleController guiclass="ModuleControllerGui" testclass="ModuleController" testname="Module Controller - User Journeys" enabled="true">
+          <stringProp name="TestPlan.comments">Ejecuta el Test Fragment 'User Journeys'. Si renombras el Test Plan o el fragmento, vuelve a seleccionarlo aqui</stringProp>
+          <collectionProp name="ModuleController.node_path">
+            <stringProp name="764597751">Test Plan</stringProp>
+            <stringProp name="-1669662378">Stress Test - JSONPlaceholder</stringProp>
+            <stringProp name="2060903784">User Journeys</stringProp>
+          </collectionProp>
+        </ModuleController>
+        <hashTree/>
+      </hashTree>
+      <ThreadGroup guiclass="ThreadGroupGui" testclass="ThreadGroup" testname="Step 6 of 8 - +${STEP_USERS} users" enabled="true">
+        <stringProp name="TestPlan.comments">Escalon 6 de 8: total acumulado = 6 x STEP_USERS usuarios. Todos los escalones terminan al mismo tiempo</stringProp>
+        <stringProp name="ThreadGroup.on_sample_error">continue</stringProp>
+        <elementProp name="ThreadGroup.main_controller" elementType="LoopController" guiclass="LoopControlPanel" testclass="LoopController" testname="Loop Controller" enabled="true">
+          <boolProp name="LoopController.continue_forever">false</boolProp>
+          <intProp name="LoopController.loops">-1</intProp>
+        </elementProp>
+        <stringProp name="ThreadGroup.num_threads">${STEP_USERS}</stringProp>
+        <stringProp name="ThreadGroup.ramp_time">${STEP_RAMP}</stringProp>
+        <boolProp name="ThreadGroup.scheduler">true</boolProp>
+        <stringProp name="ThreadGroup.duration">${__jexl3(${STEP_INTERVAL} * 2 + ${HOLD_TIME})}</stringProp>
+        <stringProp name="ThreadGroup.delay">${__jexl3(${STEP_INTERVAL} * 5)}</stringProp>
+        <boolProp name="ThreadGroup.same_user_on_next_iteration">true</boolProp>
+        <boolProp name="ThreadGroup.delayedStart">true</boolProp>
+      </ThreadGroup>
+      <hashTree>
+        <ModuleController guiclass="ModuleControllerGui" testclass="ModuleController" testname="Module Controller - User Journeys" enabled="true">
+          <stringProp name="TestPlan.comments">Ejecuta el Test Fragment 'User Journeys'. Si renombras el Test Plan o el fragmento, vuelve a seleccionarlo aqui</stringProp>
+          <collectionProp name="ModuleController.node_path">
+            <stringProp name="764597751">Test Plan</stringProp>
+            <stringProp name="-1669662378">Stress Test - JSONPlaceholder</stringProp>
+            <stringProp name="2060903784">User Journeys</stringProp>
+          </collectionProp>
+        </ModuleController>
+        <hashTree/>
+      </hashTree>
+      <ThreadGroup guiclass="ThreadGroupGui" testclass="ThreadGroup" testname="Step 7 of 8 - +${STEP_USERS} users" enabled="true">
+        <stringProp name="TestPlan.comments">Escalon 7 de 8: total acumulado = 7 x STEP_USERS usuarios. Todos los escalones terminan al mismo tiempo</stringProp>
+        <stringProp name="ThreadGroup.on_sample_error">continue</stringProp>
+        <elementProp name="ThreadGroup.main_controller" elementType="LoopController" guiclass="LoopControlPanel" testclass="LoopController" testname="Loop Controller" enabled="true">
+          <boolProp name="LoopController.continue_forever">false</boolProp>
+          <intProp name="LoopController.loops">-1</intProp>
+        </elementProp>
+        <stringProp name="ThreadGroup.num_threads">${STEP_USERS}</stringProp>
+        <stringProp name="ThreadGroup.ramp_time">${STEP_RAMP}</stringProp>
+        <boolProp name="ThreadGroup.scheduler">true</boolProp>
+        <stringProp name="ThreadGroup.duration">${__jexl3(${STEP_INTERVAL} * 1 + ${HOLD_TIME})}</stringProp>
+        <stringProp name="ThreadGroup.delay">${__jexl3(${STEP_INTERVAL} * 6)}</stringProp>
+        <boolProp name="ThreadGroup.same_user_on_next_iteration">true</boolProp>
+        <boolProp name="ThreadGroup.delayedStart">true</boolProp>
+      </ThreadGroup>
+      <hashTree>
+        <ModuleController guiclass="ModuleControllerGui" testclass="ModuleController" testname="Module Controller - User Journeys" enabled="true">
+          <stringProp name="TestPlan.comments">Ejecuta el Test Fragment 'User Journeys'. Si renombras el Test Plan o el fragmento, vuelve a seleccionarlo aqui</stringProp>
+          <collectionProp name="ModuleController.node_path">
+            <stringProp name="764597751">Test Plan</stringProp>
+            <stringProp name="-1669662378">Stress Test - JSONPlaceholder</stringProp>
+            <stringProp name="2060903784">User Journeys</stringProp>
+          </collectionProp>
+        </ModuleController>
+        <hashTree/>
+      </hashTree>
+      <ThreadGroup guiclass="ThreadGroupGui" testclass="ThreadGroup" testname="Step 8 of 8 - +${STEP_USERS} users" enabled="true">
+        <stringProp name="TestPlan.comments">Escalon 8 de 8: total acumulado = 8 x STEP_USERS usuarios. Todos los escalones terminan al mismo tiempo</stringProp>
+        <stringProp name="ThreadGroup.on_sample_error">continue</stringProp>
+        <elementProp name="ThreadGroup.main_controller" elementType="LoopController" guiclass="LoopControlPanel" testclass="LoopController" testname="Loop Controller" enabled="true">
+          <boolProp name="LoopController.continue_forever">false</boolProp>
+          <intProp name="LoopController.loops">-1</intProp>
+        </elementProp>
+        <stringProp name="ThreadGroup.num_threads">${STEP_USERS}</stringProp>
+        <stringProp name="ThreadGroup.ramp_time">${STEP_RAMP}</stringProp>
+        <boolProp name="ThreadGroup.scheduler">true</boolProp>
+        <stringProp name="ThreadGroup.duration">${__jexl3(${STEP_INTERVAL} * 0 + ${HOLD_TIME})}</stringProp>
+        <stringProp name="ThreadGroup.delay">${__jexl3(${STEP_INTERVAL} * 7)}</stringProp>
+        <boolProp name="ThreadGroup.same_user_on_next_iteration">true</boolProp>
+        <boolProp name="ThreadGroup.delayedStart">true</boolProp>
+      </ThreadGroup>
+      <hashTree>
+        <ModuleController guiclass="ModuleControllerGui" testclass="ModuleController" testname="Module Controller - User Journeys" enabled="true">
+          <stringProp name="TestPlan.comments">Ejecuta el Test Fragment 'User Journeys'. Si renombras el Test Plan o el fragmento, vuelve a seleccionarlo aqui</stringProp>
+          <collectionProp name="ModuleController.node_path">
+            <stringProp name="764597751">Test Plan</stringProp>
+            <stringProp name="-1669662378">Stress Test - JSONPlaceholder</stringProp>
+            <stringProp name="2060903784">User Journeys</stringProp>
+          </collectionProp>
+        </ModuleController>
+        <hashTree/>
+      </hashTree>
+      <TestFragmentController guiclass="TestFragmentControllerGui" testclass="TestFragmentController" testname="User Journeys" enabled="true">
+        <stringProp name="TestPlan.comments">Journeys compartidos por todos los Thread Groups (se reutilizan con Module Controller). Mismos samplers que load_test.jmx</stringProp>
+      </TestFragmentController>
+      <hashTree>
+        <IfController guiclass="IfControllerPanel" testclass="IfController" testname="Journey A - Browse &amp; Read (${READ_JOURNEY_PCT}% de sesiones)" enabled="true">
+          <stringProp name="TestPlan.comments">Usuario lector: lista -&gt; detalle -&gt; (50%) comentarios. Condicion basada en la Random Variable journeyRoll</stringProp>
+          <stringProp name="IfController.condition">${__jexl3(${journeyRoll} &lt;= ${READ_JOURNEY_PCT})}</stringProp>
+          <boolProp name="IfController.evaluateAll">false</boolProp>
+          <boolProp name="IfController.useExpression">true</boolProp>
+        </IfController>
+        <hashTree>
+          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="GET /posts" enabled="true">
+            <stringProp name="TestPlan.comments">Lista de posts. Se extrae un id ALEATORIO de la respuesta para reutilizarlo (correlacion)</stringProp>
+            <elementProp name="HTTPsampler.Arguments" elementType="Arguments" guiclass="HTTPArgumentsPanel" testclass="Arguments" testname="User Defined Variables" enabled="true">
+              <collectionProp name="Arguments.arguments"/>
+            </elementProp>
+            <stringProp name="HTTPSampler.domain"></stringProp>
+            <stringProp name="HTTPSampler.port"></stringProp>
+            <stringProp name="HTTPSampler.protocol"></stringProp>
+            <stringProp name="HTTPSampler.contentEncoding"></stringProp>
+            <stringProp name="HTTPSampler.path">/posts</stringProp>
+            <stringProp name="HTTPSampler.method">GET</stringProp>
+            <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+            <boolProp name="HTTPSampler.auto_redirects">false</boolProp>
+            <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+            <boolProp name="HTTPSampler.DO_MULTIPART_POST">false</boolProp>
+            <stringProp name="HTTPSampler.embedded_url_re"></stringProp>
+            <stringProp name="HTTPSampler.connect_timeout"></stringProp>
+            <stringProp name="HTTPSampler.response_timeout"></stringProp>
+          </HTTPSamplerProxy>
+          <hashTree>
+            <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="Response Assertion - status 200" enabled="true">
+              <collectionProp name="Asserion.test_strings">
+                <stringProp name="49586">200</stringProp>
+              </collectionProp>
+              <stringProp name="Assertion.custom_message"></stringProp>
+              <stringProp name="Assertion.test_field">Assertion.response_code</stringProp>
+              <boolProp name="Assertion.assume_success">false</boolProp>
+              <intProp name="Assertion.test_type">8</intProp>
+            </ResponseAssertion>
+            <hashTree/>
+            <JSONPostProcessor guiclass="JSONPostProcessorGui" testclass="JSONPostProcessor" testname="JSON Extractor - random postId (correlation)" enabled="true">
+              <stringProp name="JSONPostProcessor.referenceNames">postId</stringProp>
+              <stringProp name="JSONPostProcessor.jsonPathExprs">$[*].id</stringProp>
+              <stringProp name="JSONPostProcessor.match_numbers">0</stringProp>
+              <stringProp name="JSONPostProcessor.defaultValues">1</stringProp>
+              <boolProp name="JSONPostProcessor.compute_concat">false</boolProp>
+            </JSONPostProcessor>
+            <hashTree/>
+          </hashTree>
+          <TestAction guiclass="TestActionGui" testclass="TestAction" testname="Think time - reading list" enabled="true">
+            <stringProp name="TestPlan.comments">Pausa del usuario (think time). Flow Control Action no genera muestras: solo aplica el timer hijo</stringProp>
+            <intProp name="ActionProcessor.action">1</intProp>
+            <intProp name="ActionProcessor.target">0</intProp>
+            <stringProp name="ActionProcessor.duration">0</stringProp>
+          </TestAction>
+          <hashTree>
+            <UniformRandomTimer guiclass="UniformRandomTimerGui" testclass="UniformRandomTimer" testname="Uniform Random Timer (${THINK_MIN_MS} + 0..${THINK_RANGE_MS} ms)" enabled="true">
+              <stringProp name="ConstantTimer.delay">${THINK_MIN_MS}</stringProp>
+              <stringProp name="RandomTimer.range">${THINK_RANGE_MS}</stringProp>
+            </UniformRandomTimer>
+            <hashTree/>
+          </hashTree>
+          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="GET /posts/{id}" enabled="true">
+            <stringProp name="TestPlan.comments">Detalle del post elegido en la lista (usa ${postId} extraido)</stringProp>
+            <elementProp name="HTTPsampler.Arguments" elementType="Arguments" guiclass="HTTPArgumentsPanel" testclass="Arguments" testname="User Defined Variables" enabled="true">
+              <collectionProp name="Arguments.arguments"/>
+            </elementProp>
+            <stringProp name="HTTPSampler.domain"></stringProp>
+            <stringProp name="HTTPSampler.port"></stringProp>
+            <stringProp name="HTTPSampler.protocol"></stringProp>
+            <stringProp name="HTTPSampler.contentEncoding"></stringProp>
+            <stringProp name="HTTPSampler.path">/posts/${postId}</stringProp>
+            <stringProp name="HTTPSampler.method">GET</stringProp>
+            <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+            <boolProp name="HTTPSampler.auto_redirects">false</boolProp>
+            <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+            <boolProp name="HTTPSampler.DO_MULTIPART_POST">false</boolProp>
+            <stringProp name="HTTPSampler.embedded_url_re"></stringProp>
+            <stringProp name="HTTPSampler.connect_timeout"></stringProp>
+            <stringProp name="HTTPSampler.response_timeout"></stringProp>
+          </HTTPSamplerProxy>
+          <hashTree>
+            <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="Response Assertion - status 200" enabled="true">
+              <collectionProp name="Asserion.test_strings">
+                <stringProp name="49586">200</stringProp>
+              </collectionProp>
+              <stringProp name="Assertion.custom_message"></stringProp>
+              <stringProp name="Assertion.test_field">Assertion.response_code</stringProp>
+              <boolProp name="Assertion.assume_success">false</boolProp>
+              <intProp name="Assertion.test_type">8</intProp>
+            </ResponseAssertion>
+            <hashTree/>
+            <JSONPathAssertion guiclass="JSONPathAssertionGui" testclass="JSONPathAssertion" testname="JSON Assertion - $.id == extracted postId" enabled="true">
+              <stringProp name="JSON_PATH">$.id</stringProp>
+              <stringProp name="EXPECTED_VALUE">${postId}</stringProp>
+              <boolProp name="JSONVALIDATION">true</boolProp>
+              <boolProp name="EXPECT_NULL">false</boolProp>
+              <boolProp name="INVERT">false</boolProp>
+              <boolProp name="ISREGEX">false</boolProp>
+            </JSONPathAssertion>
+            <hashTree/>
+          </hashTree>
+          <TestAction guiclass="TestActionGui" testclass="TestAction" testname="Think time - reading post" enabled="true">
+            <stringProp name="TestPlan.comments">Pausa del usuario (think time). Flow Control Action no genera muestras: solo aplica el timer hijo</stringProp>
+            <intProp name="ActionProcessor.action">1</intProp>
+            <intProp name="ActionProcessor.target">0</intProp>
+            <stringProp name="ActionProcessor.duration">0</stringProp>
+          </TestAction>
+          <hashTree>
+            <UniformRandomTimer guiclass="UniformRandomTimerGui" testclass="UniformRandomTimer" testname="Uniform Random Timer (${THINK_MIN_MS} + 0..${THINK_RANGE_MS} ms)" enabled="true">
+              <stringProp name="ConstantTimer.delay">${THINK_MIN_MS}</stringProp>
+              <stringProp name="RandomTimer.range">${THINK_RANGE_MS}</stringProp>
+            </UniformRandomTimer>
+            <hashTree/>
+          </hashTree>
+          <ThroughputController guiclass="ThroughputControllerGui" testclass="ThroughputController" testname="Throughput Controller - 50% of readers open comments" enabled="true">
+            <stringProp name="TestPlan.comments">Solo la mitad de los lectores abre los comentarios (mezcla ponderada de peticiones)</stringProp>
+            <intProp name="ThroughputController.style">1</intProp>
+            <boolProp name="ThroughputController.perThread">false</boolProp>
+            <intProp name="ThroughputController.maxThroughput">1</intProp>
+            <FloatProperty>
+              <name>ThroughputController.percentThroughput</name>
+              <value>50.0</value>
+              <savedValue>0.0</savedValue>
+            </FloatProperty>
+          </ThroughputController>
+          <hashTree>
+            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="GET /posts/{id}/comments" enabled="true">
+              <stringProp name="TestPlan.comments">Comentarios del mismo post (correlacion con ${postId})</stringProp>
+              <elementProp name="HTTPsampler.Arguments" elementType="Arguments" guiclass="HTTPArgumentsPanel" testclass="Arguments" testname="User Defined Variables" enabled="true">
+                <collectionProp name="Arguments.arguments"/>
+              </elementProp>
+              <stringProp name="HTTPSampler.domain"></stringProp>
+              <stringProp name="HTTPSampler.port"></stringProp>
+              <stringProp name="HTTPSampler.protocol"></stringProp>
+              <stringProp name="HTTPSampler.contentEncoding"></stringProp>
+              <stringProp name="HTTPSampler.path">/posts/${postId}/comments</stringProp>
+              <stringProp name="HTTPSampler.method">GET</stringProp>
+              <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+              <boolProp name="HTTPSampler.auto_redirects">false</boolProp>
+              <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+              <boolProp name="HTTPSampler.DO_MULTIPART_POST">false</boolProp>
+              <stringProp name="HTTPSampler.embedded_url_re"></stringProp>
+              <stringProp name="HTTPSampler.connect_timeout"></stringProp>
+              <stringProp name="HTTPSampler.response_timeout"></stringProp>
+            </HTTPSamplerProxy>
+            <hashTree>
+              <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="Response Assertion - status 200" enabled="true">
+                <collectionProp name="Asserion.test_strings">
+                  <stringProp name="49586">200</stringProp>
+                </collectionProp>
+                <stringProp name="Assertion.custom_message"></stringProp>
+                <stringProp name="Assertion.test_field">Assertion.response_code</stringProp>
+                <boolProp name="Assertion.assume_success">false</boolProp>
+                <intProp name="Assertion.test_type">8</intProp>
+              </ResponseAssertion>
+              <hashTree/>
+              <JSONPathAssertion guiclass="JSONPathAssertionGui" testclass="JSONPathAssertion" testname="JSON Assertion - comments belong to postId" enabled="true">
+                <stringProp name="JSON_PATH">$[*].postId</stringProp>
+                <stringProp name="EXPECTED_VALUE">${postId}</stringProp>
+                <boolProp name="JSONVALIDATION">true</boolProp>
+                <boolProp name="EXPECT_NULL">false</boolProp>
+                <boolProp name="INVERT">false</boolProp>
+                <boolProp name="ISREGEX">false</boolProp>
+              </JSONPathAssertion>
+              <hashTree/>
+            </hashTree>
+            <TestAction guiclass="TestActionGui" testclass="TestAction" testname="Think time - reading comments" enabled="true">
+              <stringProp name="TestPlan.comments">Pausa del usuario (think time). Flow Control Action no genera muestras: solo aplica el timer hijo</stringProp>
+              <intProp name="ActionProcessor.action">1</intProp>
+              <intProp name="ActionProcessor.target">0</intProp>
+              <stringProp name="ActionProcessor.duration">0</stringProp>
+            </TestAction>
+            <hashTree>
+              <UniformRandomTimer guiclass="UniformRandomTimerGui" testclass="UniformRandomTimer" testname="Uniform Random Timer (${THINK_MIN_MS} + 0..${THINK_RANGE_MS} ms)" enabled="true">
+                <stringProp name="ConstantTimer.delay">${THINK_MIN_MS}</stringProp>
+                <stringProp name="RandomTimer.range">${THINK_RANGE_MS}</stringProp>
+              </UniformRandomTimer>
+              <hashTree/>
+            </hashTree>
+          </hashTree>
+        </hashTree>
+        <IfController guiclass="IfControllerPanel" testclass="IfController" testname="Journey B - Create &amp; Edit (resto de sesiones)" enabled="true">
+          <stringProp name="TestPlan.comments">Usuario autor: consulta -&gt; crea -&gt; edita. Datos parametrizados desde CSV</stringProp>
+          <stringProp name="IfController.condition">${__jexl3(${journeyRoll} &gt; ${READ_JOURNEY_PCT})}</stringProp>
+          <boolProp name="IfController.evaluateAll">false</boolProp>
+          <boolProp name="IfController.useExpression">true</boolProp>
+        </IfController>
+        <hashTree>
+          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="GET /posts/{id}" enabled="true">
+            <stringProp name="TestPlan.comments">El autor abre uno de sus posts (id desde CSV)</stringProp>
+            <elementProp name="HTTPsampler.Arguments" elementType="Arguments" guiclass="HTTPArgumentsPanel" testclass="Arguments" testname="User Defined Variables" enabled="true">
+              <collectionProp name="Arguments.arguments"/>
+            </elementProp>
+            <stringProp name="HTTPSampler.domain"></stringProp>
+            <stringProp name="HTTPSampler.port"></stringProp>
+            <stringProp name="HTTPSampler.protocol"></stringProp>
+            <stringProp name="HTTPSampler.contentEncoding"></stringProp>
+            <stringProp name="HTTPSampler.path">/posts/${csvPostId}</stringProp>
+            <stringProp name="HTTPSampler.method">GET</stringProp>
+            <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+            <boolProp name="HTTPSampler.auto_redirects">false</boolProp>
+            <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+            <boolProp name="HTTPSampler.DO_MULTIPART_POST">false</boolProp>
+            <stringProp name="HTTPSampler.embedded_url_re"></stringProp>
+            <stringProp name="HTTPSampler.connect_timeout"></stringProp>
+            <stringProp name="HTTPSampler.response_timeout"></stringProp>
+          </HTTPSamplerProxy>
+          <hashTree>
+            <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="Response Assertion - status 200" enabled="true">
+              <collectionProp name="Asserion.test_strings">
+                <stringProp name="49586">200</stringProp>
+              </collectionProp>
+              <stringProp name="Assertion.custom_message"></stringProp>
+              <stringProp name="Assertion.test_field">Assertion.response_code</stringProp>
+              <boolProp name="Assertion.assume_success">false</boolProp>
+              <intProp name="Assertion.test_type">8</intProp>
+            </ResponseAssertion>
+            <hashTree/>
+            <JSONPathAssertion guiclass="JSONPathAssertionGui" testclass="JSONPathAssertion" testname="JSON Assertion - $.id == csvPostId" enabled="true">
+              <stringProp name="JSON_PATH">$.id</stringProp>
+              <stringProp name="EXPECTED_VALUE">${csvPostId}</stringProp>
+              <boolProp name="JSONVALIDATION">true</boolProp>
+              <boolProp name="EXPECT_NULL">false</boolProp>
+              <boolProp name="INVERT">false</boolProp>
+              <boolProp name="ISREGEX">false</boolProp>
+            </JSONPathAssertion>
+            <hashTree/>
+          </hashTree>
+          <TestAction guiclass="TestActionGui" testclass="TestAction" testname="Think time - before writing" enabled="true">
+            <stringProp name="TestPlan.comments">Pausa del usuario (think time). Flow Control Action no genera muestras: solo aplica el timer hijo</stringProp>
+            <intProp name="ActionProcessor.action">1</intProp>
+            <intProp name="ActionProcessor.target">0</intProp>
+            <stringProp name="ActionProcessor.duration">0</stringProp>
+          </TestAction>
+          <hashTree>
+            <UniformRandomTimer guiclass="UniformRandomTimerGui" testclass="UniformRandomTimer" testname="Uniform Random Timer (${THINK_MIN_MS} + 0..${THINK_RANGE_MS} ms)" enabled="true">
+              <stringProp name="ConstantTimer.delay">${THINK_MIN_MS}</stringProp>
+              <stringProp name="RandomTimer.range">${THINK_RANGE_MS}</stringProp>
+            </UniformRandomTimer>
+            <hashTree/>
+          </hashTree>
+          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="POST /posts" enabled="true">
+            <stringProp name="TestPlan.comments">Crea un post con datos del CSV. JSONPlaceholder responde 201 y simula la creacion (id 101)</stringProp>
+            <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
+            <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
+              <collectionProp name="Arguments.arguments">
+                <elementProp name="" elementType="HTTPArgument">
+                  <boolProp name="HTTPArgument.always_encode">false</boolProp>
+                  <stringProp name="Argument.value">{&#10;  "title": "${csvTitle}",&#10;  "body": "${csvBody}",&#10;  "userId": ${csvUserId}&#10;}</stringProp>
+                  <stringProp name="Argument.metadata">=</stringProp>
+                </elementProp>
+              </collectionProp>
+            </elementProp>
+            <stringProp name="HTTPSampler.domain"></stringProp>
+            <stringProp name="HTTPSampler.port"></stringProp>
+            <stringProp name="HTTPSampler.protocol"></stringProp>
+            <stringProp name="HTTPSampler.contentEncoding"></stringProp>
+            <stringProp name="HTTPSampler.path">/posts</stringProp>
+            <stringProp name="HTTPSampler.method">POST</stringProp>
+            <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+            <boolProp name="HTTPSampler.auto_redirects">false</boolProp>
+            <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+            <boolProp name="HTTPSampler.DO_MULTIPART_POST">false</boolProp>
+            <stringProp name="HTTPSampler.embedded_url_re"></stringProp>
+            <stringProp name="HTTPSampler.connect_timeout"></stringProp>
+            <stringProp name="HTTPSampler.response_timeout"></stringProp>
+          </HTTPSamplerProxy>
+          <hashTree>
+            <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="Response Assertion - status 201" enabled="true">
+              <collectionProp name="Asserion.test_strings">
+                <stringProp name="49587">201</stringProp>
+              </collectionProp>
+              <stringProp name="Assertion.custom_message"></stringProp>
+              <stringProp name="Assertion.test_field">Assertion.response_code</stringProp>
+              <boolProp name="Assertion.assume_success">false</boolProp>
+              <intProp name="Assertion.test_type">8</intProp>
+            </ResponseAssertion>
+            <hashTree/>
+            <JSONPathAssertion guiclass="JSONPathAssertionGui" testclass="JSONPathAssertion" testname="JSON Assertion - echoed title" enabled="true">
+              <stringProp name="JSON_PATH">$.title</stringProp>
+              <stringProp name="EXPECTED_VALUE">${csvTitle}</stringProp>
+              <boolProp name="JSONVALIDATION">true</boolProp>
+              <boolProp name="EXPECT_NULL">false</boolProp>
+              <boolProp name="INVERT">false</boolProp>
+              <boolProp name="ISREGEX">true</boolProp>
+            </JSONPathAssertion>
+            <hashTree/>
+            <JSONPostProcessor guiclass="JSONPostProcessorGui" testclass="JSONPostProcessor" testname="JSON Extractor - createdId" enabled="true">
+              <stringProp name="JSONPostProcessor.referenceNames">createdId</stringProp>
+              <stringProp name="JSONPostProcessor.jsonPathExprs">$.id</stringProp>
+              <stringProp name="JSONPostProcessor.match_numbers">1</stringProp>
+              <stringProp name="JSONPostProcessor.defaultValues">NOT_FOUND</stringProp>
+              <boolProp name="JSONPostProcessor.compute_concat">false</boolProp>
+            </JSONPostProcessor>
+            <hashTree/>
+          </hashTree>
+          <TestAction guiclass="TestActionGui" testclass="TestAction" testname="Think time - before editing" enabled="true">
+            <stringProp name="TestPlan.comments">Pausa del usuario (think time). Flow Control Action no genera muestras: solo aplica el timer hijo</stringProp>
+            <intProp name="ActionProcessor.action">1</intProp>
+            <intProp name="ActionProcessor.target">0</intProp>
+            <stringProp name="ActionProcessor.duration">0</stringProp>
+          </TestAction>
+          <hashTree>
+            <UniformRandomTimer guiclass="UniformRandomTimerGui" testclass="UniformRandomTimer" testname="Uniform Random Timer (${THINK_MIN_MS} + 0..${THINK_RANGE_MS} ms)" enabled="true">
+              <stringProp name="ConstantTimer.delay">${THINK_MIN_MS}</stringProp>
+              <stringProp name="RandomTimer.range">${THINK_RANGE_MS}</stringProp>
+            </UniformRandomTimer>
+            <hashTree/>
+          </hashTree>
+          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="PUT /posts/{id}" enabled="true">
+            <stringProp name="TestPlan.comments">Actualiza un post existente (1-100). PUT sobre el id 101 devolveria 500 porque JSONPlaceholder no guarda datos</stringProp>
+            <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
+            <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
+              <collectionProp name="Arguments.arguments">
+                <elementProp name="" elementType="HTTPArgument">
+                  <boolProp name="HTTPArgument.always_encode">false</boolProp>
+                  <stringProp name="Argument.value">{&#10;  "id": ${csvPostId},&#10;  "title": "${csvTitle} editado",&#10;  "body": "${csvBody}",&#10;  "userId": ${csvUserId}&#10;}</stringProp>
+                  <stringProp name="Argument.metadata">=</stringProp>
+                </elementProp>
+              </collectionProp>
+            </elementProp>
+            <stringProp name="HTTPSampler.domain"></stringProp>
+            <stringProp name="HTTPSampler.port"></stringProp>
+            <stringProp name="HTTPSampler.protocol"></stringProp>
+            <stringProp name="HTTPSampler.contentEncoding"></stringProp>
+            <stringProp name="HTTPSampler.path">/posts/${csvPostId}</stringProp>
+            <stringProp name="HTTPSampler.method">PUT</stringProp>
+            <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+            <boolProp name="HTTPSampler.auto_redirects">false</boolProp>
+            <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+            <boolProp name="HTTPSampler.DO_MULTIPART_POST">false</boolProp>
+            <stringProp name="HTTPSampler.embedded_url_re"></stringProp>
+            <stringProp name="HTTPSampler.connect_timeout"></stringProp>
+            <stringProp name="HTTPSampler.response_timeout"></stringProp>
+          </HTTPSamplerProxy>
+          <hashTree>
+            <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="Response Assertion - status 200" enabled="true">
+              <collectionProp name="Asserion.test_strings">
+                <stringProp name="49586">200</stringProp>
+              </collectionProp>
+              <stringProp name="Assertion.custom_message"></stringProp>
+              <stringProp name="Assertion.test_field">Assertion.response_code</stringProp>
+              <boolProp name="Assertion.assume_success">false</boolProp>
+              <intProp name="Assertion.test_type">8</intProp>
+            </ResponseAssertion>
+            <hashTree/>
+            <JSONPathAssertion guiclass="JSONPathAssertionGui" testclass="JSONPathAssertion" testname="JSON Assertion - $.id == csvPostId" enabled="true">
+              <stringProp name="JSON_PATH">$.id</stringProp>
+              <stringProp name="EXPECTED_VALUE">${csvPostId}</stringProp>
+              <boolProp name="JSONVALIDATION">true</boolProp>
+              <boolProp name="EXPECT_NULL">false</boolProp>
+              <boolProp name="INVERT">false</boolProp>
+              <boolProp name="ISREGEX">false</boolProp>
+            </JSONPathAssertion>
+            <hashTree/>
+          </hashTree>
+          <TestAction guiclass="TestActionGui" testclass="TestAction" testname="Think time - after editing" enabled="true">
+            <stringProp name="TestPlan.comments">Pausa del usuario (think time). Flow Control Action no genera muestras: solo aplica el timer hijo</stringProp>
+            <intProp name="ActionProcessor.action">1</intProp>
+            <intProp name="ActionProcessor.target">0</intProp>
+            <stringProp name="ActionProcessor.duration">0</stringProp>
+          </TestAction>
+          <hashTree>
+            <UniformRandomTimer guiclass="UniformRandomTimerGui" testclass="UniformRandomTimer" testname="Uniform Random Timer (${THINK_MIN_MS} + 0..${THINK_RANGE_MS} ms)" enabled="true">
+              <stringProp name="ConstantTimer.delay">${THINK_MIN_MS}</stringProp>
+              <stringProp name="RandomTimer.range">${THINK_RANGE_MS}</stringProp>
+            </UniformRandomTimer>
+            <hashTree/>
+          </hashTree>
+        </hashTree>
+      </hashTree>
+      <ResultCollector guiclass="StatVisualizer" testclass="ResultCollector" testname="Aggregate Report" enabled="true">
+        <stringProp name="TestPlan.comments">En modo consola no se llena: para verlo, usa Browse... y abre el .jtl generado</stringProp>
+        <boolProp name="ResultCollector.error_logging">false</boolProp>
+        <objProp>
+          <name>saveConfig</name>
+          <value class="SampleSaveConfiguration">
+            <time>true</time>
+            <latency>true</latency>
+            <timestamp>true</timestamp>
+            <success>true</success>
+            <label>true</label>
+            <code>true</code>
+            <message>true</message>
+            <threadName>true</threadName>
+            <dataType>true</dataType>
+            <encoding>false</encoding>
+            <assertions>true</assertions>
+            <subresults>true</subresults>
+            <responseData>false</responseData>
+            <samplerData>false</samplerData>
+            <xml>false</xml>
+            <fieldNames>true</fieldNames>
+            <responseHeaders>false</responseHeaders>
+            <requestHeaders>false</requestHeaders>
+            <responseDataOnError>false</responseDataOnError>
+            <saveAssertionResultsFailureMessage>true</saveAssertionResultsFailureMessage>
+            <assertionsResultsToSave>0</assertionsResultsToSave>
+            <bytes>true</bytes>
+            <sentBytes>true</sentBytes>
+            <url>true</url>
+            <threadCounts>true</threadCounts>
+            <idleTime>true</idleTime>
+            <connectTime>true</connectTime>
+          </value>
+        </objProp>
+        <stringProp name="filename"></stringProp>
+      </ResultCollector>
+      <hashTree/>
+      <ResultCollector guiclass="ViewResultsFullVisualizer" testclass="ResultCollector" testname="View Results Tree" enabled="true">
+        <stringProp name="TestPlan.comments">Util para depurar en GUI. Desactivalo (o deja solo errores) en corridas largas</stringProp>
+        <boolProp name="ResultCollector.error_logging">false</boolProp>
+        <objProp>
+          <name>saveConfig</name>
+          <value class="SampleSaveConfiguration">
+            <time>true</time>
+            <latency>true</latency>
+            <timestamp>true</timestamp>
+            <success>true</success>
+            <label>true</label>
+            <code>true</code>
+            <message>true</message>
+            <threadName>true</threadName>
+            <dataType>true</dataType>
+            <encoding>false</encoding>
+            <assertions>true</assertions>
+            <subresults>true</subresults>
+            <responseData>false</responseData>
+            <samplerData>false</samplerData>
+            <xml>false</xml>
+            <fieldNames>true</fieldNames>
+            <responseHeaders>false</responseHeaders>
+            <requestHeaders>false</requestHeaders>
+            <responseDataOnError>false</responseDataOnError>
+            <saveAssertionResultsFailureMessage>true</saveAssertionResultsFailureMessage>
+            <assertionsResultsToSave>0</assertionsResultsToSave>
+            <bytes>true</bytes>
+            <sentBytes>true</sentBytes>
+            <url>true</url>
+            <threadCounts>true</threadCounts>
+            <idleTime>true</idleTime>
+            <connectTime>true</connectTime>
+          </value>
+        </objProp>
+        <stringProp name="filename"></stringProp>
+      </ResultCollector>
+      <hashTree/>
+    </hashTree>
+  </hashTree>
+</jmeterTestPlan>
