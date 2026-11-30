@@ -43,6 +43,8 @@ homework-9/
 ## Ejecutar
 
 ```powershell
+# Opción fácil: doble clic en run-tests.cmd (smoke y, si pasa, ejecución completa)
+
 # 1) Verificación rápida (~2 min): confirma que los planes cargan y la API responde
 powershell -ExecutionPolicy Bypass -File scripts\run-all.ps1 -Smoke
 

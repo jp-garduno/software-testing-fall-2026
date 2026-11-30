@@ -31,6 +31,7 @@ $PlanDir = Join-Path $Root 'jmeter'
 $Results = if ($Smoke) { Join-Path $Root 'results\smoke' } else { Join-Path $Root 'results' }
 New-Item -ItemType Directory -Force -Path $Results | Out-Null
 if ($Tests -contains 'all') { $Tests = @('load', 'stress', 'spike', 'jsonplaceholder') }
+Start-Transcript -Path (Join-Path $Results 'run-console.log') -Force | Out-Null
 
 function Write-Step($msg) { Write-Host "`n=== $msg ===" -ForegroundColor Cyan }
 
@@ -154,3 +155,4 @@ foreach ($t in $Tests) {
 Write-Step "Listo en $([math]::Round(((Get-Date) - $start).TotalMinutes, 1)) min"
 Get-Content (Join-Path $Results 'run-summary.txt')
 Write-Host "`nReportes HTML: $Results\<prueba>_report\index.html"
+Stop-Transcript | Out-Null
