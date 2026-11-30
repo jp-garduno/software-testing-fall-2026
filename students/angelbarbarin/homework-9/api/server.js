@@ -51,10 +51,21 @@ const comments = new Map(); // postId -> [comment]
 let nextPostId = 101;
 let nextCommentId = 1;
 for (let id = 1; id <= 100; id++) {
-  posts.set(id, { userId: Math.ceil(id / 10), id, title: sentence(6), body: [sentence(9), sentence(8), sentence(9), sentence(7)].join('\n') });
+  posts.set(id, {
+    userId: Math.ceil(id / 10),
+    id,
+    title: sentence(6),
+    body: [sentence(9), sentence(8), sentence(9), sentence(7)].join('\n'),
+  });
   const list = [];
   for (let c = 0; c < 5; c++) {
-    list.push({ postId: id, id: nextCommentId++, name: sentence(5), email: `user${nextCommentId}@example.com`, body: [sentence(8), sentence(9), sentence(8)].join('\n') });
+    list.push({
+      postId: id,
+      id: nextCommentId++,
+      name: sentence(5),
+      email: `user${nextCommentId}@example.com`,
+      body: [sentence(8), sentence(9), sentence(8)].join('\n'),
+    });
   }
   comments.set(id, list);
 }
@@ -155,7 +166,10 @@ if (cfg.metricsFile) {
 // ---------------------------------------------------------------------------
 function send(res, status, body) {
   const payload = JSON.stringify(body);
-  res.writeHead(status, { 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': Buffer.byteLength(payload) });
+  res.writeHead(status, {
+    'Content-Type': 'application/json; charset=utf-8',
+    'Content-Length': Buffer.byteLength(payload),
+  });
   res.end(payload);
 }
 
@@ -186,7 +200,12 @@ async function route(req) {
   if (parts.length === 1 && m === 'POST') {
     const body = await readJson(req);
     return [201, await query('createPost', () => {
-      const post = { userId: Number(body.userId) || 1, id: nextPostId++, title: String(body.title || ''), body: String(body.body || '') };
+      const post = {
+        userId: Number(body.userId) || 1,
+        id: nextPostId++,
+        title: String(body.title || ''),
+        body: String(body.body || ''),
+      };
       posts.set(post.id, post);
       comments.set(post.id, []);
       cache.clear();
@@ -202,7 +221,12 @@ async function route(req) {
     const body = await readJson(req);
     const post = await query('updatePost', () => {
       if (!posts.has(id)) return null;
-      const updated = { userId: Number(body.userId) || posts.get(id).userId, id, title: String(body.title || ''), body: String(body.body || '') };
+      const updated = {
+        userId: Number(body.userId) || posts.get(id).userId,
+        id,
+        title: String(body.title || ''),
+        body: String(body.body || ''),
+      };
       posts.set(id, updated);
       cache.clear();
       return updated;
@@ -248,7 +272,8 @@ server.headersTimeout = 66000;
 server.maxConnections = 5000;
 
 server.listen(cfg.port, () => {
-  console.log(`API escuchando en http://localhost:${cfg.port}  pool=${cfg.poolSize} queueTimeout=${cfg.queueTimeoutMs}ms ` +
+  console.log(`API escuchando en http://localhost:${cfg.port}  pool=${cfg.poolSize} ` +
+    `queueTimeout=${cfg.queueTimeoutMs}ms ` +
     `cache=${cfg.cache ? 'on' : 'off'}${cfg.metricsFile ? ` metrics=${cfg.metricsFile}` : ''}`);
 });
 const stop = () => server.close(() => process.exit(0));

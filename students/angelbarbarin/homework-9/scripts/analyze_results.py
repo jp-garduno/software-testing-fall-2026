@@ -17,9 +17,9 @@ from pathlib import Path
 import matplotlib
 
 matplotlib.use("Agg")
-import matplotlib.pyplot as plt  # noqa: E402
-import numpy as np  # noqa: E402
-import pandas as pd  # noqa: E402
+import matplotlib.pyplot as plt  # noqa: E402  # pylint: disable=wrong-import-position
+import numpy as np  # noqa: E402  # pylint: disable=wrong-import-position
+import pandas as pd  # noqa: E402  # pylint: disable=wrong-import-position
 
 ROOT = Path(__file__).resolve().parent.parent
 LABELS = ["GET /posts", "GET /posts/{id}", "GET /posts/{id}/comments", "POST /posts", "PUT /posts/{id}"]
@@ -66,7 +66,8 @@ def label_stats(g: pd.DataFrame, seconds: float) -> dict:
     n = len(g)
     return {
         "samples": n, "avg_ms": round(e.mean(), 1), "median_ms": round(e.median(), 1),
-        "p90_ms": round(e.quantile(0.90), 1), "p95_ms": round(e.quantile(0.95), 1), "p99_ms": round(e.quantile(0.99), 1),
+        "p90_ms": round(e.quantile(0.90), 1), "p95_ms": round(e.quantile(0.95), 1), "p99_ms": round(e.quantile(0.99),
+                                                                                                    1),
         "min_ms": int(e.min()), "max_ms": int(e.max()), "std_ms": round(e.std(ddof=0), 1),
         "cv": round(e.std(ddof=0) / e.mean(), 2) if e.mean() else 0,
         "error_pct": round(100 * (~g["success"]).mean(), 2),
@@ -101,7 +102,8 @@ def timeline(df: pd.DataFrame, by_label: bool = False) -> pd.DataFrame:
     d = df.assign(bin=(df["t"] // BIN * BIN).astype(int))
     keys = ["bin", "label"] if by_label else ["bin"]
     g = d.groupby(keys).agg(n=("elapsed", "size"), avg=("elapsed", "mean"), p95=("elapsed", lambda x: x.quantile(0.95)),
-                            http_err=("http_ok", lambda x: 100 * (~x).mean()), err=("success", lambda x: 100 * (~x).mean()),
+                            http_err=("http_ok", lambda x: 100 * (~x).mean()), err=("success",
+                                                                                    lambda x: 100 * (~x).mean()),
                             threads=("allThreads", "max"))
     g["rps"] = g["n"] / BIN
     return g.reset_index()
@@ -116,13 +118,16 @@ def save(fig, name: str, shots: Path) -> str:
 
 
 def aggregate_table_png(name: str, title: str, agg: dict, shots: Path) -> str:
-    cols = ["Label", "# Samples", "Average", "Median", "90% Line", "95% Line", "99% Line", "Min", "Max", "Error %", "Req/s", "KB/s recv"]
+    cols = ["Label", "# Samples", "Average", "Median", "90% Line", "95% Line", "99% Line", "Min", "Max", "Error %",
+            "Req/s", "KB/s recv"]
     rows = []
     for label, s in agg.items():
         if label.startswith("_"):
             continue
-        rows.append([label, f"{s['samples']:,}", f"{s['avg_ms']:.0f}", f"{s['median_ms']:.0f}", f"{s['p90_ms']:.0f}", f"{s['p95_ms']:.0f}",
-                     f"{s['p99_ms']:.0f}", s["min_ms"], s["max_ms"], f"{s['error_pct']:.2f}%", f"{s['throughput_rps']:.1f}", f"{s['received_kb_s']:.1f}"])
+        rows.append([label, f"{s['samples']:,}", f"{s['avg_ms']:.0f}", f"{s['median_ms']:.0f}", f"{s['p90_ms']:.0f}",
+                     f"{s['p95_ms']:.0f}",
+                     f"{s['p99_ms']:.0f}", s["min_ms"], s["max_ms"], f"{s['error_pct']:.2f}%",
+                     f"{s['throughput_rps']:.1f}", f"{s['received_kb_s']:.1f}"])
     fig, ax = plt.subplots(figsize=(13, 0.32 * (len(rows) + 1) + 0.4))
     ax.axis("off")
     widths = [0.19] + [0.0736] * (len(cols) - 1)
@@ -195,27 +200,33 @@ def stress_analysis(df: pd.DataFrame, metrics, step_s: int, sla: float, shots: P
             continue
         span = steady["t_end"].max() - steady["t"].min()
         rows.append({"step": int(step) + 1, "users": int(steady["allThreads"].median()), "samples": len(steady),
-                     "throughput_rps": round(len(steady) / max(span, 1), 1), "avg_ms": round(steady["elapsed"].mean(), 1),
-                     "p95_ms": round(steady["elapsed"].quantile(0.95), 1), "p99_ms": round(steady["elapsed"].quantile(0.99), 1),
+                     "throughput_rps": round(len(steady) / max(span, 1), 1), "avg_ms": round(steady["elapsed"].mean(),
+                                                                                             1),
+                     "p95_ms": round(steady["elapsed"].quantile(0.95), 1),
+                     "p99_ms": round(steady["elapsed"].quantile(0.99), 1),
                      "http_error_pct": round(100 * (~steady["http_ok"]).mean(), 2),
                      "sla_breach_pct": round(100 * steady["sla_breach"].mean(), 2),
                      "error_pct": round(100 * (~steady["success"]).mean(), 2)})
         if metrics is not None:
             ms = metrics[(metrics["t"] >= steady["t"].min()) & (metrics["t"] <= steady["t"].max())]
             if len(ms):
-                rows[-1].update({"server_cpu_pct": round(ms["process_cpu_pct"].mean(), 1), "queue_avg": round(ms["queue_length"].mean(), 1),
-                                 "rss_mb": round(ms["rss_mb"].max(), 1), "loop_p99_ms": round(ms["event_loop_p99_ms"].max(), 1)})
+                rows[-1].update({"server_cpu_pct": round(ms["process_cpu_pct"].mean(), 1),
+                                 "queue_avg": round(ms["queue_length"].mean(), 1),
+                                 "rss_mb": round(ms["rss_mb"].max(), 1),
+                                 "loop_p99_ms": round(ms["event_loop_p99_ms"].max(), 1)})
     steps = pd.DataFrame(rows)
     result = {"steps": rows}
     deg = steps[steps["p95_ms"] > sla]
     brk = steps[steps["http_error_pct"] > 5]
     result["degradation_point_users"] = int(deg["users"].iloc[0]) if len(deg) else None
-    result["last_users_within_sla"] = int(steps[steps["p95_ms"] <= sla]["users"].max()) if (steps["p95_ms"] <= sla).any() else None
+    within_sla = steps[steps["p95_ms"] <= sla]
+    result["last_users_within_sla"] = int(within_sla["users"].max()) if len(within_sla) else None
     result["breaking_point_users"] = int(brk["users"].iloc[0]) if len(brk) else None
     result["max_users_before_failure"] = (int(steps[steps["http_error_pct"] <= 5]["users"].max())
                                           if (steps["http_error_pct"] <= 5).any() else None)
     first_http = df[~df["http_ok"]]
-    result["first_http_error"] = ({"t_s": round(first_http["t"].iloc[0], 1), "users": int(first_http["allThreads"].iloc[0]),
+    result["first_http_error"] = ({"t_s": round(first_http["t"].iloc[0], 1),
+                                   "users": int(first_http["allThreads"].iloc[0]),
                                    "code": str(first_http["responseCode"].iloc[0])} if len(first_http) else None)
     result["peak_throughput_rps"] = float(steps["throughput_rps"].max())
     # Meseta: primer escalón donde el throughput crece < 5 % respecto al anterior.
@@ -235,8 +246,10 @@ def stress_analysis(df: pd.DataFrame, metrics, step_s: int, sla: float, shots: P
     axes[0].legend(loc="upper left")
     axes[1].plot(steps["users"], steps["throughput_rps"], marker="o", ms=5, color=SERIES[2])
     axes[1].set_ylabel("Throughput (req/s)")
-    axes[2].plot(steps["users"], steps["http_error_pct"], marker="o", ms=5, color=CRITICAL, label="Errores HTTP (503/timeout)")
-    axes[2].plot(steps["users"], steps["sla_breach_pct"], marker="o", ms=5, color=SERIES[3], label="Violaciones de SLA (> 500 ms)")
+    axes[2].plot(steps["users"], steps["http_error_pct"], marker="o", ms=5, color=CRITICAL,
+                 label="Errores HTTP (503/timeout)")
+    axes[2].plot(steps["users"], steps["sla_breach_pct"], marker="o", ms=5, color=SERIES[3],
+                 label="Violaciones de SLA (> 500 ms)")
     axes[2].axhline(5, color=INK2, lw=1, ls=":", label="Criterio de salida 5 %")
     axes[2].set_ylabel("% de peticiones")
     axes[2].set_xlabel("Usuarios concurrentes")
@@ -264,7 +277,8 @@ def stress_analysis(df: pd.DataFrame, metrics, step_s: int, sla: float, shots: P
     return result, files
 
 
-def spike_analysis(df: pd.DataFrame, metrics, start: int, length: int, sla: float, shots: Path) -> tuple[dict, list[str]]:
+def spike_analysis(df: pd.DataFrame, metrics, start: int, length: int, sla: float, shots: Path) -> tuple[dict,
+                                                                                                         list[str]]:
     base = df[df["threadName"].str.startswith("Base")]
     spike = df[df["threadName"].str.startswith("Spike")]
     # El reloj del JTL empieza con la primera muestra (unos segundos después de arrancar JMeter), así que el
@@ -281,7 +295,8 @@ def spike_analysis(df: pd.DataFrame, metrics, start: int, length: int, sla: floa
         w = d[(d["t"] >= a) & (d["t"] < b)]
         if not len(w):
             return None
-        return {"samples": len(w), "avg_ms": round(w["elapsed"].mean(), 1), "p95_ms": round(w["elapsed"].quantile(0.95), 1),
+        return {"samples": len(w), "avg_ms": round(w["elapsed"].mean(), 1),
+                "p95_ms": round(w["elapsed"].quantile(0.95), 1),
                 "max_ms": int(w["elapsed"].max()), "http_error_pct": round(100 * (~w["http_ok"]).mean(), 2),
                 "error_pct": round(100 * (~w["success"]).mean(), 2), "throughput_rps": round(len(w) / (b - a), 1)}
 
@@ -309,7 +324,8 @@ def spike_analysis(df: pd.DataFrame, metrics, start: int, length: int, sla: floa
         q = metrics[(metrics["t"] >= end) & (metrics["queue_length"] == 0)]
         result["queue_drained_after_s"] = round(float(q["t"].iloc[0] - end), 1) if len(q) else None
         dur = metrics[(metrics["t"] >= start) & (metrics["t"] < end)]
-        result["server_during"] = {"max_queue": int(dur["queue_length"].max()), "max_cpu_pct": float(dur["process_cpu_pct"].max()),
+        result["server_during"] = {"max_queue": int(dur["queue_length"].max()),
+                                   "max_cpu_pct": float(dur["process_cpu_pct"].max()),
                                    "max_rss_mb": float(dur["rss_mb"].max()), "max_rps": float(dur["rps"].max()),
                                    "max_loop_p99_ms": float(dur["event_loop_p99_ms"].max())}
 
@@ -337,10 +353,12 @@ def spike_analysis(df: pd.DataFrame, metrics, start: int, length: int, sla: floa
         if recovery is not None:
             ax.axvline(end + recovery, color=SERIES[5], lw=1.2, ls="--")
     if recovery is not None:
-        axes[1].annotate(f"Recuperado: +{recovery} s", xy=(end + recovery, sla), xytext=(6, 8), textcoords="offset points", color=INK, fontsize=8)
+        axes[1].annotate(f"Recuperado: +{recovery} s", xy=(end + recovery, sla), xytext=(6, 8),
+                         textcoords="offset points", color=INK, fontsize=8)
     files = [save(fig, "spike_timeline.png", shots)]
     if metrics is not None:
-        files.append(server_chart(metrics, "spike_server_metrics.png", "Spike test: métricas del servidor", shots, span=(start, end)))
+        files.append(server_chart(metrics, "spike_server_metrics.png", "Spike test: métricas del servidor", shots,
+                                  span=(start, end)))
     return result, files
 
 
@@ -360,14 +378,17 @@ def comparison_chart(local: dict, remote: dict, shots: Path) -> str:
 
 # --------------------------------------------------------------------------- markdown
 def md_table(agg: dict) -> str:
-    lines = ["| Endpoint | Muestras | % mezcla | Prom (ms) | Mediana | p90 | p95 | p99 | Máx | Desv. est. | Error % | Throughput (req/s) |",
+    lines = ["| Endpoint | Muestras | % mezcla | Prom (ms) | Mediana | p90 | p95 | p99 | Máx | Desv. est. | Error % "
+             "| Throughput (req/s) |",
              "|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|"]
     for label, s in agg.items():
         if label.startswith("_"):
             continue
         b = "**" if label == "TOTAL" else ""
-        lines.append(f"| {b}{label}{b} | {s['samples']:,} | {s['share_pct']} | {s['avg_ms']} | {s['median_ms']} | {s['p90_ms']} | "
-                     f"{s['p95_ms']} | {s['p99_ms']} | {s['max_ms']} | {s['std_ms']} | {s['error_pct']} | {s['throughput_rps']} |")
+        lines.append(f"| {b}{label}{b} | {s['samples']:,} | {s['share_pct']} | {s['avg_ms']} | {s['median_ms']} | "
+                     f"{s['p90_ms']} | "
+                     f"{s['p95_ms']} | {s['p99_ms']} | {s['max_ms']} | {s['std_ms']} | {s['error_pct']} | "
+                     f"{s['throughput_rps']} |")
     return "\n".join(lines)
 
 
@@ -385,7 +406,8 @@ def main() -> None:
 
     summary: dict = {}
     md = ["# Resumen generado por scripts/analyze_results.py", ""]
-    titles = {"load_test": "Load test", "stress_test": "Stress test", "spike_test": "Spike test", "jsonplaceholder_load": "Load test – JSONPlaceholder"}
+    titles = {"load_test": "Load test", "stress_test": "Stress test", "spike_test": "Spike test",
+              "jsonplaceholder_load": "Load test – JSONPlaceholder"}
     for name, title in titles.items():
         jtl = res / f"{name}_results.jtl"
         if not jtl.exists():
@@ -393,7 +415,8 @@ def main() -> None:
         df = load_jtl(jtl)
         metrics = load_metrics(res / f"{name}_server_metrics.csv", df.attrs["t0"])
         agg = aggregate(df)
-        entry = {"aggregate": agg, "errors": errors_breakdown(df), "charts": [aggregate_table_png(f"{name}_aggregate_report.png", title, agg, shots)]}
+        entry = {"aggregate": agg, "errors": errors_breakdown(df),
+                 "charts": [aggregate_table_png(f"{name}_aggregate_report.png", title, agg, shots)]}
         if name in ("load_test", "jsonplaceholder_load"):
             entry["charts"] += load_charts(df, metrics, name, title, shots)
         elif name == "stress_test":
@@ -403,10 +426,14 @@ def main() -> None:
             entry["spike"], files = spike_analysis(df, metrics, args.spike_start, args.spike_length, args.sla, shots)
             entry["charts"] += files
         if metrics is not None:
-            entry["server"] = {"cpu_avg_pct": round(metrics["process_cpu_pct"].mean(), 1), "cpu_max_pct": float(metrics["process_cpu_pct"].max()),
-                               "system_cpu_avg_pct": round(metrics["system_cpu_pct"].mean(), 1), "system_cpu_max_pct": float(metrics["system_cpu_pct"].max()),
-                               "rss_max_mb": float(metrics["rss_mb"].max()), "heap_max_mb": float(metrics["heap_used_mb"].max()),
-                               "queue_max": int(metrics["queue_length"].max()), "pool_busy_avg": round(metrics["pool_busy"].mean(), 2),
+            entry["server"] = {"cpu_avg_pct": round(metrics["process_cpu_pct"].mean(), 1),
+                               "cpu_max_pct": float(metrics["process_cpu_pct"].max()),
+                               "system_cpu_avg_pct": round(metrics["system_cpu_pct"].mean(), 1),
+                               "system_cpu_max_pct": float(metrics["system_cpu_pct"].max()),
+                               "rss_max_mb": float(metrics["rss_mb"].max()),
+                               "heap_max_mb": float(metrics["heap_used_mb"].max()),
+                               "queue_max": int(metrics["queue_length"].max()),
+                               "pool_busy_avg": round(metrics["pool_busy"].mean(), 2),
                                "loop_p99_max_ms": float(metrics["event_loop_p99_ms"].max())}
         summary[name] = entry
         md += [f"## {title}", "", md_table(agg), "", f"Errores: {entry['errors'] or 'ninguno'}", ""]
@@ -416,7 +443,8 @@ def main() -> None:
         print(f"[ok] {name}: {agg['TOTAL']['samples']} muestras, gráficas: {', '.join(entry['charts'])}")
 
     if "load_test" in summary and "jsonplaceholder_load" in summary:
-        summary["comparison_chart"] = comparison_chart(summary["load_test"]["aggregate"], summary["jsonplaceholder_load"]["aggregate"], shots)
+        summary["comparison_chart"] = comparison_chart(summary["load_test"]["aggregate"],
+                                                       summary["jsonplaceholder_load"]["aggregate"], shots)
     (res / "summary.json").write_text(json.dumps(summary, indent=2, ensure_ascii=False), encoding="utf-8")
     (res / "analysis_summary.md").write_text("\n".join(md), encoding="utf-8")
     print(f"[ok] {res / 'summary.json'}")

@@ -68,7 +68,8 @@ def test_plan(name: str, comment: str, children: list[Node]) -> str:
                    bp("TestPlan.functional_mode", False),
                    bp("TestPlan.tearDown_on_shutdown", True),
                    bp("TestPlan.serialize_threadgroups", False),
-                   '<elementProp name="TestPlan.user_defined_variables" elementType="Arguments" guiclass="ArgumentsPanel" '
+                   '<elementProp name="TestPlan.user_defined_variables" elementType="Arguments" '
+                   'guiclass="ArgumentsPanel" '
                    'testclass="Arguments" testname="User Defined Variables" enabled="true">\n'
                    '  <collectionProp name="Arguments.arguments"/>\n</elementProp>',
                    sp("TestPlan.user_define_classpath", "")), children)
@@ -91,8 +92,10 @@ def http_defaults() -> Node:
 
 def headers() -> Node:
     def header(n: str, v: str) -> str:
-        return f'  <elementProp name="" elementType="Header">\n    {sp("Header.name", n)}\n    {sp("Header.value", v)}\n  </elementProp>'
-    coll = ('<collectionProp name="HeaderManager.headers">\n' + header("Content-Type", "application/json; charset=UTF-8") +
+        return (f'  <elementProp name="" elementType="Header">\n    {sp("Header.name", n)}\n    '
+                f'{sp("Header.value", v)}\n  </elementProp>')
+    coll = ('<collectionProp name="HeaderManager.headers">\n' + header("Content-Type",
+                                                                       "application/json; charset=UTF-8") +
             "\n" + header("Accept", "application/json") + "\n</collectionProp>")
     return Node(el("HeaderManager", "HeaderPanel", "HeaderManager", "HTTP Header Manager", coll))
 
@@ -106,7 +109,8 @@ def csv_data() -> Node:
 
 
 def status_assertion(code: str) -> Node:
-    coll = f'<collectionProp name="Asserion.test_strings">\n  <stringProp name="{hash_java(code)}">{code}</stringProp>\n</collectionProp>'
+    coll = (f'<collectionProp name="Asserion.test_strings">\n  <stringProp '
+            f'name="{hash_java(code)}">{code}</stringProp>\n</collectionProp>')
     return Node(el("ResponseAssertion", "AssertionGui", "ResponseAssertion", f"Assert status = {code}", coll,
                    sp("Assertion.custom_message", f"Se esperaba HTTP {code}"),
                    sp("Assertion.test_field", "Assertion.response_code"),
@@ -122,7 +126,8 @@ def hash_java(s: str) -> int:
 
 
 def duration_assertion() -> Node:
-    return Node(el("DurationAssertion", "DurationAssertionGui", "DurationAssertion", "Duration Assertion (SLA = sla.ms, 500 ms por defecto)",
+    return Node(el("DurationAssertion", "DurationAssertionGui", "DurationAssertion",
+                   "Duration Assertion (SLA = sla.ms, 500 ms por defecto)",
                    sp("DurationAssertion.duration", "${__P(sla.ms,500)}")))
 
 
@@ -149,7 +154,8 @@ def sampler(label: str, method: str, path: str, body: str | None = None, childre
              sp("HTTPSampler.contentEncoding", "UTF-8"), sp("HTTPSampler.path", path), sp("HTTPSampler.method", method),
              bp("HTTPSampler.follow_redirects", True), bp("HTTPSampler.auto_redirects", False),
              bp("HTTPSampler.use_keepalive", True), bp("HTTPSampler.DO_MULTIPART_POST", False),
-             sp("HTTPSampler.embedded_url_re", ""), sp("HTTPSampler.connect_timeout", ""), sp("HTTPSampler.response_timeout", ""))
+             sp("HTTPSampler.embedded_url_re", ""), sp("HTTPSampler.connect_timeout", ""),
+             sp("HTTPSampler.response_timeout", ""))
     return Node(xml, children or [])
 
 
@@ -164,11 +170,15 @@ def req(kind: str, extra: list[Node] | None = None, put_path: str = "/posts/${po
     if kind == "detail":
         return sampler("GET /posts/{id}", "GET", "/posts/${postId}", children=[status_assertion("200"), *extra])
     if kind == "comments":
-        return sampler("GET /posts/{id}/comments", "GET", "/posts/${postId}/comments", children=[status_assertion("200"), *extra])
+        return sampler("GET /posts/{id}/comments", "GET", "/posts/${postId}/comments",
+                       children=[status_assertion("200"), *extra])
     if kind == "create":
-        extractor = Node(el("JSONPostProcessor", "JSONPostProcessorGui", "JSONPostProcessor", "JSON Extractor: createdId ($.id)",
-                            sp("JSONPostProcessor.referenceNames", "createdId"), sp("JSONPostProcessor.jsonPathExprs", "$.id"),
-                            sp("JSONPostProcessor.match_numbers", "1"), sp("JSONPostProcessor.defaultValues", "NOT_FOUND")))
+        extractor = Node(el("JSONPostProcessor", "JSONPostProcessorGui", "JSONPostProcessor",
+                            "JSON Extractor: createdId ($.id)",
+                            sp("JSONPostProcessor.referenceNames", "createdId"), sp("JSONPostProcessor.jsonPathExprs",
+                                                                                    "$.id"),
+                            sp("JSONPostProcessor.match_numbers", "1"), sp("JSONPostProcessor.defaultValues",
+                                                                           "NOT_FOUND")))
         return sampler("POST /posts", "POST", "/posts", POST_BODY, [status_assertion("201"), extractor, *extra])
     if kind == "update":
         return sampler("PUT /posts/{id}", "PUT", put_path, PUT_BODY, [status_assertion("200"), *extra])
@@ -182,7 +192,8 @@ def loop_controller() -> str:
             '  <intProp name="LoopController.loops">-1</intProp>\n</elementProp>')
 
 
-def thread_group(name: str, threads: str, ramp: str, duration: str, delay: str, children: list[Node], comment: str = "") -> Node:
+def thread_group(name: str, threads: str, ramp: str, duration: str, delay: str, children: list[Node],
+                 comment: str = "") -> Node:
     props = [sp("ThreadGroup.on_sample_error", "continue"), loop_controller(),
              sp("ThreadGroup.num_threads", threads), sp("ThreadGroup.ramp_time", ramp),
              bp("ThreadGroup.scheduler", True), sp("ThreadGroup.duration", duration), sp("ThreadGroup.delay", delay),
@@ -193,7 +204,8 @@ def thread_group(name: str, threads: str, ramp: str, duration: str, delay: str, 
 
 
 def throughput(pct: float, child: Node) -> Node:
-    xml = el("ThroughputController", "ThroughputControllerGui", "ThroughputController", f"Throughput Controller {pct:g}%",
+    xml = el("ThroughputController", "ThroughputControllerGui", "ThroughputController",
+             f"Throughput Controller {pct:g}%",
              '<intProp name="ThroughputController.style">1</intProp>',
              bp("ThroughputController.perThread", False),
              '<intProp name="ThroughputController.maxThroughput">1</intProp>',
@@ -202,6 +214,8 @@ def throughput(pct: float, child: Node) -> Node:
     return Node(xml, [child])
 
 
+# Bloques XML y Groovy que se copian tal cual al .jmx: partirlos cambiaría los planes ya ejecutados.
+# pylint: disable=line-too-long
 SAVE_CONFIG = """<objProp>
   <name>saveConfig</name>
   <value class="SampleSaveConfiguration">
@@ -260,11 +274,14 @@ synchronized (props) {
 }
 """
 
+# pylint: enable=line-too-long
+
 
 def monitor(autostop: bool) -> Node:
     name = "Monitor: error rate + exit criteria (JSR223)" if autostop else "Monitor: error rate (JSR223, sin auto-stop)"
     return Node(el("JSR223Listener", "TestBeanGUI", "JSR223Listener", name,
-                   sp("scriptLanguage", "groovy"), sp("parameters", f"autostop={str(autostop).lower()}"), sp("filename", ""), sp("cacheKey", "true"),
+                   sp("scriptLanguage", "groovy"), sp("parameters", f"autostop={str(autostop).lower()}"),
+                   sp("filename", ""), sp("cacheKey", "true"),
                    sp("script", MONITOR_SCRIPT)))
 
 
@@ -274,8 +291,10 @@ def mix(put_path: str = "/posts/${postId}") -> list[Node]:
 
 # --------------------------------------------------------------------------- planes
 def load_plan() -> str:
-    put_path = "/posts/${__groovy((props.get('put.target') ?: 'created') == 'created' ? vars.get('createdId') : vars.get('postId'))}"
-    browse = Node(el("GenericController", "LogicControllerGui", "GenericController", "Journey A - Browse & Read (80%)"), [
+    put_path = ("/posts/${__groovy((props.get('put.target') ?: 'created') == 'created' ? vars.get('createdId') : "
+                "vars.get('postId'))}")
+    browse = Node(el("GenericController", "LogicControllerGui", "GenericController",
+                     "Journey A - Browse & Read (80%)"), [
         req("list", [think("Think time 1-3 s", 1000, 2000)]),
         req("detail", [think("Think time 2-5 s", 2000, 3000)]),
         Node(el("IfController", "IfControllerPanel", "IfController", "50% abre los comentarios",
@@ -294,7 +313,8 @@ def load_plan() -> str:
                       "${__P(load.duration,300)}", "0", [duration_assertion(), switch],
                       "Carga normal: 100 usuarios, rampa de 30 s, 5 min con think time realista.")
     return test_plan("Load Test - Posts API",
-                     "Prueba de carga. Propiedades: host, port, protocol, load.users, load.rampup, load.duration, sla.ms, put.target (created|postId).",
+                     "Prueba de carga. Propiedades: host, port, protocol, load.users, load.rampup, load.duration, "
+                     "sla.ms, put.target (created|postId).",
                      [http_defaults(), headers(), csv_data(), tg, *listeners()])
 
 
@@ -311,22 +331,28 @@ def stress_plan() -> str:
             [think("Pacing 100-300 ms", 100, 200), duration_assertion(), *mix()],
             f"Escalón {k + 1}: arranca en {k} x step_seconds y sigue activo hasta el final (carga acumulada)."))
     return test_plan("Stress Test - Posts API (stepping)",
-                     "Prueba de estrés en escalones sin plugins: 10 thread groups de stress.step_users hilos que arrancan cada "
-                     "stress.step_seconds s y se acumulan (50 -> 500). Se detiene si los errores HTTP superan 5% durante 3 ventanas de 10 s.",
+                     "Prueba de estrés en escalones sin plugins: 10 thread groups de stress.step_users hilos que "
+                     "arrancan cada "
+                     "stress.step_seconds s y se acumulan (50 -> 500). Se detiene si los errores HTTP superan 5% "
+                     "durante 3 ventanas de 10 s.",
                      [http_defaults(), headers(), csv_data(), *groups, monitor(True), *listeners()])
 
 
 def spike_plan() -> str:
-    base = thread_group("Base load (continuous)", "${__P(spike.base_users,50)}", "10", "${__P(spike.duration,180)}", "0",
+    base = thread_group("Base load (continuous)", "${__P(spike.base_users,50)}", "10", "${__P(spike.duration,180)}",
+                        "0",
                         [think("Think time 1-3 s", 1000, 2000), duration_assertion(), *mix()],
                         "Carga base constante durante toda la prueba.")
     sync = Node(el("SyncTimer", "TestBeanGUI", "SyncTimer", "Synchronizing Timer (bloques de 100)",
                    '<intProp name="groupSize">100</intProp>', '<longProp name="timeoutInMs">2000</longProp>'))
     spike = thread_group("Spike load (sudden burst)", "${__P(spike.users,400)}", "0", "${__P(spike.length,30)}",
-                         "${__P(spike.start,60)}", [sync, think("Pacing 100-300 ms", 100, 200), duration_assertion(), *mix()],
-                         "Ráfaga: 400 usuarios de golpe en t=60 s durante 30 s; el Synchronizing Timer los libera en bloques de 100.")
+                         "${__P(spike.start,60)}", [sync, think("Pacing 100-300 ms", 100, 200), duration_assertion(),
+                                                    *mix()],
+                         "Ráfaga: 400 usuarios de golpe en t=60 s durante 30 s; el Synchronizing Timer los libera en "
+                         "bloques de 100.")
     return test_plan("Spike Test - Posts API",
-                     "Prueba de picos: carga base de 50 usuarios + ráfaga de 400 usuarios en t=60s durante 30s. Se mide la recuperación.",
+                     "Prueba de picos: carga base de 50 usuarios + ráfaga de 400 usuarios en t=60s durante 30s. Se "
+                     "mide la recuperación.",
                      [http_defaults(), headers(), csv_data(), base, spike, monitor(False), *listeners()])
 
 
@@ -346,7 +372,8 @@ def write_csv(rows: int = 120) -> None:
 
 def main() -> None:
     JMETER_DIR.mkdir(exist_ok=True)
-    for name, content in (("load_test.jmx", load_plan()), ("stress_test.jmx", stress_plan()), ("spike_test.jmx", spike_plan())):
+    for name, content in (("load_test.jmx", load_plan()), ("stress_test.jmx", stress_plan()), ("spike_test.jmx",
+                                                                                               spike_plan())):
         (JMETER_DIR / name).write_text(content, encoding="utf-8")
         print("escrito", JMETER_DIR / name)
     write_csv()

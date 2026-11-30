@@ -33,7 +33,8 @@ def main() -> int:
     parser.add_argument("--error-pct", type=float, default=1.0)
     parser.add_argument("--baseline", type=Path)
     parser.add_argument("--tolerance", type=float, default=0.5, help="Regresión permitida vs. baseline (0.5 = +50 %%)")
-    parser.add_argument("--summary", type=Path, help="Archivo Markdown donde escribir el resumen (p. ej. $GITHUB_STEP_SUMMARY)")
+    parser.add_argument("--summary", type=Path,
+                        help="Archivo Markdown donde escribir el resumen (p. ej. $GITHUB_STEP_SUMMARY)")
     args = parser.parse_args()
 
     by_label: dict[str, list[int]] = defaultdict(list)
@@ -50,7 +51,8 @@ def main() -> int:
 
     baseline = json.loads(args.baseline.read_text(encoding="utf-8")) if args.baseline and args.baseline.exists() else {}
     problems: list[str] = []
-    lines = ["| Endpoint | Muestras | Prom (ms) | p95 (ms) | Errores % | Baseline p95 | Estado |", "|---|---|---|---|---|---|---|"]
+    lines = ["| Endpoint | Muestras | Prom (ms) | p95 (ms) | Errores % | Baseline p95 | Estado |",
+             "|---|---|---|---|---|---|---|"]
     all_values = [v for vals in by_label.values() for v in vals]
     rows = sorted(by_label.items()) + [("TOTAL", all_values)]
     for label, values in rows:
