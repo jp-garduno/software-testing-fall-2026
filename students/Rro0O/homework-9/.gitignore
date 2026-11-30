@@ -1,0 +1,5 @@
+__pycache__/
+*.log
+# The optimized runs have too many samples to commit; their summaries and console output are kept.
+results/optimized/*.jtl
+results/optimized/*_report/
