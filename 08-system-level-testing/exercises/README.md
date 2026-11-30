@@ -79,9 +79,11 @@ const { chromium } = require("playwright");
 })();
 ```
 
-## Worked Example
+## Worked Examples
 
 [University Search](./university-search/README.md) puts BDD, browser automation and the Page Object Model together: it searches for `carreras`, `becas` and `posgrados` on the home pages of ITESO, Tec and UVM. It is written four times, with Selenium and with Playwright, in Python (Behave) and in JavaScript (Cucumber-js), so you can compare them.
+
+[Google Search](./google-search/) is a smaller starting point: one Behave scenario outline, with Selenium in Python, that searches Google for three terms and checks the title of the results page.
 
 ## Homework Integration
 
