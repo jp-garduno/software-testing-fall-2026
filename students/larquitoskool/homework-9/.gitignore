@@ -9,3 +9,4 @@ node_modules/
 jmeter.log
 results/*_report/content/
 results/*_report/sbadmin2-*/
+results/**/*.js
