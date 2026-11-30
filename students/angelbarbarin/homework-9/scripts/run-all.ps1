@@ -16,7 +16,7 @@
 #>
 [CmdletBinding()]
 param(
-    [ValidateSet('all', 'load', 'stress', 'spike', 'jsonplaceholder')]
+    # Acepta "-Tests load,spike" tanto desde PowerShell como con "powershell -File" (ahí llega como un solo texto).
     [string[]]$Tests = @('all'),
     [switch]$Smoke,
     [string]$JMeterHome = $env:JMETER_HOME,
@@ -30,8 +30,12 @@ $Root = Split-Path -Parent $PSScriptRoot
 $PlanDir = Join-Path $Root 'jmeter'
 $Results = if ($Smoke) { Join-Path $Root 'results\smoke' } else { Join-Path $Root 'results' }
 New-Item -ItemType Directory -Force -Path $Results | Out-Null
+$valid = @('all', 'load', 'stress', 'spike', 'jsonplaceholder')
+$Tests = @($Tests | ForEach-Object { $_ -split ',' } | ForEach-Object { $_.Trim().ToLower() } | Where-Object { $_ })
+$bad = @($Tests | Where-Object { $valid -notcontains $_ })
+if ($bad.Count) { Write-Host "Prueba desconocida: $($bad -join ', '). Opciones: $($valid -join ', ')" -ForegroundColor Red; exit 1 }
 if ($Tests -contains 'all') { $Tests = @('load', 'stress', 'spike', 'jsonplaceholder') }
-Start-Transcript -Path (Join-Path $Results 'run-console.log') -Force | Out-Null
+Start-Transcript -Path (Join-Path $Results 'run-console.log') -Append | Out-Null
 
 function Write-Step($msg) { Write-Host "`n=== $msg ===" -ForegroundColor Cyan }
 
@@ -82,7 +86,7 @@ Get-Content $envFile
 
 # --------------------------------------------------------------------------- utilidades
 function Test-Api {
-    try { (Invoke-WebRequest -UseBasicParsing -Uri "http://localhost:$Port/health" -TimeoutSec 2).StatusCode -eq 200 } catch { $false }
+    try { (Invoke-WebRequest -UseBasicParsing -Uri "http://localhost:$Port/health" -TimeoutSec 2 -ErrorAction Stop).StatusCode -eq 200 } catch { $false }
 }
 
 function Start-Api([string]$name) {
@@ -135,7 +139,8 @@ if ($Smoke) {
     $loadP = @(); $stressP = @(); $spikeP = @()
     $jpP = @('-Jload.users=20', '-Jload.rampup=20', '-Jload.duration=120')
 }
-Remove-Item (Join-Path $Results 'run-summary.txt') -ErrorAction SilentlyContinue
+# Solo se reinicia el resumen en una corrida completa; al repetir pruebas sueltas se agregan líneas.
+if ($Tests.Count -eq 4) { Remove-Item (Join-Path $Results 'run-summary.txt') -ErrorAction SilentlyContinue }
 
 $start = Get-Date
 foreach ($t in $Tests) {

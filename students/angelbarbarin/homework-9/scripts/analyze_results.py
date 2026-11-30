@@ -27,6 +27,7 @@ LABELS = ["GET /posts", "GET /posts/{id}", "GET /posts/{id}/comments", "POST /po
 SERIES = ["#257de0", "#f47230", "#00b894", "#f2a600", "#ee7fac", "#008a17", "#6a4ce2"]
 CRITICAL, WARNING, INK, INK2, GRID = "#dc3c3d", "#fbb315", "#191919", "#666666", "#e6e6e6"
 COLOR = dict(zip(LABELS, SERIES))
+SHORT = dict(zip(LABELS, ["GET\nlista", "GET\ndetalle", "GET\ncomentarios", "POST\ncrear", "PUT\nactualizar"]))
 BIN = 5  # segundos por punto en las series de tiempo
 
 plt.rcParams.update({
@@ -264,9 +265,16 @@ def stress_analysis(df: pd.DataFrame, metrics, step_s: int, sla: float, shots: P
 
 
 def spike_analysis(df: pd.DataFrame, metrics, start: int, length: int, sla: float, shots: Path) -> tuple[dict, list[str]]:
-    end = start + length
     base = df[df["threadName"].str.startswith("Base")]
     spike = df[df["threadName"].str.startswith("Spike")]
+    # El reloj del JTL empieza con la primera muestra (unos segundos después de arrancar JMeter), así que el
+    # inicio real del pico se detecta en los datos: primer instante con más hilos activos que la carga base.
+    configured_start = start
+    if len(base) and len(spike):
+        above = df[df["allThreads"] > base["grpThreads"].max()]
+        if len(above):
+            start = int(round(above["t"].min()))
+    end = start + length
     tb = timeline(base)
 
     def window(d, a, b):
@@ -279,7 +287,9 @@ def spike_analysis(df: pd.DataFrame, metrics, start: int, length: int, sla: floa
 
     result = {
         "spike_window_s": [start, end],
-        "base_before": window(base, 15, start),
+        "configured_start_s": configured_start,
+        "last_spike_sample_end_s": round(float(spike["t_end"].max()), 1) if len(spike) else None,
+        "base_before": window(base, 15, start - 2),
         "base_during": window(base, start, end),
         "spike_group_during": window(spike, start, end + 10),
         "all_during": window(df, start, end),
@@ -341,7 +351,7 @@ def comparison_chart(local: dict, remote: dict, shots: Path) -> str:
     for ax, key, title in ((axes[0], "avg_ms", "Promedio (ms)"), (axes[1], "p95_ms", "p95 (ms)")):
         ax.bar(x - 0.2, [local[lbl][key] for lbl in labels], 0.38, color=SERIES[0], label="API local (localhost)")
         ax.bar(x + 0.2, [remote[lbl][key] for lbl in labels], 0.38, color=SERIES[1], label="JSONPlaceholder (internet)")
-        ax.set_xticks(x, [lbl.replace(" /", "\n/") for lbl in labels], fontsize=7.5)
+        ax.set_xticks(x, [SHORT[lbl] for lbl in labels], fontsize=8)
         ax.set_title(title, loc="left")
         ax.grid(axis="x", visible=False)
     axes[0].legend(loc="upper left", fontsize=8)
