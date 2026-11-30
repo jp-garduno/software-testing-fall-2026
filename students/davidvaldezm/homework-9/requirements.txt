@@ -2,7 +2,6 @@ fastapi==0.115.12
 uvicorn==0.34.2
 PyMySQL==1.1.1
 boto3==1.38.23
-cryptography==44.0.3
 psutil==7.2.2
 matplotlib==3.11.2
 pytest==9.2.0
