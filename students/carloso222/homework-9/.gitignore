@@ -1,0 +1,7 @@
+# Short CI runs (scripts/run-tests.sh --ci) and Python caches
+results/ci/
+__pycache__/
+
+# The HTML dashboards need their bundled CSS and JavaScript, which JMeter puts in
+# dist/ folders, and the repository's root .gitignore ignores every dist/ folder.
+!results/*_report/**/dist/
