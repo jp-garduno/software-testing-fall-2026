@@ -1,0 +1,51 @@
+name: To-Do API - Performance - David Valdez
+
+on:
+  push:
+    paths:
+      - "students/davidvaldezm/homework-9/**"
+      - ".github/workflows/davidvaldezm-homework-9.yml"
+  pull_request:
+    paths:
+      - "students/davidvaldezm/homework-9/**"
+      - ".github/workflows/davidvaldezm-homework-9.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  performance:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: students/davidvaldezm/homework-9
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - run: python -m pip install -r requirements.txt
+      - name: Download JMeter and verify SHA-512
+        run: |
+          curl -fsSLo /tmp/jmeter.tgz https://archive.apache.org/dist/jmeter/binaries/apache-jmeter-5.6.3.tgz
+          curl -fsSLo /tmp/jmeter.sha512 https://archive.apache.org/dist/jmeter/binaries/apache-jmeter-5.6.3.tgz.sha512
+          python -c "import hashlib,pathlib,re; expected=re.search(r'[a-fA-F0-9]{128}',pathlib.Path('/tmp/jmeter.sha512').read_text()).group(0); assert hashlib.sha512(pathlib.Path('/tmp/jmeter.tgz').read_bytes()).hexdigest()==expected.lower()"
+          tar -xzf /tmp/jmeter.tgz -C /tmp
+      - name: Check API behavior
+        run: python -m pytest -q tests
+      - name: Execute load profile
+        run: python scripts/run_suite.py --scenario load --profile ci --output results-ci --jmeter /tmp/apache-jmeter-5.6.3/bin/ApacheJMeter.jar
+      - name: Check performance regression
+        run: python scripts/check_sla.py --results results-ci --reference results/load_test_report/statistics.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: davidvaldezm-homework-9-performance
+          path: students/davidvaldezm/homework-9/results-ci/
+          retention-days: 14
