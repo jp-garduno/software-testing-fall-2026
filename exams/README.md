@@ -7,10 +7,10 @@ This course includes **three practical exams** throughout the semester. All exam
 | **Exam**   | **Week** | **Session** | **Coverage**    | **Duration** | **Submission**   | **Weight** |
 | ---------- | -------- | ----------- | --------------- | ------------ | ---------------- | ---------- |
 | **Exam 1** | Week 6   | Session 2   | Modules 1, 3, 4 | 90 minutes   | ZIP file, Canvas | 15%        |
-| **Exam 2** | Week 11  | Session 2   | Modules 4-6     | 90 minutes   | GitHub repo URL  | 15%        |
-| **Exam 3** | Week 16  | Session 2   | Modules 7-9     | 90 minutes   | GitHub repo URL  | 15%        |
+| **Exam 2** | Week 11  | Session 2   | Modules 4-6     | 90 minutes   | ZIP file, Canvas | 15%        |
+| **Exam 3** | Week 16  | Session 2   | Modules 7-9     | 100 minutes  | Files, Canvas    | 15%        |
 
-All three exams are **90 minutes**, taken inside a 2-hour class session. The extra time is deliberate slack, not exam time.
+Exams 1 and 2 are **90 minutes**; Exam 3 is **100 minutes**, 90 of work plus 10 to review or recover from a setback. All three are taken inside a 2-hour class session; the time left over is deliberate slack, not exam time.
 
 **Total Exam Weight**: 45% of final grade
 
@@ -83,41 +83,40 @@ All exams follow a similar structure:
 
 ---
 
-### Exam 2: Black Box, White Box & TDD
+### Exam 2: White Box Testing & TDD
 
-**Week 11, Session 2**
+**Week 11, Session 2 — 90 minutes — 2 exercises, 100 points**
 
 **Coverage**:
 
-- Black box test design (30%)
-- White box testing with coverage (40%)
-- TDD implementation (30%)
+- White box testing: coverage, mocks and finding defects (55%)
+- TDD: implementing a new rule test by test (45%)
 
 **Sample Tasks**:
 
-- Design test cases using black box techniques
-- Write unit tests achieving high coverage
-- Implement feature using TDD
-- Analyze and improve code coverage
+- Map the decisions of a module and reach 100% statement and branch coverage
+- Replace an external service with mocks and check how it is called
+- Find defects that full coverage alone does not reveal, and mark them as known failures
+- Implement a rule with TDD, one red `test:` commit and one green `feat:` commit per requirement
 
 ---
 
 ### Exam 3: Data-Driven, System & Performance Testing
 
-**Week 16, Session 2**
+**Week 16, Session 2 — 100 minutes — 3 exercises, 100 points**
 
 **Coverage**:
 
-- System-level testing (BDD, Selenium/Playwright) (50%)
-- Performance testing with JMeter (25%)
-- Integration challenge (25%)
+- System testing: BDD scenarios, Page Object Model and E2E tests with Selenium or Playwright (45%)
+- Data-driven testing: a parameterized test that reads its cases from a CSV file (25%)
+- Performance testing with JMeter, against a server that runs on your own machine (30%)
 
 **Sample Tasks**:
 
-- Write E2E tests for web application
-- Create BDD scenarios
-- Design performance test plan
-- Execute and analyze load tests
+- Write a `.feature` file with a `Scenario Outline` and automate it with Behave or Cucumber-js
+- Keep every locator in page objects and use explicit waits instead of fixed sleeps
+- Generate one test case per row of a data file and add rows of your own
+- Build a JMeter plan with a CSV Data Set Config and assertions, run it from the command line and compare a baseline run with a load run against an SLA
 
 ---
 
@@ -146,7 +145,7 @@ All exams follow a similar structure:
 - ❌ Not reading instructions carefully
 - ❌ Spending too much time on one problem
 - ❌ Not testing your code before submission
-- ❌ Forgetting to commit and push your work, or zipping the wrong folder
+- ❌ Zipping the wrong folder, or leaving out a hidden folder such as `.git/` when the exam asks for it
 - ❌ Not including required files or documentation
 - ❌ Leaving code in broken state
 
@@ -163,31 +162,21 @@ Submission differs by exam. The exact file names, folder structure and checklist
 - The Git exercise requires the hidden `.git/` folder to be inside the ZIP
 - Evidence files (linter and Git output) included as specified in the statement
 
-### Exams 2 and 3 — GitHub repository URL
+### Exam 2 — ZIP file on Canvas
 
-1. **GitHub Repository**:
+- One folder named after you, containing one subfolder per exercise, zipped and uploaded to the Canvas assignment;
+  **no repository URL**
+- The TDD exercise is a local Git repository: its hidden `.git/` folder must be inside the ZIP, because the history
+  is graded commit by commit
+- Evidence files (coverage output and `git log`) included as specified in the statement
+- No `node_modules/` in the ZIP
 
-   - Create a repository for the exam
-   - Commit your work regularly
-   - Push final version before deadline
-   - Include proper README
+### Exam 3 — exercise files on Canvas
 
-2. **Code**:
-
-   - All code should run without errors
-   - Include all dependencies (requirements.txt, package.json)
-   - Proper project structure
-
-3. **Documentation**:
-
-   - README with setup instructions
-   - Comments in code where necessary
-   - Test execution results
-
-4. **Submission**:
-   - Submit repository URL on Canvas
-   - Ensure repository is accessible
-   - Submit before deadline (no late submissions)
+- One file per exercise, uploaded to the Canvas assignment; **no repository URL and no Git repository**
+- An exercise with more than one file goes in a ZIP of its own
+- Evidence files (test runs, JMeter results and report) included as specified in the statement
+- No `node_modules/`, virtual environments or downloaded browsers in the ZIPs
 
 ---
 
@@ -195,33 +184,14 @@ Submission differs by exam. The exact file names, folder structure and checklist
 
 **The authoritative rubric is the one published with each exam in Canvas**, broken down per exercise. Exam 1, for example, is graded with a per-criterion rubric inside each of its three exercises, and it does not use the breakdown below — it has no code to run and no automated tests to write.
 
-The following is the default breakdown for exams whose deliverable is a working, tested codebase (Exams 2 and 3):
+Exams 2 and 3 work the same way: each exercise has its own criteria and points in the statement. Across them, these
+are the things that earn the points:
 
-### Functionality (40%)
-
-- Code works as specified
-- All requirements met
-- No critical bugs
-
-### Testing Quality (30%)
-
-- Tests are comprehensive
-- Good coverage
-- Tests actually validate functionality
-
-### Code Quality (20%)
-
-- Clean, readable code
-- Proper structure and organization
-- Follows best practices
-- Good naming conventions
-
-### Documentation (10%)
-
-- Clear README
-- Proper comments
-- Test documentation
-- Setup instructions
+- **Tests that check what the specification says**, with the exact expected values, not just that the code runs
+- **Tests that pass when run**, with the evidence the statement asks for
+- **Clean structure**: no duplicated logic, clear names, and the separation the exam asks for (for example, page
+  objects in Exam 3)
+- **The required files and documentation**, named and placed as the statement says
 
 ---
 
@@ -231,8 +201,7 @@ Before each exam, ensure you have:
 
 ### For All Exams
 
-- [ ] Git installed and configured
-- [ ] GitHub account set up (Exams 2 and 3)
+- [ ] Git installed and configured (Exams 1 and 2)
 - [ ] Code editor (VS Code recommended)
 - [ ] Internet connection
 
@@ -253,7 +222,8 @@ You do **not** need to install or run pre-commit for Exam 1: the configuration f
 ### For Exam 3
 
 - [ ] Selenium or Playwright set up
-- [ ] JMeter installed
+- [ ] JMeter 5.6 installed, with Java
+- [ ] Python 3: the Exam 3 server needs it even if you work in JavaScript
 - [ ] Behave (Python) or Cucumber (JS) configured
 - [ ] WebDriver downloaded
 
