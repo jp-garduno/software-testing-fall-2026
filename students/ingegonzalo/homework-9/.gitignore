@@ -1,0 +1,7 @@
+# .gitignore
+__pycache__/
+*.pyc
+.venv/
+jmeter.log
+results/*.log
+ci_results/
