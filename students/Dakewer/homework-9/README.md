@@ -1,0 +1,89 @@
+# Homework 9: Performance Test Strategy and Execution
+
+Load, stress and spike tests of a Python blog REST API (Option B) with Apache JMeter.
+
+## Documents
+
+| File | Content |
+|---|---|
+| [PERFORMANCE_STRATEGY.md](PERFORMANCE_STRATEGY.md) | Requirements, scenarios, user journey, success criteria |
+| [RESULTS.md](RESULTS.md) | Measurements and screenshots |
+| [ANALYSIS_REPORT.md](ANALYSIS_REPORT.md) | Analysis, bottlenecks, recommendations |
+| [PERFORMANCE_REPORT.md](PERFORMANCE_REPORT.md) | Final report, including bonus options C and D |
+
+## Layout
+
+```
+app/          API (app.py) and database seeding (seed.py)
+jmeter/       load_test.jmx, stress_test.jmx, spike_test.jmx, capacity_benchmark.jmx, data/
+scripts/      run, monitor, analyse and generate (all Python)
+results/      .jtl files, monitor data, logs, HTML reports, benchmark/, optimized/
+screenshots/  JMeter Aggregate Reports and charts
+```
+
+## Setup
+
+1. Python 3.10 or later.
+2. Java and Apache JMeter. A current 5.x release is recommended; download it from
+   <https://jmeter.apache.org/download_jmeter.cgi>.
+3. Install the Python packages:
+
+```bash
+python -m venv .venv
+source .venv/bin/activate        # Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+```
+
+## Run
+
+You do not need to start the API yourself: the runner creates the database, starts the
+server on port 8000, monitors it and stops it. Port 8000 (and UDP 4445) must be free.
+
+```bash
+# Quick check that everything works (about 4 minutes)
+python scripts/run_tests.py --quick --out results/quick --jmeter /path/to/jmeter/bin/jmeter
+
+# Full runs (15 to 25 minutes). THIS OVERWRITES the files in results/
+python scripts/run_tests.py --jmeter /path/to/jmeter/bin/jmeter
+
+# Compare the fixes, then rebuild charts and summaries
+python scripts/benchmark_fixes.py --jmeter /path/to/jmeter/bin/jmeter
+python scripts/analyze.py
+```
+
+On Windows pass `--jmeter C:\path\to\jmeter\bin\jmeter.bat`.
+
+```bash
+# The spike test with the fixes enabled (writes results/optimized/)
+python scripts/run_tests.py spike --with-fixes --jmeter /path/to/jmeter/bin/jmeter
+```
+
+The four `.md` documents describe the committed results. If you rerun the tests, the
+numbers will differ and the documents must be updated.
+
+## Opening the plans in the JMeter GUI
+
+Start the API (`python app/seed.py`, then `python app/app.py`) and open a file from
+`jmeter/`. Use the GUI only to inspect or debug. The `.jmx` files are produced by
+`python scripts/generate_test_plans.py`; edit that script, because regenerating overwrites
+manual changes.
+
+Parameters can be overridden with `-J`, for example `-Jusers=50 -Jduration=60`.
+
+## HTML reports
+
+- With JMeter 3.0 or later the runner produces the official JMeter dashboard
+  (`jmeter -g results.jtl -o report/`).
+- The committed reports come from `scripts/html_report.py`, because they were run with
+  JMeter 2.13.
+
+## Compatibility
+
+Executed and verified on Linux with JMeter 2.13. **Not verified:** JMeter 5.x, Windows and
+macOS. On Windows the runner uses Waitress instead of Gunicorn and does not pin CPU cores,
+so results will not be directly comparable.
+
+## Notes
+
+- `results/benchmark/*.jtl.gz` are compressed to save space.
+- Only test systems you own or are allowed to test.

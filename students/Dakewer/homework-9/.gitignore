@@ -1,0 +1,4 @@
+__pycache__/
+app/blog.db*
+jmeter/.quick_stress.jmx
+results/quick/
