@@ -1,0 +1,202 @@
+name: JMeter Performance Tests - Necross12 (Homework 9)
+
+on:
+  push:
+    branches: [ main, master, 'feat/Necross12/**' ]
+    paths:
+      - 'students/Necross12/homework-9/**'
+      - '.github/workflows/homework-necross.yml'
+  pull_request:
+    paths:
+      - 'students/Necross12/homework-9/**'
+      - '.github/workflows/homework-necross.yml'
+  workflow_dispatch:
+    inputs:
+      test_suite:
+        description: 'Suite a ejecutar (all, load, spike, stress)'
+        required: true
+        default: 'all'
+        type: choice
+        options:
+          - all
+          - load
+          - spike
+          - stress
+
+# Si llega un push nuevo mientras corre otro, se cancela el anterior
+concurrency:
+  group: jmeter-necross-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  JMETER_VERSION: "5.6.3"
+  WORK_DIR: "students/Necross12/homework-9"
+  # Regresión: falla si el p95 empeora más de este % respecto a jmeter/baseline.json
+  # (margen amplio porque el runner de GitHub usa una red distinta a la de la ejecución local)
+  REGRESSION_TOLERANCE_PCT: "75"
+
+jobs:
+  performance-tests:
+    name: Ejecutar Pruebas JMeter (${{ matrix.test.name }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    # Evita que load + spike + stress saturen JSONPlaceholder al mismo tiempo
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        test:
+          - name: load
+            jmx: jmeter/load_test.jmx
+            jtl: results/load_test_results.jtl
+            report: results/load_test_report
+            # Load Test: p95 < 800ms GET / < 1000ms POST-PUT, errores < 1%
+            max_error_pct: "1.0"
+            max_p95_ms: "1000"
+            max_avg_ms: ""
+          - name: spike
+            jmx: jmeter/spike_test.jmx
+            jtl: results/spike_test_results.jtl
+            report: results/spike_test_report
+            # Spike Test: errores < 5% y p95 < 1500ms incluso durante la ráfaga
+            max_error_pct: "5.0"
+            max_p95_ms: "1500"
+            max_avg_ms: ""
+          - name: stress
+            jmx: jmeter/stress_test.jmx
+            jtl: results/stress_test_results.jtl
+            report: results/stress_test_report
+            # Stress Test: criterio de salida errores > 5% o promedio > 3000ms
+            max_error_pct: "5.0"
+            max_p95_ms: "3000"
+            max_avg_ms: "3000"
+
+    steps:
+      - name: Checkout del repositorio
+        if: github.event.inputs.test_suite == '' || github.event.inputs.test_suite == 'all' || github.event.inputs.test_suite == matrix.test.name
+        uses: actions/checkout@v4
+
+      - name: Configurar Java 17 (requerido por JMeter 5.6.3)
+        if: github.event.inputs.test_suite == '' || github.event.inputs.test_suite == 'all' || github.event.inputs.test_suite == matrix.test.name
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+
+      - name: Cachear instalación de Apache JMeter ${{ env.JMETER_VERSION }}
+        if: github.event.inputs.test_suite == '' || github.event.inputs.test_suite == 'all' || github.event.inputs.test_suite == matrix.test.name
+        id: cache-jmeter
+        uses: actions/cache@v4
+        with:
+          path: apache-jmeter-${{ env.JMETER_VERSION }}
+          key: jmeter-${{ runner.os }}-${{ env.JMETER_VERSION }}
+
+      - name: Descargar e instalar Apache JMeter ${{ env.JMETER_VERSION }}
+        if: steps.cache-jmeter.outputs.cache-hit != 'true' && (github.event.inputs.test_suite == '' || github.event.inputs.test_suite == 'all' || github.event.inputs.test_suite == matrix.test.name)
+        run: |
+          wget -q https://archive.apache.org/dist/jmeter/binaries/apache-jmeter-${{ env.JMETER_VERSION }}.tgz
+          tar -xzf apache-jmeter-${{ env.JMETER_VERSION }}.tgz
+          rm apache-jmeter-${{ env.JMETER_VERSION }}.tgz
+
+      - name: Ejecutar plan ${{ matrix.test.jmx }} en modo CLI (Non-GUI)
+        if: github.event.inputs.test_suite == '' || github.event.inputs.test_suite == 'all' || github.event.inputs.test_suite == matrix.test.name
+        # Se borran el JTL y el reporte HTML versionados en el repo: si existen, JMeter
+        # falla con "folder is not empty" y agrega muestras al JTL viejo.
+        # No se usa -f porque también intenta borrar el archivo de los listeners del plan
+        # (Aggregate Report / View Results Tree sin filename) y aborta la ejecución.
+        run: |
+          rm -rf ${{ env.WORK_DIR }}/${{ matrix.test.jtl }} ${{ env.WORK_DIR }}/${{ matrix.test.report }}
+          ./apache-jmeter-${{ env.JMETER_VERSION }}/bin/jmeter -n \
+            -t ${{ env.WORK_DIR }}/${{ matrix.test.jmx }} \
+            -l ${{ env.WORK_DIR }}/${{ matrix.test.jtl }} \
+            -e -o ${{ env.WORK_DIR }}/${{ matrix.test.report }} \
+            -j ${{ env.WORK_DIR }}/jmeter.log
+
+      - name: Validar SLA y regresión contra baseline
+        if: github.event.inputs.test_suite == '' || github.event.inputs.test_suite == 'all' || github.event.inputs.test_suite == matrix.test.name
+        run: |
+          python3 - << 'EOF'
+          import csv, json, math, os, sys
+
+          name = "${{ matrix.test.name }}"
+          work = "${{ env.WORK_DIR }}"
+          jtl_path = f"{work}/${{ matrix.test.jtl }}"
+          max_err = float("${{ matrix.test.max_error_pct }}")
+          max_p95 = float("${{ matrix.test.max_p95_ms }}")
+          max_avg_raw = "${{ matrix.test.max_avg_ms }}"
+          max_avg = float(max_avg_raw) if max_avg_raw else None
+          tolerance = float("${{ env.REGRESSION_TOLERANCE_PCT }}")
+
+          def p95_of(values):
+              values = sorted(values)
+              return values[max(0, math.ceil(0.95 * len(values)) - 1)]
+
+          elapsed, errors, per_label = [], 0, {}
+          with open(jtl_path, encoding="utf-8") as f:
+              for row in csv.DictReader(f):
+                  # Las muestras "TX - ..." (Transaction Controller) agrupan dos
+                  # peticiones; se excluyen para no contar tiempos/errores dos veces.
+                  if row["label"].startswith("TX - "):
+                      continue
+                  ms = int(row["elapsed"])
+                  ok = row["success"].strip().lower() == "true"
+                  elapsed.append(ms)
+                  errors += 0 if ok else 1
+                  per_label.setdefault(row["label"], []).append((ms, ok))
+
+          total = len(elapsed)
+          if total == 0:
+              print("No se registraron muestras en el JTL.")
+              sys.exit(1)
+
+          p95 = p95_of(elapsed)
+          avg = sum(elapsed) / total
+          err_pct = errors / total * 100
+
+          with open(f"{work}/jmeter/baseline.json", encoding="utf-8") as f:
+              baseline = json.load(f)[name]
+          base_p95 = baseline["p95_ms"]
+          p95_limit_regr = base_p95 * (1 + tolerance / 100)
+          delta = (p95 - base_p95) / base_p95 * 100
+
+          checks = [
+              ("Tasa de error", f"{err_pct:.2f}%", f"<= {max_err}%", err_pct <= max_err),
+              ("p95 (SLA)", f"{p95} ms", f"<= {max_p95:.0f} ms", p95 <= max_p95),
+              ("p95 vs baseline", f"{p95} ms ({delta:+.1f}%)", f"<= {p95_limit_regr:.0f} ms (baseline {base_p95} ms +{tolerance:.0f}%)", p95 <= p95_limit_regr),
+          ]
+          if max_avg is not None:
+              checks.append(("Promedio", f"{avg:.1f} ms", f"<= {max_avg:.0f} ms", avg <= max_avg))
+
+          lines = [f"## JMeter `{name}` — {total} peticiones", "",
+                   "| Verificación | Resultado | Límite | Estado |", "|---|---:|---|:---:|"]
+          lines += [f"| {c} | {v} | {l} | {'✅' if ok else '❌'} |" for c, v, l, ok in checks]
+          lines += ["", "| Endpoint | Muestras | Promedio (ms) | p95 (ms) | Errores |", "|---|---:|---:|---:|---:|"]
+          for label, samples in sorted(per_label.items()):
+              t = [s[0] for s in samples]
+              e = sum(1 for s in samples if not s[1])
+              lines.append(f"| `{label}` | {len(t)} | {sum(t)/len(t):.1f} | {p95_of(t)} | {e} ({e/len(t)*100:.2f}%) |")
+          report = "\n".join(lines)
+          print(report)
+
+          summary = os.environ.get("GITHUB_STEP_SUMMARY")
+          if summary:
+              with open(summary, "a", encoding="utf-8") as f:
+                  f.write(report + "\n")
+
+          if not all(ok for *_, ok in checks):
+              print("❌ SLA incumplido o regresión de rendimiento detectada.")
+              sys.exit(1)
+          print("✅ SLA cumplido y sin regresión respecto al baseline.")
+          EOF
+
+      - name: Subir reporte HTML y JTL como artefactos
+        if: always() && (github.event.inputs.test_suite == '' || github.event.inputs.test_suite == 'all' || github.event.inputs.test_suite == matrix.test.name)
+        uses: actions/upload-artifact@v4
+        with:
+          name: jmeter-report-${{ matrix.test.name }}
+          path: |
+            ${{ env.WORK_DIR }}/${{ matrix.test.report }}
+            ${{ env.WORK_DIR }}/${{ matrix.test.jtl }}
+            ${{ env.WORK_DIR }}/jmeter.log
+          if-no-files-found: error
+          retention-days: 14

@@ -1,0 +1,6 @@
+{
+  "_descripcion": "p95 de referencia (ms) de la ejecucion local del 2026-11-30, sin contar muestras 'TX - '. El workflow falla si el p95 nuevo supera este valor + REGRESSION_TOLERANCE_PCT.",
+  "load":   { "p95_ms": 166, "avg_ms": 85.0, "error_pct": 0.09, "requests": 1063 },
+  "stress": { "p95_ms": 135, "avg_ms": 80.5, "error_pct": 0.0,  "requests": 3263 },
+  "spike":  { "p95_ms": 182, "avg_ms": 83.2, "error_pct": 0.0,  "requests": 636 }
+}

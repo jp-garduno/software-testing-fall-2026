@@ -1,0 +1,9 @@
+# Short CI runs (scripts/run-tests.sh --ci) and Python caches
+results/ci/
+__pycache__/
+
+# Raw results and HTML dashboards: about 200,000 generated lines, kept on the
+# test machine only. The summaries in results/summary/ and the images in
+# screenshots/ are generated from them and are committed.
+results/*.jtl
+results/*_test_report/

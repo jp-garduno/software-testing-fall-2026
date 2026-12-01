@@ -14,6 +14,13 @@ permissions:
 jobs:
   validate-submission:
     name: Validate Student Work
+    # A pull request whose source is this repository's own main branch is not a
+    # submission: every push to main counts as a push to it, so the validator
+    # reran over every student's work and failed on main's commits (PR #113,
+    # opened from main into a team branch).
+    if: >-
+      !(github.event.pull_request.head.repo.full_name == github.repository &&
+        github.event.pull_request.head.ref == github.event.repository.default_branch)
     runs-on: ubuntu-latest
     # Student tests run here; one that hangs should not hold a runner for the
     # default six hours.
@@ -27,6 +34,16 @@ jobs:
           allow-unsafe-pr-checkout: true
           # The submission's code runs in this job and nothing here needs git
           # credentials, so keep the token out of .git/config.
+          persist-credentials: false
+
+      # The course lint configuration comes from the default branch: a branch
+      # created before .github/grading/ existed has none.
+      - name: Checkout course grading configuration
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          path: .course-config
+          sparse-checkout: .github/grading
           persist-credentials: false
 
       # No dependency cache: this runs untrusted code in the base repository's
@@ -79,8 +96,8 @@ jobs:
         id: validate
         run: |
           set +e
-          COURSE_PYLINTRC="$GITHUB_WORKSPACE/.github/grading/pylintrc"
-          COURSE_ESLINTRC="$GITHUB_WORKSPACE/.github/grading/eslintrc.json"
+          COURSE_PYLINTRC="$GITHUB_WORKSPACE/.course-config/.github/grading/pylintrc"
+          COURSE_ESLINTRC="$GITHUB_WORKSPACE/.course-config/.github/grading/eslintrc.json"
           RESULTS="$RUNNER_TEMP/validation.md"
           LOGS="$RUNNER_TEMP/logs"
           mkdir -p "$LOGS"
