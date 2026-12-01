@@ -1,0 +1,23 @@
+{
+  "test": "3_index_join_cache",
+  "started_ms": 1796088742165,
+  "wall_seconds": 46.5,
+  "properties": {
+    "users": 20,
+    "duration": 40
+  },
+  "exit_criterion": null,
+  "after_test": {
+    "server_process_alive": true,
+    "/health": {
+      "status": 200,
+      "ms": 3.0
+    },
+    "/posts/1/comments": {
+      "status": 200,
+      "ms": 2.3
+    }
+  },
+  "cpu_pinning": true,
+  "python": "3.13.18"
+}

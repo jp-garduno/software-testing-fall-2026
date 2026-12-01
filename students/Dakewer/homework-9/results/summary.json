@@ -1,0 +1,1142 @@
+{
+  "load": {
+    "duration_s": 300.6,
+    "all": {
+      "GET /posts": {
+        "samples": 3624,
+        "avg": 2.1,
+        "median": 2.0,
+        "p90": 3.0,
+        "p95": 5.0,
+        "p99": 8.0,
+        "min": 1,
+        "max": 109,
+        "std": 2.4,
+        "errors": 0,
+        "error_pct": 0.0,
+        "rps": 12.1,
+        "kb_s": 294.8
+      },
+      "GET /posts/{id}": {
+        "samples": 5741,
+        "avg": 1.2,
+        "median": 1.0,
+        "p90": 2.0,
+        "p95": 3.0,
+        "p99": 6.0,
+        "min": 0,
+        "max": 16,
+        "std": 1.1,
+        "errors": 0,
+        "error_pct": 0.0,
+        "rps": 19.1,
+        "kb_s": 8.0
+      },
+      "GET /posts/{id}/comments": {
+        "samples": 2847,
+        "avg": 19.4,
+        "median": 16.0,
+        "p90": 29.0,
+        "p95": 34.0,
+        "p99": 49.5,
+        "min": 12,
+        "max": 87,
+        "std": 7.5,
+        "errors": 0,
+        "error_pct": 0.0,
+        "rps": 9.5,
+        "kb_s": 3.7
+      },
+      "POST /posts": {
+        "samples": 1420,
+        "avg": 1.4,
+        "median": 1.0,
+        "p90": 2.0,
+        "p95": 4.0,
+        "p99": 7.0,
+        "min": 0,
+        "max": 22,
+        "std": 1.4,
+        "errors": 0,
+        "error_pct": 0.0,
+        "rps": 4.7,
+        "kb_s": 2.0
+      },
+      "PUT /posts/{id}": {
+        "samples": 692,
+        "avg": 1.3,
+        "median": 1.0,
+        "p90": 2.0,
+        "p95": 3.0,
+        "p99": 6.0,
+        "min": 0,
+        "max": 10,
+        "std": 1.1,
+        "errors": 0,
+        "error_pct": 0.0,
+        "rps": 2.3,
+        "kb_s": 0.9
+      },
+      "TOTAL": {
+        "samples": 14324,
+        "avg": 5.0,
+        "median": 1.0,
+        "p90": 16.0,
+        "p95": 21.0,
+        "p99": 34.0,
+        "min": 0,
+        "max": 109,
+        "std": 8.0,
+        "errors": 0,
+        "error_pct": 0.0,
+        "rps": 47.6,
+        "kb_s": 309.3
+      }
+    },
+    "steady": {
+      "GET /posts": {
+        "samples": 3375,
+        "avg": 2.0,
+        "median": 2.0,
+        "p90": 3.0,
+        "p95": 4.0,
+        "p99": 7.3,
+        "min": 1,
+        "max": 45,
+        "std": 1.5,
+        "errors": 0,
+        "error_pct": 0.0,
+        "rps": 12.5,
+        "kb_s": 300.4
+      },
+      "GET /posts/{id}": {
+        "samples": 5390,
+        "avg": 1.1,
+        "median": 1.0,
+        "p90": 2.0,
+        "p95": 3.0,
+        "p99": 6.0,
+        "min": 0,
+        "max": 16,
+        "std": 1.1,
+        "errors": 0,
+        "error_pct": 0.0,
+        "rps": 19.9,
+        "kb_s": 8.3
+      },
+      "GET /posts/{id}/comments": {
+        "samples": 2694,
+        "avg": 19.5,
+        "median": 16.0,
+        "p90": 29.0,
+        "p95": 34.0,
+        "p99": 50.0,
+        "min": 12,
+        "max": 87,
+        "std": 7.6,
+        "errors": 0,
+        "error_pct": 0.0,
+        "rps": 10.0,
+        "kb_s": 2.0
+      },
+      "POST /posts": {
+        "samples": 1356,
+        "avg": 1.3,
+        "median": 1.0,
+        "p90": 2.0,
+        "p95": 4.0,
+        "p99": 7.0,
+        "min": 0,
+        "max": 22,
+        "std": 1.4,
+        "errors": 0,
+        "error_pct": 0.0,
+        "rps": 5.0,
+        "kb_s": 2.1
+      },
+      "PUT /posts/{id}": {
+        "samples": 691,
+        "avg": 1.3,
+        "median": 1.0,
+        "p90": 2.0,
+        "p95": 3.0,
+        "p99": 6.0,
+        "min": 0,
+        "max": 10,
+        "std": 1.1,
+        "errors": 0,
+        "error_pct": 0.0,
+        "rps": 2.6,
+        "kb_s": 1.0
+      },
+      "TOTAL": {
+        "samples": 13506,
+        "avg": 5.0,
+        "median": 1.0,
+        "p90": 16.0,
+        "p95": 21.0,
+        "p99": 34.0,
+        "min": 0,
+        "max": 87,
+        "std": 8.1,
+        "errors": 0,
+        "error_pct": 0.0,
+        "rps": 49.9,
+        "kb_s": 313.6
+      }
+    },
+    "resources": {
+      "server_cpu_pct": {
+        "avg": 19.1,
+        "p95": 28.0,
+        "max": 34.9
+      },
+      "server_rss_mb": {
+        "avg": 118.1,
+        "p95": 121.6,
+        "max": 124.0
+      },
+      "jmeter_cpu_pct": {
+        "avg": 4.0,
+        "p95": 11.0,
+        "max": 70.8
+      },
+      "jmeter_rss_mb": {
+        "avg": 293.9,
+        "p95": 309.1,
+        "max": 309.1
+      },
+      "system_cpu_pct": {
+        "avg": 12.9,
+        "p95": 19.1,
+        "max": 49.3
+      },
+      "loopback_mb_s": {
+        "avg": 0.3,
+        "p95": 0.5,
+        "max": 0.6
+      },
+      "db_queries": {
+        "avg": 1295.1,
+        "p95": 1845.2,
+        "max": 2357.1
+      },
+      "db_time_ms": {
+        "avg": 189.8,
+        "p95": 315.0,
+        "max": 462.8
+      },
+      "db_file_mb": {
+        "avg": 42.9,
+        "p95": 43.9,
+        "max": 43.9
+      }
+    },
+    "sla_breaches": 0
+  },
+  "stress": {
+    "duration_s": 519.6,
+    "total": {
+      "samples": 135872,
+      "avg": 1618.3,
+      "median": 1376.0,
+      "p90": 3681.0,
+      "p95": 4184.4,
+      "p99": 5004.0,
+      "min": 0,
+      "max": 5107,
+      "std": 1433.3,
+      "errors": 2224,
+      "error_pct": 1.64,
+      "rps": 261.5,
+      "kb_s": 1654.1
+    },
+    "samples_after_stop_excluded": 2043,
+    "after_test": {
+      "server_process_alive": true,
+      "/health": {
+        "status": 200,
+        "ms": 3.5
+      },
+      "/posts/1/comments": {
+        "status": 200,
+        "ms": 18.6
+      }
+    },
+    "steps": [
+      {
+        "step": 1,
+        "users": 200,
+        "seconds": 45,
+        "throughput_rps": 99.4,
+        "successful_rps": 99.4,
+        "avg_ms": 8.0,
+        "p95_ms": 38.0,
+        "error_pct": 0.0,
+        "server_cpu_pct": 38.3,
+        "jmeter_cpu_pct": 16.6,
+        "server_rss_mb": 133.7
+      },
+      {
+        "step": 2,
+        "users": 400,
+        "seconds": 45,
+        "throughput_rps": 198.7,
+        "successful_rps": 198.7,
+        "avg_ms": 12.4,
+        "p95_ms": 63.0,
+        "error_pct": 0.0,
+        "server_cpu_pct": 67.3,
+        "jmeter_cpu_pct": 15.1,
+        "server_rss_mb": 139.7
+      },
+      {
+        "step": 3,
+        "users": 600,
+        "seconds": 45,
+        "throughput_rps": 281.4,
+        "successful_rps": 281.4,
+        "avg_ms": 116.9,
+        "p95_ms": 608.0,
+        "error_pct": 0.0,
+        "server_cpu_pct": 92.5,
+        "jmeter_cpu_pct": 12.2,
+        "server_rss_mb": 140.9
+      },
+      {
+        "step": 4,
+        "users": 800,
+        "seconds": 45,
+        "throughput_rps": 307.5,
+        "successful_rps": 307.5,
+        "avg_ms": 583.9,
+        "p95_ms": 1467.0,
+        "error_pct": 0.0,
+        "server_cpu_pct": 99.5,
+        "jmeter_cpu_pct": 12.3,
+        "server_rss_mb": 142.5
+      },
+      {
+        "step": 5,
+        "users": 1000,
+        "seconds": 45,
+        "throughput_rps": 305.3,
+        "successful_rps": 305.3,
+        "avg_ms": 1225.6,
+        "p95_ms": 2301.0,
+        "error_pct": 0.0,
+        "server_cpu_pct": 99.3,
+        "jmeter_cpu_pct": 11.5,
+        "server_rss_mb": 143.7
+      },
+      {
+        "step": 6,
+        "users": 1200,
+        "seconds": 45,
+        "throughput_rps": 289.0,
+        "successful_rps": 289.0,
+        "avg_ms": 2148.4,
+        "p95_ms": 3147.0,
+        "error_pct": 0.0,
+        "server_cpu_pct": 99.3,
+        "jmeter_cpu_pct": 11.1,
+        "server_rss_mb": 145.2
+      },
+      {
+        "step": 7,
+        "users": 1400,
+        "seconds": 45,
+        "throughput_rps": 273.7,
+        "successful_rps": 273.7,
+        "avg_ms": 3076.4,
+        "p95_ms": 4129.0,
+        "error_pct": 0.0,
+        "server_cpu_pct": 99.3,
+        "jmeter_cpu_pct": 10.4,
+        "server_rss_mb": 146.3
+      },
+      {
+        "step": 8,
+        "users": 1600,
+        "seconds": 45,
+        "throughput_rps": 307.0,
+        "successful_rps": 307.0,
+        "avg_ms": 3198.4,
+        "p95_ms": 4293.0,
+        "error_pct": 0.0,
+        "server_cpu_pct": 99.4,
+        "jmeter_cpu_pct": 11.2,
+        "server_rss_mb": 147.4
+      },
+      {
+        "step": 9,
+        "users": 1800,
+        "seconds": 30,
+        "throughput_rps": 292.2,
+        "successful_rps": 217.1,
+        "avg_ms": 4245.1,
+        "p95_ms": 5005.0,
+        "error_pct": 25.68,
+        "server_cpu_pct": 99.4,
+        "jmeter_cpu_pct": 17.3,
+        "server_rss_mb": 149.5
+      }
+    ],
+    "first_p95_over_sla": {
+      "t": 130,
+      "users": 600,
+      "rps": 255.4,
+      "p95": 674,
+      "error_pct": 0.0
+    },
+    "first_error": {
+      "t": 502.7,
+      "users": 1800,
+      "code": "Non HTTP response code: java.net.SocketTimeoutException",
+      "message": "Non HTTP response message: Read timed out",
+      "label": "GET /posts/{id}/comments"
+    },
+    "first_interval_over_5pct": {
+      "t": 500,
+      "users": 1800,
+      "rps": 264.6,
+      "p95": 5005,
+      "error_pct": 26.23
+    },
+    "exit_criterion": {
+      "stopped_at_ms": 1796089315128,
+      "breach_started_ms": 1796089300071,
+      "window_error_rate": 0.4448,
+      "stopped_at_s": 519.6,
+      "breach_started_s": 504.6
+    },
+    "error_kinds": {
+      "Non HTTP response code: java.net.SocketTimeoutException": 2224
+    },
+    "errors_by_endpoint": {
+      "GET /posts/{id}": 740,
+      "GET /posts/{id}/comments": 610,
+      "GET /posts": 537,
+      "POST /posts": 259,
+      "PUT /posts/{id}": 78
+    },
+    "peak_rps": 377.6,
+    "peak_ok_rps": 377.6,
+    "max_users": 1800,
+    "resources": {
+      "server_cpu_pct": {
+        "avg": 86.5,
+        "p95": 100.6,
+        "max": 101.6
+      },
+      "server_rss_mb": {
+        "avg": 141.5,
+        "p95": 148.0,
+        "max": 149.6
+      },
+      "jmeter_cpu_pct": {
+        "avg": 13.7,
+        "p95": 24.0,
+        "max": 87.7
+      },
+      "jmeter_rss_mb": {
+        "avg": 690.7,
+        "p95": 967.6,
+        "max": 1091.2
+      },
+      "system_cpu_pct": {
+        "avg": 51.7,
+        "p95": 60.8,
+        "max": 82.6
+      },
+      "loopback_mb_s": {
+        "avg": 1.8,
+        "p95": 2.8,
+        "max": 4.2
+      },
+      "db_queries": {
+        "avg": 6936.7,
+        "p95": 10886.8,
+        "max": 15526.8
+      },
+      "db_time_ms": {
+        "avg": 10059.2,
+        "p95": 15045.5,
+        "max": 16890.3
+      },
+      "db_file_mb": {
+        "avg": 66.9,
+        "p95": 109.8,
+        "max": 115.0
+      }
+    }
+  },
+  "spike": {
+    "duration_s": 210.3,
+    "phases": {
+      "before": {
+        "samples": 1125,
+        "avg": 5.6,
+        "median": 2.0,
+        "p90": 17.0,
+        "p95": 21.0,
+        "p99": 34.8,
+        "min": 0,
+        "max": 62,
+        "std": 8.0,
+        "errors": 0,
+        "error_pct": 0.0,
+        "rps": 25.2,
+        "kb_s": 176.5
+      },
+      "spike (30 s)": {
+        "samples": 7478,
+        "avg": 1305.5,
+        "median": 344.0,
+        "p90": 5002.0,
+        "p95": 5004.0,
+        "p99": 5006.0,
+        "min": 0,
+        "max": 5035,
+        "std": 1710.5,
+        "errors": 808,
+        "error_pct": 10.81,
+        "rps": 249.3,
+        "kb_s": 1605.6
+      },
+      "after": {
+        "samples": 3022,
+        "avg": 26.3,
+        "median": 2.0,
+        "p90": 18.0,
+        "p95": 22.0,
+        "p99": 1227.2,
+        "min": 0,
+        "max": 1805,
+        "std": 169.2,
+        "errors": 0,
+        "error_pct": 0.0,
+        "rps": 25.1,
+        "kb_s": 158.0
+      }
+    },
+    "spike_start_s": 59.6,
+    "first_error_after_start_s": 14.4,
+    "last_error_after_start_s": 23.5,
+    "total": {
+      "samples": 11848,
+      "avg": 831.3,
+      "median": 15.0,
+      "p90": 3248.3,
+      "p95": 5003.0,
+      "p99": 5005.0,
+      "min": 0,
+      "max": 5035,
+      "std": 1496.2,
+      "errors": 808,
+      "error_pct": 6.82,
+      "rps": 56.4,
+      "kb_s": 369.8
+    },
+    "recovery_s": 2.3789999999999907,
+    "peak_users": 850,
+    "peak_p95_ms": 5006,
+    "last_spike_request_end_s": 91.6,
+    "spike_phase_by_endpoint": {
+      "GET /posts": {
+        "samples": 2157,
+        "avg": 1352.5,
+        "median": 64.0,
+        "p90": 5004.0,
+        "p95": 5005.0,
+        "p99": 5006.0,
+        "min": 1,
+        "max": 5035,
+        "std": 1935.1,
+        "errors": 368,
+        "error_pct": 17.06,
+        "rps": 71.9,
+        "kb_s": 1461.4
+      },
+      "GET /posts/{id}": {
+        "samples": 3025,
+        "avg": 823.9,
+        "median": 41.0,
+        "p90": 2714.8,
+        "p95": 4321.4,
+        "p99": 5005.0,
+        "min": 0,
+        "max": 5009,
+        "std": 1347.5,
+        "errors": 110,
+        "error_pct": 3.64,
+        "rps": 100.8,
+        "kb_s": 50.4
+      },
+      "GET /posts/{id}/comments": {
+        "samples": 1660,
+        "avg": 2156.9,
+        "median": 1772.0,
+        "p90": 5004.0,
+        "p95": 5005.0,
+        "p99": 5007.0,
+        "min": 16,
+        "max": 5032,
+        "std": 1834.6,
+        "errors": 322,
+        "error_pct": 19.4,
+        "rps": 55.3,
+        "kb_s": 84.4
+      },
+      "POST /posts": {
+        "samples": 609,
+        "avg": 1201.5,
+        "median": 1203.0,
+        "p90": 2579.2,
+        "p95": 2757.6,
+        "p99": 3745.6,
+        "min": 0,
+        "max": 5006,
+        "std": 1094.8,
+        "errors": 4,
+        "error_pct": 0.66,
+        "rps": 20.3,
+        "kb_s": 8.7
+      },
+      "PUT /posts/{id}": {
+        "samples": 27,
+        "avg": 1504.4,
+        "median": 1220.0,
+        "p90": 5004.4,
+        "p95": 5005.0,
+        "p99": 5005.7,
+        "min": 0,
+        "max": 5006,
+        "std": 1666.4,
+        "errors": 4,
+        "error_pct": 14.81,
+        "rps": 0.9,
+        "kb_s": 0.6
+      },
+      "TOTAL": {
+        "samples": 7478,
+        "avg": 1305.5,
+        "median": 344.0,
+        "p90": 5002.0,
+        "p95": 5004.0,
+        "p99": 5006.0,
+        "min": 0,
+        "max": 5035,
+        "std": 1710.5,
+        "errors": 808,
+        "error_pct": 10.81,
+        "rps": 249.3,
+        "kb_s": 1605.6
+      }
+    },
+    "error_kinds": {
+      "Non HTTP response code: java.net.SocketTimeoutException": 808
+    },
+    "resources": {
+      "server_cpu_pct": {
+        "avg": 22.2,
+        "p95": 99.6,
+        "max": 101.6
+      },
+      "server_rss_mb": {
+        "avg": 133.0,
+        "p95": 144.2,
+        "max": 144.2
+      },
+      "jmeter_cpu_pct": {
+        "avg": 8.1,
+        "p95": 38.0,
+        "max": 93.7
+      },
+      "jmeter_rss_mb": {
+        "avg": 417.4,
+        "p95": 504.1,
+        "max": 516.2
+      },
+      "system_cpu_pct": {
+        "avg": 16.3,
+        "p95": 62.0,
+        "max": 97.5
+      },
+      "loopback_mb_s": {
+        "avg": 0.4,
+        "p95": 1.3,
+        "max": 7.9
+      },
+      "db_queries": {
+        "avg": 1607.9,
+        "p95": 7055.6,
+        "max": 33975.0
+      },
+      "db_time_ms": {
+        "avg": 1661.8,
+        "p95": 13820.3,
+        "max": 16770.4
+      },
+      "db_file_mb": {
+        "avg": 42.2,
+        "p95": 43.7,
+        "max": 43.7
+      }
+    }
+  },
+  "spike_optimized": {
+    "duration_s": 210.0,
+    "phases": {
+      "before": {
+        "samples": 1119,
+        "avg": 1.2,
+        "median": 1.0,
+        "p90": 2.0,
+        "p95": 2.0,
+        "p99": 4.0,
+        "min": 0,
+        "max": 7,
+        "std": 0.7,
+        "errors": 0,
+        "error_pct": 0.0,
+        "rps": 25.1,
+        "kb_s": 186.3
+      },
+      "spike (30 s)": {
+        "samples": 11833,
+        "avg": 0.8,
+        "median": 1.0,
+        "p90": 1.0,
+        "p95": 2.0,
+        "p99": 5.0,
+        "min": 0,
+        "max": 45,
+        "std": 1.4,
+        "errors": 0,
+        "error_pct": 0.0,
+        "rps": 394.4,
+        "kb_s": 2899.8
+      },
+      "after": {
+        "samples": 3115,
+        "avg": 0.9,
+        "median": 1.0,
+        "p90": 1.0,
+        "p95": 2.0,
+        "p99": 3.0,
+        "min": 0,
+        "max": 41,
+        "std": 1.0,
+        "errors": 0,
+        "error_pct": 0.0,
+        "rps": 25.8,
+        "kb_s": 164.4
+      }
+    },
+    "spike_start_s": 59.5,
+    "first_error_after_start_s": null,
+    "last_error_after_start_s": null,
+    "total": {
+      "samples": 16293,
+      "avg": 0.9,
+      "median": 1.0,
+      "p90": 1.0,
+      "p95": 2.0,
+      "p99": 4.0,
+      "min": 0,
+      "max": 95,
+      "std": 1.7,
+      "errors": 0,
+      "error_pct": 0.0,
+      "rps": 77.6,
+      "kb_s": 560.8
+    },
+    "recovery_s": 0.4969999999999999,
+    "peak_users": 850,
+    "peak_p95_ms": 95,
+    "last_spike_request_end_s": 90.4,
+    "spike_phase_by_endpoint": {
+      "GET /posts": {
+        "samples": 3379,
+        "avg": 0.8,
+        "median": 1.0,
+        "p90": 1.0,
+        "p95": 2.0,
+        "p99": 6.0,
+        "min": 0,
+        "max": 45,
+        "std": 1.7,
+        "errors": 0,
+        "error_pct": 0.0,
+        "rps": 112.6,
+        "kb_s": 2803.5
+      },
+      "GET /posts/{id}": {
+        "samples": 5016,
+        "avg": 0.8,
+        "median": 1.0,
+        "p90": 1.0,
+        "p95": 2.0,
+        "p99": 4.0,
+        "min": 0,
+        "max": 44,
+        "std": 1.2,
+        "errors": 0,
+        "error_pct": 0.0,
+        "rps": 167.2,
+        "kb_s": 68.7
+      },
+      "GET /posts/{id}/comments": {
+        "samples": 2232,
+        "avg": 0.8,
+        "median": 1.0,
+        "p90": 1.0,
+        "p95": 2.0,
+        "p99": 5.0,
+        "min": 0,
+        "max": 34,
+        "std": 1.3,
+        "errors": 0,
+        "error_pct": 0.0,
+        "rps": 74.4,
+        "kb_s": 11.0
+      },
+      "POST /posts": {
+        "samples": 1104,
+        "avg": 0.9,
+        "median": 1.0,
+        "p90": 1.0,
+        "p95": 2.0,
+        "p99": 4.0,
+        "min": 0,
+        "max": 36,
+        "std": 1.3,
+        "errors": 0,
+        "error_pct": 0.0,
+        "rps": 36.8,
+        "kb_s": 15.3
+      },
+      "PUT /posts/{id}": {
+        "samples": 102,
+        "avg": 0.8,
+        "median": 1.0,
+        "p90": 1.0,
+        "p95": 2.0,
+        "p99": 3.0,
+        "min": 0,
+        "max": 4,
+        "std": 0.7,
+        "errors": 0,
+        "error_pct": 0.0,
+        "rps": 3.4,
+        "kb_s": 1.3
+      },
+      "TOTAL": {
+        "samples": 11833,
+        "avg": 0.8,
+        "median": 1.0,
+        "p90": 1.0,
+        "p95": 2.0,
+        "p99": 5.0,
+        "min": 0,
+        "max": 45,
+        "std": 1.4,
+        "errors": 0,
+        "error_pct": 0.0,
+        "rps": 394.4,
+        "kb_s": 2899.8
+      }
+    },
+    "error_kinds": {},
+    "resources": {
+      "server_cpu_pct": {
+        "avg": 4.6,
+        "p95": 21.4,
+        "max": 26.9
+      },
+      "server_rss_mb": {
+        "avg": 105.5,
+        "p95": 108.3,
+        "max": 108.3
+      },
+      "jmeter_cpu_pct": {
+        "avg": 7.4,
+        "p95": 43.3,
+        "max": 99.7
+      },
+      "jmeter_rss_mb": {
+        "avg": 397.7,
+        "p95": 474.3,
+        "max": 477.8
+      },
+      "system_cpu_pct": {
+        "avg": 6.8,
+        "p95": 27.9,
+        "max": 61.5
+      },
+      "loopback_mb_s": {
+        "avg": 0.6,
+        "p95": 3.7,
+        "max": 8.2
+      },
+      "db_queries": {
+        "avg": 56.5,
+        "p95": 325.6,
+        "max": 416.7
+      },
+      "db_time_ms": {
+        "avg": 2.8,
+        "p95": 14.4,
+        "max": 22.8
+      },
+      "db_file_mb": {
+        "avg": 44.6,
+        "p95": 46.1,
+        "max": 46.1
+      }
+    }
+  },
+  "benchmark": [
+    {
+      "config": "0_baseline",
+      "label": "ALL",
+      "samples": 11190,
+      "throughput_rps": 323.4,
+      "avg_ms": 61.8,
+      "p95_ms": 232.0,
+      "error_pct": 0.0,
+      "db_ms_per_request": 38.932
+    },
+    {
+      "config": "0_baseline",
+      "label": "GET /posts",
+      "samples": 2799,
+      "throughput_rps": 80.9,
+      "avg_ms": 24.9,
+      "p95_ms": 81.0,
+      "error_pct": 0.0,
+      "db_ms_per_request": null
+    },
+    {
+      "config": "0_baseline",
+      "label": "GET /posts/{id}",
+      "samples": 4476,
+      "throughput_rps": 129.4,
+      "avg_ms": 22.6,
+      "p95_ms": 78.0,
+      "error_pct": 0.0,
+      "db_ms_per_request": null
+    },
+    {
+      "config": "0_baseline",
+      "label": "GET /posts/{id}/comments",
+      "samples": 2238,
+      "throughput_rps": 64.7,
+      "avg_ms": 211.8,
+      "p95_ms": 298.2,
+      "error_pct": 0.0,
+      "db_ms_per_request": null
+    },
+    {
+      "config": "0_baseline",
+      "label": "POST /posts",
+      "samples": 1119,
+      "throughput_rps": 32.3,
+      "avg_ms": 31.0,
+      "p95_ms": 91.0,
+      "error_pct": 0.0,
+      "db_ms_per_request": null
+    },
+    {
+      "config": "0_baseline",
+      "label": "PUT /posts/{id}",
+      "samples": 558,
+      "throughput_rps": 16.1,
+      "avg_ms": 20.9,
+      "p95_ms": 66.3,
+      "error_pct": 0.0,
+      "db_ms_per_request": null
+    },
+    {
+      "config": "1_index",
+      "label": "ALL",
+      "samples": 70058,
+      "throughput_rps": 2025.4,
+      "avg_ms": 9.8,
+      "p95_ms": 37.0,
+      "error_pct": 0.0,
+      "db_ms_per_request": 0.928
+    },
+    {
+      "config": "1_index",
+      "label": "GET /posts",
+      "samples": 17516,
+      "throughput_rps": 506.4,
+      "avg_ms": 10.9,
+      "p95_ms": 39.0,
+      "error_pct": 0.0,
+      "db_ms_per_request": null
+    },
+    {
+      "config": "1_index",
+      "label": "GET /posts/{id}",
+      "samples": 28022,
+      "throughput_rps": 810.1,
+      "avg_ms": 9.7,
+      "p95_ms": 36.0,
+      "error_pct": 0.0,
+      "db_ms_per_request": null
+    },
+    {
+      "config": "1_index",
+      "label": "GET /posts/{id}/comments",
+      "samples": 14010,
+      "throughput_rps": 405.0,
+      "avg_ms": 8.2,
+      "p95_ms": 31.0,
+      "error_pct": 0.0,
+      "db_ms_per_request": null
+    },
+    {
+      "config": "1_index",
+      "label": "POST /posts",
+      "samples": 7008,
+      "throughput_rps": 202.6,
+      "avg_ms": 10.3,
+      "p95_ms": 40.0,
+      "error_pct": 0.0,
+      "db_ms_per_request": null
+    },
+    {
+      "config": "1_index",
+      "label": "PUT /posts/{id}",
+      "samples": 3502,
+      "throughput_rps": 101.2,
+      "avg_ms": 10.9,
+      "p95_ms": 41.9,
+      "error_pct": 0.0,
+      "db_ms_per_request": null
+    },
+    {
+      "config": "2_index_join",
+      "label": "ALL",
+      "samples": 84707,
+      "throughput_rps": 2445.1,
+      "avg_ms": 8.1,
+      "p95_ms": 33.0,
+      "error_pct": 0.0,
+      "db_ms_per_request": 0.317
+    },
+    {
+      "config": "2_index_join",
+      "label": "GET /posts",
+      "samples": 21175,
+      "throughput_rps": 611.2,
+      "avg_ms": 8.7,
+      "p95_ms": 34.0,
+      "error_pct": 0.0,
+      "db_ms_per_request": null
+    },
+    {
+      "config": "2_index_join",
+      "label": "GET /posts/{id}",
+      "samples": 33883,
+      "throughput_rps": 978.1,
+      "avg_ms": 8.0,
+      "p95_ms": 33.0,
+      "error_pct": 0.0,
+      "db_ms_per_request": null
+    },
+    {
+      "config": "2_index_join",
+      "label": "GET /posts/{id}/comments",
+      "samples": 16940,
+      "throughput_rps": 489.0,
+      "avg_ms": 7.3,
+      "p95_ms": 30.0,
+      "error_pct": 0.0,
+      "db_ms_per_request": null
+    },
+    {
+      "config": "2_index_join",
+      "label": "POST /posts",
+      "samples": 8472,
+      "throughput_rps": 244.6,
+      "avg_ms": 8.2,
+      "p95_ms": 31.0,
+      "error_pct": 0.0,
+      "db_ms_per_request": null
+    },
+    {
+      "config": "2_index_join",
+      "label": "PUT /posts/{id}",
+      "samples": 4237,
+      "throughput_rps": 122.3,
+      "avg_ms": 8.6,
+      "p95_ms": 34.0,
+      "error_pct": 0.0,
+      "db_ms_per_request": null
+    },
+    {
+      "config": "3_index_join_cache",
+      "label": "ALL",
+      "samples": 113637,
+      "throughput_rps": 3281.9,
+      "avg_ms": 6.0,
+      "p95_ms": 24.0,
+      "error_pct": 0.0,
+      "db_ms_per_request": 0.221
+    },
+    {
+      "config": "3_index_join_cache",
+      "label": "GET /posts",
+      "samples": 28409,
+      "throughput_rps": 820.5,
+      "avg_ms": 5.8,
+      "p95_ms": 23.0,
+      "error_pct": 0.0,
+      "db_ms_per_request": null
+    },
+    {
+      "config": "3_index_join_cache",
+      "label": "GET /posts/{id}",
+      "samples": 45461,
+      "throughput_rps": 1313.0,
+      "avg_ms": 6.0,
+      "p95_ms": 24.0,
+      "error_pct": 0.0,
+      "db_ms_per_request": null
+    },
+    {
+      "config": "3_index_join_cache",
+      "label": "GET /posts/{id}/comments",
+      "samples": 22724,
+      "throughput_rps": 656.3,
+      "avg_ms": 5.9,
+      "p95_ms": 23.0,
+      "error_pct": 0.0,
+      "db_ms_per_request": null
+    },
+    {
+      "config": "3_index_join_cache",
+      "label": "POST /posts",
+      "samples": 11360,
+      "throughput_rps": 328.1,
+      "avg_ms": 6.6,
+      "p95_ms": 26.0,
+      "error_pct": 0.0,
+      "db_ms_per_request": null
+    },
+    {
+      "config": "3_index_join_cache",
+      "label": "PUT /posts/{id}",
+      "samples": 5683,
+      "throughput_rps": 164.1,
+      "avg_ms": 6.8,
+      "p95_ms": 27.0,
+      "error_pct": 0.0,
+      "db_ms_per_request": null
+    }
+  ]
+}
