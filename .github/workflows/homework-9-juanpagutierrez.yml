@@ -1,0 +1,81 @@
+name: Homework 9 Performance Gate (juanpagutierrez)
+
+# Runs a reduced version of load_test.jmx (10 users, 60 s) on every change to the
+# homework, fails the build if the thresholds in ci/thresholds.json are exceeded,
+# and uploads the JMeter HTML dashboard as an artifact.
+
+on:
+  push:
+    paths:
+      - "students/juanpagutierrez/homework-9/**"
+      - ".github/workflows/homework-9-juanpagutierrez.yml"
+  pull_request:
+    paths:
+      - "students/juanpagutierrez/homework-9/**"
+      - ".github/workflows/homework-9-juanpagutierrez.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  JMETER_VERSION: "5.6.3"
+
+jobs:
+  load-test:
+    name: JMeter load test + performance thresholds
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: students/juanpagutierrez/homework-9
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Cache JMeter
+        id: cache-jmeter
+        uses: actions/cache@v4
+        with:
+          path: ~/apache-jmeter-${{ env.JMETER_VERSION }}
+          key: jmeter-${{ env.JMETER_VERSION }}
+
+      - name: Install JMeter
+        if: steps.cache-jmeter.outputs.cache-hit != 'true'
+        working-directory: ${{ runner.temp }}
+        run: |
+          curl -sSLO "https://archive.apache.org/dist/jmeter/binaries/apache-jmeter-${JMETER_VERSION}.tgz"
+          curl -sSL "https://archive.apache.org/dist/jmeter/binaries/apache-jmeter-${JMETER_VERSION}.tgz.sha512" \
+            | awk '{print $1"  apache-jmeter-'"${JMETER_VERSION}"'.tgz"}' | sha512sum -c -
+          tar -xzf "apache-jmeter-${JMETER_VERSION}.tgz" -C ~
+
+      - name: Run reduced load test (10 users, 60 s)
+        run: |
+          mkdir -p ci-results
+          ~/apache-jmeter-${JMETER_VERSION}/bin/jmeter -n -t jmeter/load_test.jmx \
+            -Jthreads=10 -Jrampup=10 -Jduration=60 \
+            -l ci-results/ci_load_results.jtl -j ci-results/jmeter.log \
+            -e -o ci-results/html-report
+
+      - name: Check performance thresholds
+        run: python ci/check_thresholds.py ci-results/ci_load_results.jtl ci/thresholds.json
+
+      - name: Upload HTML report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: jmeter-load-test-report
+          path: students/juanpagutierrez/homework-9/ci-results/
+          retention-days: 14

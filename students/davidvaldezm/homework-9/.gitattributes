@@ -1,0 +1,4 @@
+results/*_test_report/** linguist-generated=true -whitespace
+results/*.jtl -text -whitespace
+results/*_monitor.csv -text -whitespace
+screenshots/*.png binary

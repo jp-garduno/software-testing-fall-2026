@@ -1,0 +1,49 @@
+{
+  "total_samples": 5455,
+  "duration_s": 177.11,
+  "throughput_rps": 29.99,
+  "error_pct": 31.15,
+  "p95_global_ms": 5049.0,
+  "summary": {
+    "GET /posts/{id}/comments": {
+      "samples": 1098,
+      "average_ms": 702.3378870673955,
+      "p95_ms": 5045.0,
+      "error_pct": 32.87796,
+      "throughput": 6.174887665408819,
+      "max_ms": 10093.0
+    },
+    "GET /posts": {
+      "samples": 2193,
+      "average_ms": 739.9621523027824,
+      "p95_ms": 5048.0,
+      "error_pct": 34.017326,
+      "throughput": 12.057466777362972,
+      "max_ms": 8065.0
+    },
+    "PUT /posts/1": {
+      "samples": 268,
+      "average_ms": 939.8694029850744,
+      "p95_ms": 5112.55,
+      "error_pct": 0.0,
+      "throughput": 1.5982538480346846,
+      "max_ms": 10244.0
+    },
+    "POST /posts": {
+      "samples": 274,
+      "average_ms": 712.2335766423362,
+      "p95_ms": 3627.5,
+      "error_pct": 0.0,
+      "throughput": 1.552425523235391,
+      "max_ms": 6138.0
+    },
+    "GET /posts/{id}": {
+      "samples": 1622,
+      "average_ms": 763.7946979038222,
+      "p95_ms": 5050.85,
+      "error_pct": 36.49815,
+      "throughput": 9.100855659980361,
+      "max_ms": 8070.0
+    }
+  }
+}

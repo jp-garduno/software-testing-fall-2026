@@ -1,0 +1,25 @@
+config,label,samples,throughput_rps,avg_ms,p95_ms,error_pct,db_ms_per_request
+0_baseline,ALL,11190,323.4,61.8,232.0,0.0,38.932
+0_baseline,GET /posts,2799,80.9,24.9,81.0,0.0,
+0_baseline,GET /posts/{id},4476,129.4,22.6,78.0,0.0,
+0_baseline,GET /posts/{id}/comments,2238,64.7,211.8,298.2,0.0,
+0_baseline,POST /posts,1119,32.3,31.0,91.0,0.0,
+0_baseline,PUT /posts/{id},558,16.1,20.9,66.3,0.0,
+1_index,ALL,70058,2025.4,9.8,37.0,0.0,0.928
+1_index,GET /posts,17516,506.4,10.9,39.0,0.0,
+1_index,GET /posts/{id},28022,810.1,9.7,36.0,0.0,
+1_index,GET /posts/{id}/comments,14010,405.0,8.2,31.0,0.0,
+1_index,POST /posts,7008,202.6,10.3,40.0,0.0,
+1_index,PUT /posts/{id},3502,101.2,10.9,41.9,0.0,
+2_index_join,ALL,84707,2445.1,8.1,33.0,0.0,0.317
+2_index_join,GET /posts,21175,611.2,8.7,34.0,0.0,
+2_index_join,GET /posts/{id},33883,978.1,8.0,33.0,0.0,
+2_index_join,GET /posts/{id}/comments,16940,489.0,7.3,30.0,0.0,
+2_index_join,POST /posts,8472,244.6,8.2,31.0,0.0,
+2_index_join,PUT /posts/{id},4237,122.3,8.6,34.0,0.0,
+3_index_join_cache,ALL,113637,3281.9,6.0,24.0,0.0,0.221
+3_index_join_cache,GET /posts,28409,820.5,5.8,23.0,0.0,
+3_index_join_cache,GET /posts/{id},45461,1313.0,6.0,24.0,0.0,
+3_index_join_cache,GET /posts/{id}/comments,22724,656.3,5.9,23.0,0.0,
+3_index_join_cache,POST /posts,11360,328.1,6.6,26.0,0.0,
+3_index_join_cache,PUT /posts/{id},5683,164.1,6.8,27.0,0.0,

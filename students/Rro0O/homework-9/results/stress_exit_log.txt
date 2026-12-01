@@ -1,0 +1,23 @@
+2026-11-30 12:27:57,550 INFO window: 395 samples, 0.00% errors, 100 active threads
+2026-11-30 12:28:07,552 INFO window: 667 samples, 0.00% errors, 100 active threads
+2026-11-30 12:28:17,558 INFO window: 667 samples, 0.00% errors, 116 active threads
+2026-11-30 12:28:27,560 INFO window: 1056 samples, 0.00% errors, 200 active threads
+2026-11-30 12:28:37,560 INFO window: 1322 samples, 0.00% errors, 200 active threads
+2026-11-30 12:28:47,573 INFO window: 1324 samples, 0.00% errors, 216 active threads
+2026-11-30 12:28:57,576 INFO window: 1714 samples, 0.00% errors, 300 active threads
+2026-11-30 12:29:07,575 INFO window: 1969 samples, 0.00% errors, 300 active threads
+2026-11-30 12:29:17,578 INFO window: 1973 samples, 0.00% errors, 316 active threads
+2026-11-30 12:29:27,581 INFO window: 2331 samples, 0.00% errors, 400 active threads
+2026-11-30 12:29:37,588 INFO window: 2602 samples, 0.00% errors, 400 active threads
+2026-11-30 12:29:47,587 INFO window: 2605 samples, 0.00% errors, 416 active threads
+2026-11-30 12:29:57,591 INFO window: 2990 samples, 0.00% errors, 500 active threads
+2026-11-30 12:30:07,603 INFO window: 3223 samples, 0.00% errors, 500 active threads
+2026-11-30 12:30:17,616 INFO window: 3158 samples, 0.00% errors, 515 active threads
+2026-11-30 12:30:27,616 INFO window: 3419 samples, 0.00% errors, 600 active threads
+2026-11-30 12:30:37,638 INFO window: 3281 samples, 0.43% errors, 600 active threads
+2026-11-30 12:30:47,648 INFO window: 3395 samples, 0.00% errors, 616 active threads
+2026-11-30 12:30:57,656 INFO window: 3591 samples, 0.50% errors, 700 active threads
+2026-11-30 12:31:07,668 INFO window: 3691 samples, 7.56% errors, 700 active threads
+2026-11-30 12:31:17,673 INFO window: 3982 samples, 14.72% errors, 716 active threads
+2026-11-30 12:31:27,687 INFO window: 4115 samples, 20.39% errors, 800 active threads
+2026-11-30 12:31:27,694 WARN EXIT CRITERION MET: error rate above 5.0% for 30 s. Stopping the test.

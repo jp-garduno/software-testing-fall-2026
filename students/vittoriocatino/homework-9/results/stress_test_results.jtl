@@ -1,0 +1,1650 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect,"caso","producto_id"
+1796090518743,64,GET catálogo,200,OK,Escalón a 4 usuarios 1-1,text,true,,949,141,2,2,http://127.0.0.1:8091/api/productos?q=Cuaderno,64,0,8,CAT-001,1
+1796090518988,51,GET catálogo,200,OK,Escalón a 4 usuarios 1-2,text,true,,222,146,3,3,http://127.0.0.1:8091/api/productos?q=Cuaderno+rojo,51,0,1,CAT-002,2
+1796090519209,52,GET catálogo,200,OK,Escalón a 4 usuarios 1-3,text,true,,223,147,4,4,http://127.0.0.1:8091/api/productos?q=Cuaderno+verde,52,0,1,CAT-003,3
+1796090519441,0,GET detalle,200,OK,Escalón a 4 usuarios 1-2,text,true,,220,132,4,4,http://127.0.0.1:8091/api/productos/2,0,0,0,CAT-002,2
+1796090519530,1,GET detalle,200,OK,Escalón a 4 usuarios 1-1,text,true,,220,132,4,4,http://127.0.0.1:8091/api/productos/1,1,0,0,CAT-001,1
+1796090519533,0,GET detalle,200,OK,Escalón a 4 usuarios 1-3,text,true,,221,132,4,4,http://127.0.0.1:8091/api/productos/3,0,0,0,CAT-003,3
+1796090519524,48,GET catálogo,200,OK,Escalón a 4 usuarios 1-4,text,true,,223,147,4,4,http://127.0.0.1:8091/api/productos?q=Cuaderno+negro,48,0,0,CAT-004,4
+1796090519767,1,GET detalle,200,OK,Escalón a 4 usuarios 1-4,text,true,,221,132,4,4,http://127.0.0.1:8091/api/productos/4,1,0,0,CAT-004,4
+1796090519726,49,GET catálogo,200,OK,Escalón a 4 usuarios 1-2,text,true,,222,146,4,4,http://127.0.0.1:8091/api/productos?q=Cuaderno+gris,48,0,0,CAT-005,5
+1796090519845,49,GET catálogo,200,OK,Escalón a 4 usuarios 1-3,text,true,,225,149,4,4,http://127.0.0.1:8091/api/productos?q=Cuaderno+mediano,49,0,0,CAT-007,7
+1796090519931,48,GET catálogo,200,OK,Escalón a 4 usuarios 1-1,text,true,,224,148,4,4,http://127.0.0.1:8091/api/productos?q=Cuaderno+blanco,48,0,0,CAT-006,6
+1796090520052,0,GET detalle,200,OK,Escalón a 4 usuarios 1-2,text,true,,220,132,4,4,http://127.0.0.1:8091/api/productos/5,0,0,0,CAT-005,5
+1796090520136,50,GET catálogo,200,OK,Escalón a 4 usuarios 1-4,text,true,,225,149,4,4,http://127.0.0.1:8091/api/productos?q=Cuaderno+escolar,50,0,0,CAT-008,8
+1796090520195,1,GET detalle,200,OK,Escalón a 4 usuarios 1-3,text,true,,223,132,4,4,http://127.0.0.1:8091/api/productos/7,1,0,0,CAT-007,7
+1796090520331,2,POST carrito,201,Created,Escalón a 4 usuarios 1-2,text,true,,221,214,4,4,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-005,5
+1796090520340,1,GET detalle,200,OK,Escalón a 4 usuarios 1-1,text,true,,222,132,4,4,http://127.0.0.1:8091/api/productos/6,1,0,0,CAT-006,6
+1796090520454,1,POST carrito,201,Created,Escalón a 4 usuarios 1-3,text,true,,222,214,4,4,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-007,7
+1796090520532,0,POST carrito,201,Created,Escalón a 4 usuarios 1-1,text,true,,221,214,4,4,http://127.0.0.1:8091/api/carrito,0,0,0,CAT-006,6
+1796090520579,1,GET detalle,200,OK,Escalón a 4 usuarios 1-4,text,true,,223,132,4,4,http://127.0.0.1:8091/api/productos/8,1,0,0,CAT-008,8
+1796090520573,52,GET catálogo,200,OK,Escalón a 4 usuarios 1-2,text,true,,229,153,4,4,http://127.0.0.1:8091/api/productos?q=Cuaderno+profesional,52,0,0,CAT-009,9
+1796090520676,51,GET catálogo,200,OK,Escalón a 4 usuarios 1-3,text,true,,227,150,4,4,http://127.0.0.1:8091/api/productos?q=Cuaderno+compacto,51,0,0,CAT-010,10
+1796090520935,0,POST carrito,201,Created,Escalón a 4 usuarios 1-4,text,true,,221,214,4,4,http://127.0.0.1:8091/api/carrito,0,0,0,CAT-008,8
+1796090520968,1,GET detalle,200,OK,Escalón a 4 usuarios 1-3,text,true,,225,133,4,4,http://127.0.0.1:8091/api/productos/10,1,0,0,CAT-010,10
+1796090520939,51,GET catálogo,200,OK,Escalón a 4 usuarios 1-1,text,true,,228,151,4,4,http://127.0.0.1:8091/api/productos?q=Cuaderno+reciclado,51,0,0,CAT-011,11
+1796090521011,0,GET detalle,200,OK,Escalón a 4 usuarios 1-2,text,true,,227,132,4,4,http://127.0.0.1:8091/api/productos/9,0,0,0,CAT-009,9
+1796090521140,51,GET catálogo,200,OK,Escalón a 4 usuarios 1-4,text,true,,227,150,4,4,http://127.0.0.1:8091/api/productos?q=Cuaderno+metalico,51,0,0,CAT-012,12
+1796090521198,51,GET catálogo,200,OK,Escalón a 4 usuarios 1-2,text,true,,220,143,4,4,http://127.0.0.1:8091/api/productos?q=Pluma+rojo,51,0,0,CAT-014,14
+1796090521259,52,GET catálogo,200,OK,Escalón a 4 usuarios 1-3,text,true,,922,138,4,4,http://127.0.0.1:8091/api/productos?q=Pluma,52,0,0,CAT-013,13
+1796090521330,1,GET detalle,200,OK,Escalón a 4 usuarios 1-1,text,true,,226,133,4,4,http://127.0.0.1:8091/api/productos/11,1,0,0,CAT-011,11
+1796090521501,1,GET detalle,200,OK,Escalón a 4 usuarios 1-4,text,true,,225,133,4,4,http://127.0.0.1:8091/api/productos/12,1,0,0,CAT-012,12
+1796090521631,1,GET detalle,200,OK,Escalón a 4 usuarios 1-2,text,true,,218,133,4,4,http://127.0.0.1:8091/api/productos/14,1,0,0,CAT-014,14
+1796090521620,49,GET catálogo,200,OK,Escalón a 4 usuarios 1-1,text,true,,221,144,4,4,http://127.0.0.1:8091/api/productos?q=Pluma+verde,49,0,0,CAT-015,15
+1796090521707,0,GET detalle,200,OK,Escalón a 4 usuarios 1-3,text,true,,218,133,4,4,http://127.0.0.1:8091/api/productos/13,0,0,0,CAT-013,13
+1796090521818,48,GET catálogo,200,OK,Escalón a 4 usuarios 1-4,text,true,,221,144,4,4,http://127.0.0.1:8091/api/productos?q=Pluma+negro,48,0,0,CAT-016,16
+1796090521868,1,GET detalle,200,OK,Escalón a 4 usuarios 1-1,text,true,,219,133,4,4,http://127.0.0.1:8091/api/productos/15,1,0,0,CAT-015,15
+1796090521997,1,POST carrito,201,Created,Escalón a 4 usuarios 1-2,text,true,,223,215,4,4,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-014,14
+1796090522052,1,POST carrito,201,Created,Escalón a 4 usuarios 1-3,text,true,,222,215,4,4,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-013,13
+1796090522188,3,GET detalle,200,OK,Escalón a 4 usuarios 1-4,text,true,,219,133,4,4,http://127.0.0.1:8091/api/productos/16,3,0,0,CAT-016,16
+1796090522257,2,POST carrito,201,Created,Escalón a 4 usuarios 1-1,text,true,,223,215,4,4,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-015,15
+1796090522306,51,GET catálogo,200,OK,Escalón a 4 usuarios 1-2,text,true,,220,143,4,4,http://127.0.0.1:8091/api/productos?q=Pluma+gris,51,0,0,CAT-017,17
+1796090522422,2,POST carrito,201,Created,Escalón a 4 usuarios 1-4,text,true,,222,215,4,4,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-016,16
+1796090522424,50,GET catálogo,200,OK,Escalón a 4 usuarios 1-3,text,true,,222,145,4,4,http://127.0.0.1:8091/api/productos?q=Pluma+blanco,50,0,0,CAT-018,18
+1796090522651,1,GET detalle,200,OK,Escalón a 4 usuarios 1-2,text,true,,218,133,4,4,http://127.0.0.1:8091/api/productos/17,1,0,0,CAT-017,17
+1796090522667,0,GET detalle,200,OK,Escalón a 4 usuarios 1-3,text,true,,220,133,4,4,http://127.0.0.1:8091/api/productos/18,0,0,0,CAT-018,18
+1796090522678,51,GET catálogo,200,OK,Escalón a 4 usuarios 1-4,text,true,,223,146,4,4,http://127.0.0.1:8091/api/productos?q=Pluma+escolar,51,0,0,CAT-020,20
+1796090522682,97,GET catálogo,200,OK,Escalón a 4 usuarios 1-1,text,true,,223,146,4,4,http://127.0.0.1:8091/api/productos?q=Pluma+mediano,97,0,0,CAT-019,19
+1796090522977,1,GET detalle,200,OK,Escalón a 4 usuarios 1-1,text,true,,221,133,4,4,http://127.0.0.1:8091/api/productos/19,1,0,0,CAT-019,19
+1796090522964,52,GET catálogo,200,OK,Escalón a 4 usuarios 1-2,text,true,,227,150,4,4,http://127.0.0.1:8091/api/productos?q=Pluma+profesional,52,0,0,CAT-021,21
+1796090522975,90,GET catálogo,200,OK,Escalón a 4 usuarios 1-3,text,true,,224,147,4,4,http://127.0.0.1:8091/api/productos?q=Pluma+compacto,90,0,0,CAT-022,22
+1796090523122,1,GET detalle,200,OK,Escalón a 4 usuarios 1-4,text,true,,221,133,4,4,http://127.0.0.1:8091/api/productos/20,1,0,0,CAT-020,20
+1796090523284,1,GET detalle,200,OK,Escalón a 4 usuarios 1-2,text,true,,225,133,4,4,http://127.0.0.1:8091/api/productos/21,1,0,0,CAT-021,21
+1796090523362,51,GET catálogo,200,OK,Escalón a 4 usuarios 1-4,text,true,,224,147,4,4,http://127.0.0.1:8091/api/productos?q=Pluma+metalico,51,0,0,CAT-024,24
+1796090523442,2,GET detalle,200,OK,Escalón a 4 usuarios 1-3,text,true,,222,133,4,4,http://127.0.0.1:8091/api/productos/22,2,0,0,CAT-022,22
+1796090523393,69,GET catálogo,200,OK,Escalón a 4 usuarios 1-1,text,true,,225,148,4,4,http://127.0.0.1:8091/api/productos?q=Pluma+reciclado,69,0,0,CAT-023,23
+1796090523638,3,POST carrito,201,Created,Escalón a 4 usuarios 1-2,text,true,,222,215,4,4,http://127.0.0.1:8091/api/carrito,3,0,0,CAT-021,21
+1796090523705,2,GET detalle,200,OK,Escalón a 4 usuarios 1-1,text,true,,223,133,4,4,http://127.0.0.1:8091/api/productos/23,2,0,0,CAT-023,23
+1796090523710,1,GET detalle,200,OK,Escalón a 4 usuarios 1-4,text,true,,222,133,4,4,http://127.0.0.1:8091/api/productos/24,1,0,0,CAT-024,24
+1796090523865,1,POST carrito,201,Created,Escalón a 4 usuarios 1-3,text,true,,223,215,4,4,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-022,22
+1796090523911,1,POST carrito,201,Created,Escalón a 4 usuarios 1-4,text,true,,222,215,4,4,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-024,24
+1796090523957,2,POST carrito,201,Created,Escalón a 4 usuarios 1-1,text,true,,223,215,4,4,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-023,23
+1796090523924,51,GET catálogo,200,OK,Escalón a 4 usuarios 1-2,text,true,,994,144,4,4,http://127.0.0.1:8091/api/productos?q=Calculadora,51,0,0,CAT-025,25
+1796090524111,51,GET catálogo,200,OK,Escalón a 4 usuarios 1-3,text,true,,226,149,4,4,http://127.0.0.1:8091/api/productos?q=Calculadora+rojo,51,0,0,CAT-026,26
+1796090524205,1,GET detalle,200,OK,Escalón a 4 usuarios 1-2,text,true,,224,133,4,4,http://127.0.0.1:8091/api/productos/25,0,0,0,CAT-025,25
+1796090524195,48,GET catálogo,200,OK,Escalón a 4 usuarios 1-4,text,true,,227,150,4,4,http://127.0.0.1:8091/api/productos?q=Calculadora+verde,48,0,0,CAT-027,27
+1796090524369,1,GET detalle,200,OK,Escalón a 4 usuarios 1-3,text,true,,224,133,4,4,http://127.0.0.1:8091/api/productos/26,1,0,0,CAT-026,26
+1796090524364,51,GET catálogo,200,OK,Escalón a 4 usuarios 1-1,text,true,,227,150,4,4,http://127.0.0.1:8091/api/productos?q=Calculadora+negro,51,0,0,CAT-028,28
+1796090524551,52,GET catálogo,200,OK,Escalón a 4 usuarios 1-2,text,true,,226,149,4,4,http://127.0.0.1:8091/api/productos?q=Calculadora+gris,52,0,0,CAT-029,29
+1796090524611,1,GET detalle,200,OK,Escalón a 4 usuarios 1-4,text,true,,225,133,4,4,http://127.0.0.1:8091/api/productos/27,1,0,0,CAT-027,27
+1796090524651,0,GET detalle,200,OK,Escalón a 4 usuarios 1-1,text,true,,225,133,4,4,http://127.0.0.1:8091/api/productos/28,0,0,0,CAT-028,28
+1796090524650,51,GET catálogo,200,OK,Escalón a 4 usuarios 1-3,text,true,,228,151,4,4,http://127.0.0.1:8091/api/productos?q=Calculadora+blanco,51,0,0,CAT-030,30
+1796090524870,51,GET catálogo,200,OK,Escalón a 4 usuarios 1-1,text,true,,229,152,4,4,http://127.0.0.1:8091/api/productos?q=Calculadora+escolar,51,0,0,CAT-032,32
+1796090524938,2,GET detalle,200,OK,Escalón a 4 usuarios 1-3,text,true,,226,133,4,4,http://127.0.0.1:8091/api/productos/30,2,0,0,CAT-030,30
+1796090524944,1,GET detalle,200,OK,Escalón a 4 usuarios 1-2,text,true,,224,133,4,4,http://127.0.0.1:8091/api/productos/29,0,0,0,CAT-029,29
+1796090524981,48,GET catálogo,200,OK,Escalón a 4 usuarios 1-4,text,true,,229,152,4,4,http://127.0.0.1:8091/api/productos?q=Calculadora+mediano,48,0,0,CAT-031,31
+1796090525170,1,GET detalle,200,OK,Escalón a 4 usuarios 1-1,text,true,,227,133,4,4,http://127.0.0.1:8091/api/productos/32,1,0,0,CAT-032,32
+1796090525187,1,POST carrito,201,Created,Escalón a 4 usuarios 1-2,text,true,,223,215,4,4,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-029,29
+1796090525353,2,POST carrito,201,Created,Escalón a 4 usuarios 1-3,text,true,,223,215,4,4,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-030,30
+1796090525417,1,GET detalle,200,OK,Escalón a 4 usuarios 1-4,text,true,,227,133,4,4,http://127.0.0.1:8091/api/productos/31,1,0,0,CAT-031,31
+1796090525477,1,POST carrito,201,Created,Escalón a 4 usuarios 1-1,text,true,,222,215,4,4,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-032,32
+1796090525515,51,GET catálogo,200,OK,Escalón a 4 usuarios 1-2,text,true,,233,156,4,4,http://127.0.0.1:8091/api/productos?q=Calculadora+profesional,51,0,0,CAT-033,33
+1796090525546,70,GET catálogo,200,OK,Escalón a 4 usuarios 1-3,text,true,,230,153,4,4,http://127.0.0.1:8091/api/productos?q=Calculadora+compacto,70,0,0,CAT-034,34
+1796090525761,1,GET detalle,200,OK,Escalón a 4 usuarios 1-2,text,true,,231,133,4,4,http://127.0.0.1:8091/api/productos/33,1,0,0,CAT-033,33
+1796090525827,2,POST carrito,201,Created,Escalón a 4 usuarios 1-4,text,true,,223,215,4,4,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-031,31
+1796090525871,49,GET catálogo,200,OK,Escalón a 4 usuarios 1-1,text,true,,231,154,4,4,http://127.0.0.1:8091/api/productos?q=Calculadora+reciclado,49,0,0,CAT-035,35
+1796090525935,2,GET detalle,200,OK,Escalón a 4 usuarios 1-3,text,true,,228,133,4,4,http://127.0.0.1:8091/api/productos/34,2,0,0,CAT-034,34
+1796090525997,50,GET catálogo,200,OK,Escalón a 4 usuarios 1-2,text,true,,230,153,4,4,http://127.0.0.1:8091/api/productos?q=Calculadora+metalico,50,0,0,CAT-036,36
+1796090526149,47,GET catálogo,200,OK,Escalón a 4 usuarios 1-4,text,true,,946,140,4,4,http://127.0.0.1:8091/api/productos?q=Mochila,47,0,0,CAT-037,37
+1796090526231,1,GET detalle,200,OK,Escalón a 4 usuarios 1-1,text,true,,229,133,4,4,http://127.0.0.1:8091/api/productos/35,1,0,0,CAT-035,35
+1796090526218,51,GET catálogo,200,OK,Escalón a 4 usuarios 1-3,text,true,,222,145,4,4,http://127.0.0.1:8091/api/productos?q=Mochila+rojo,51,0,0,CAT-038,38
+1796090526453,2,GET detalle,200,OK,Escalón a 4 usuarios 1-2,text,true,,228,133,4,4,http://127.0.0.1:8091/api/productos/36,1,0,0,CAT-036,36
+1796090526536,2,GET detalle,200,OK,Escalón a 4 usuarios 1-4,text,true,,220,133,4,4,http://127.0.0.1:8091/api/productos/37,2,0,0,CAT-037,37
+1796090526626,2,GET detalle,200,OK,Escalón a 4 usuarios 1-3,text,true,,220,133,4,4,http://127.0.0.1:8091/api/productos/38,2,0,0,CAT-038,38
+1796090526644,51,GET catálogo,200,OK,Escalón a 4 usuarios 1-1,text,true,,223,146,4,4,http://127.0.0.1:8091/api/productos?q=Mochila+verde,51,0,0,CAT-039,39
+1796090526800,1,POST carrito,201,Created,Escalón a 4 usuarios 1-2,text,true,,222,215,4,4,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-036,36
+1796090526914,48,GET catálogo,200,OK,Escalón a 4 usuarios 1-4,text,true,,223,146,4,4,http://127.0.0.1:8091/api/productos?q=Mochila+negro,48,0,0,CAT-040,40
+1796090527027,3,POST carrito,201,Created,Escalón a 4 usuarios 1-3,text,true,,223,215,4,4,http://127.0.0.1:8091/api/carrito,3,0,0,CAT-038,38
+1796090527117,2,GET detalle,200,OK,Escalón a 4 usuarios 1-1,text,true,,221,133,4,4,http://127.0.0.1:8091/api/productos/39,2,0,0,CAT-039,39
+1796090527077,49,GET catálogo,200,OK,Escalón a 4 usuarios 1-2,text,true,,222,145,4,4,http://127.0.0.1:8091/api/productos?q=Mochila+gris,49,0,0,CAT-041,41
+1796090527155,1,GET detalle,200,OK,Escalón a 4 usuarios 1-4,text,true,,221,133,4,4,http://127.0.0.1:8091/api/productos/40,1,0,0,CAT-040,40
+1796090527340,1,GET detalle,200,OK,Escalón a 4 usuarios 1-2,text,true,,220,133,4,4,http://127.0.0.1:8091/api/productos/41,1,0,0,CAT-041,41
+1796090527333,46,GET catálogo,200,OK,Escalón a 4 usuarios 1-3,text,true,,224,147,4,4,http://127.0.0.1:8091/api/productos?q=Mochila+blanco,46,0,0,CAT-042,42
+1796090527465,1,POST carrito,201,Created,Escalón a 4 usuarios 1-4,text,true,,222,215,4,4,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-040,40
+1796090527538,2,POST carrito,201,Created,Escalón a 4 usuarios 1-1,text,true,,223,215,4,4,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-039,39
+1796090527562,51,GET catálogo,200,OK,Escalón a 4 usuarios 1-2,text,true,,225,148,4,4,http://127.0.0.1:8091/api/productos?q=Mochila+mediano,51,0,0,CAT-043,43
+1796090527666,51,GET catálogo,200,OK,Escalón a 4 usuarios 1-4,text,true,,225,148,4,4,http://127.0.0.1:8091/api/productos?q=Mochila+escolar,51,0,0,CAT-044,44
+1796090527735,1,GET detalle,200,OK,Escalón a 4 usuarios 1-3,text,true,,222,133,4,4,http://127.0.0.1:8091/api/productos/42,1,0,0,CAT-042,42
+1796090527857,1,GET detalle,200,OK,Escalón a 4 usuarios 1-2,text,true,,223,133,4,4,http://127.0.0.1:8091/api/productos/43,0,0,0,CAT-043,43
+1796090527937,1,GET detalle,200,OK,Escalón a 4 usuarios 1-4,text,true,,223,133,4,4,http://127.0.0.1:8091/api/productos/44,1,0,0,CAT-044,44
+1796090527962,50,GET catálogo,200,OK,Escalón a 4 usuarios 1-1,text,true,,229,152,4,4,http://127.0.0.1:8091/api/productos?q=Mochila+profesional,50,0,0,CAT-045,45
+1796090527995,67,GET catálogo,200,OK,Escalón a 4 usuarios 1-3,text,true,,226,149,4,4,http://127.0.0.1:8091/api/productos?q=Mochila+compacto,67,0,0,CAT-046,46
+1796090528111,1,POST carrito,201,Created,Escalón a 4 usuarios 1-2,text,true,,223,215,4,4,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-043,43
+1796090528320,2,GET detalle,200,OK,Escalón a 4 usuarios 1-3,text,true,,224,133,4,4,http://127.0.0.1:8091/api/productos/46,2,0,0,CAT-046,46
+1796090528346,2,GET detalle,200,OK,Escalón a 4 usuarios 1-1,text,true,,227,133,4,4,http://127.0.0.1:8091/api/productos/45,2,0,0,CAT-045,45
+1796090528327,49,GET catálogo,200,OK,Escalón a 4 usuarios 1-4,text,true,,227,150,4,4,http://127.0.0.1:8091/api/productos?q=Mochila+reciclado,49,0,0,CAT-047,47
+1796090528520,52,GET catálogo,200,OK,Escalón a 4 usuarios 1-2,text,true,,226,149,4,4,http://127.0.0.1:8091/api/productos?q=Mochila+metalico,52,0,0,CAT-048,48
+1796090528533,88,GET catálogo,200,OK,Escalón a 4 usuarios 1-1,text,true,,958,141,4,4,http://127.0.0.1:8091/api/productos?q=Acuarela,88,0,0,CAT-049,49
+1796090528652,1,GET detalle,200,OK,Escalón a 4 usuarios 1-4,text,true,,225,133,4,4,http://127.0.0.1:8091/api/productos/47,1,0,0,CAT-047,47
+1796090528744,1,POST carrito,201,Created,Escalón a 4 usuarios 1-3,text,true,,223,215,4,4,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-046,46
+1796090528801,2,GET detalle,200,OK,Escalón a 4 usuarios 1-2,text,true,,224,133,4,4,http://127.0.0.1:8091/api/productos/48,2,0,0,CAT-048,48
+1796090528865,1,POST carrito,201,Created,Escalón a 4 usuarios 1-4,text,true,,223,215,4,4,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-047,47
+1796090528892,1,GET detalle,200,OK,Escalón a 4 usuarios 1-1,text,true,,221,133,4,4,http://127.0.0.1:8091/api/productos/49,1,0,0,CAT-049,49
+1796090528989,48,GET catálogo,200,OK,Escalón a 4 usuarios 1-3,text,true,,223,146,4,4,http://127.0.0.1:8091/api/productos?q=Acuarela+rojo,48,0,0,CAT-050,50
+1796090529109,1,POST carrito,201,Created,Escalón a 4 usuarios 1-1,text,true,,223,215,4,4,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-049,49
+1796090529127,51,GET catálogo,200,OK,Escalón a 4 usuarios 1-4,text,true,,224,147,4,4,http://127.0.0.1:8091/api/productos?q=Acuarela+negro,51,0,0,CAT-052,52
+1796090529188,52,GET catálogo,200,OK,Escalón a 4 usuarios 1-2,text,true,,224,147,4,4,http://127.0.0.1:8091/api/productos?q=Acuarela+verde,52,0,0,CAT-051,51
+1796090529309,48,GET catálogo,200,OK,Escalón a 4 usuarios 1-1,text,true,,223,146,4,4,http://127.0.0.1:8091/api/productos?q=Acuarela+gris,48,0,0,CAT-053,53
+1796090529366,1,GET detalle,200,OK,Escalón a 4 usuarios 1-4,text,true,,222,133,4,4,http://127.0.0.1:8091/api/productos/52,1,0,0,CAT-052,52
+1796090529390,1,GET detalle,200,OK,Escalón a 4 usuarios 1-3,text,true,,221,133,4,4,http://127.0.0.1:8091/api/productos/50,1,0,0,CAT-050,50
+1796090529588,2,GET detalle,200,OK,Escalón a 4 usuarios 1-1,text,true,,221,133,4,4,http://127.0.0.1:8091/api/productos/53,2,0,0,CAT-053,53
+1796090529645,1,GET detalle,200,OK,Escalón a 4 usuarios 1-2,text,true,,222,133,4,4,http://127.0.0.1:8091/api/productos/51,1,0,0,CAT-051,51
+1796090529645,52,GET catálogo,200,OK,Escalón a 4 usuarios 1-3,text,true,,226,149,4,4,http://127.0.0.1:8091/api/productos?q=Acuarela+mediano,52,0,0,CAT-055,55
+1796090529696,51,GET catálogo,200,OK,Escalón a 4 usuarios 1-4,text,true,,225,148,4,4,http://127.0.0.1:8091/api/productos?q=Acuarela+blanco,51,0,0,CAT-054,54
+1796090529876,2,POST carrito,201,Created,Escalón a 4 usuarios 1-2,text,true,,223,215,4,4,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-051,51
+1796090529890,2,GET detalle,200,OK,Escalón a 4 usuarios 1-3,text,true,,224,133,4,4,http://127.0.0.1:8091/api/productos/55,2,0,0,CAT-055,55
+1796090529969,1,GET detalle,200,OK,Escalón a 4 usuarios 1-4,text,true,,223,133,4,4,http://127.0.0.1:8091/api/productos/54,1,0,0,CAT-054,54
+1796090529929,48,GET catálogo,200,OK,Escalón a 4 usuarios 1-1,text,true,,226,149,4,4,http://127.0.0.1:8091/api/productos?q=Acuarela+escolar,48,0,0,CAT-056,56
+1796090530170,3,POST carrito,201,Created,Escalón a 4 usuarios 1-4,text,true,,223,215,4,4,http://127.0.0.1:8091/api/carrito,3,0,0,CAT-054,54
+1796090530181,2,POST carrito,201,Created,Escalón a 4 usuarios 1-3,text,true,,223,215,4,4,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-055,55
+1796090530187,1,GET detalle,200,OK,Escalón a 4 usuarios 1-1,text,true,,224,133,4,4,http://127.0.0.1:8091/api/productos/56,1,0,0,CAT-056,56
+1796090530241,50,GET catálogo,200,OK,Escalón a 4 usuarios 1-2,text,true,,230,153,4,4,http://127.0.0.1:8091/api/productos?q=Acuarela+profesional,50,0,0,CAT-057,57
+1796090530464,49,GET catálogo,200,OK,Escalón a 4 usuarios 1-3,text,true,,228,151,4,4,http://127.0.0.1:8091/api/productos?q=Acuarela+reciclado,49,0,0,CAT-059,59
+1796090530580,1,POST carrito,201,Created,Escalón a 4 usuarios 1-1,text,true,,222,215,4,4,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-056,56
+1796090530574,51,GET catálogo,200,OK,Escalón a 4 usuarios 1-4,text,true,,227,150,4,4,http://127.0.0.1:8091/api/productos?q=Acuarela+compacto,51,0,0,CAT-058,58
+1796090530684,2,GET detalle,200,OK,Escalón a 4 usuarios 1-2,text,true,,228,133,4,4,http://127.0.0.1:8091/api/productos/57,2,0,0,CAT-057,57
+1796090530872,2,GET detalle,200,OK,Escalón a 4 usuarios 1-4,text,true,,225,133,4,4,http://127.0.0.1:8091/api/productos/58,2,0,0,CAT-058,58
+1796090530875,1,GET detalle,200,OK,Escalón a 4 usuarios 1-3,text,true,,226,133,4,4,http://127.0.0.1:8091/api/productos/59,1,0,0,CAT-059,59
+1796090530839,47,GET catálogo,200,OK,Escalón a 4 usuarios 1-1,text,true,,227,150,4,4,http://127.0.0.1:8091/api/productos?q=Acuarela+metalico,47,0,0,CAT-060,60
+1796090530962,51,GET catálogo,200,OK,Escalón a 4 usuarios 1-2,text,true,,967,141,4,4,http://127.0.0.1:8091/api/productos?q=Marcador,51,0,0,CAT-061,61
+1796090531061,51,GET catálogo,200,OK,Escalón a 4 usuarios 1-4,text,true,,223,146,4,4,http://127.0.0.1:8091/api/productos?q=Marcador+rojo,51,0,0,CAT-062,62
+1796090531175,1,GET detalle,200,OK,Escalón a 4 usuarios 1-1,text,true,,225,133,4,4,http://127.0.0.1:8091/api/productos/60,1,0,0,CAT-060,60
+1796090531248,1,GET detalle,200,OK,Escalón a 4 usuarios 1-2,text,true,,221,133,4,4,http://127.0.0.1:8091/api/productos/61,1,0,0,CAT-061,61
+1796090531246,51,GET catálogo,200,OK,Escalón a 4 usuarios 1-3,text,true,,224,147,4,4,http://127.0.0.1:8091/api/productos?q=Marcador+verde,51,0,0,CAT-063,63
+1796090531343,1,GET detalle,200,OK,Escalón a 4 usuarios 1-4,text,true,,221,133,4,4,http://127.0.0.1:8091/api/productos/62,1,0,0,CAT-062,62
+1796090531380,50,GET catálogo,200,OK,Escalón a 4 usuarios 1-1,text,true,,225,147,4,4,http://127.0.0.1:8091/api/productos?q=Marcador+negro,50,0,0,CAT-064,64
+1796090531579,1,GET detalle,200,OK,Escalón a 4 usuarios 1-3,text,true,,222,133,4,4,http://127.0.0.1:8091/api/productos/63,1,0,0,CAT-063,63
+1796090531639,2,POST carrito,201,Created,Escalón a 4 usuarios 1-2,text,true,,223,215,4,4,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-061,61
+1796090531698,1,GET detalle,200,OK,Escalón a 4 usuarios 1-1,text,true,,223,133,4,4,http://127.0.0.1:8091/api/productos/64,1,0,0,CAT-064,64
+1796090531730,1,POST carrito,201,Created,Escalón a 4 usuarios 1-4,text,true,,223,215,4,4,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-062,62
+1796090531882,1,POST carrito,201,Created,Escalón a 4 usuarios 1-3,text,true,,223,215,4,4,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-063,63
+1796090531888,1,POST carrito,201,Created,Escalón a 4 usuarios 1-1,text,true,,223,215,4,4,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-064,64
+1796090532043,51,GET catálogo,200,OK,Escalón a 4 usuarios 1-4,text,true,,226,148,4,4,http://127.0.0.1:8091/api/productos?q=Marcador+blanco,51,0,0,CAT-066,66
+1796090532049,96,GET catálogo,200,OK,Escalón a 4 usuarios 1-2,text,true,,224,146,4,4,http://127.0.0.1:8091/api/productos?q=Marcador+gris,96,0,0,CAT-065,65
+1796090532140,50,GET catálogo,200,OK,Escalón a 4 usuarios 1-3,text,true,,227,149,4,4,http://127.0.0.1:8091/api/productos?q=Marcador+mediano,50,0,0,CAT-067,67
+1796090532214,51,GET catálogo,200,OK,Escalón a 4 usuarios 1-1,text,true,,227,149,4,4,http://127.0.0.1:8091/api/productos?q=Marcador+escolar,51,0,0,CAT-068,68
+1796090532331,1,GET detalle,200,OK,Escalón a 4 usuarios 1-4,text,true,,224,133,4,4,http://127.0.0.1:8091/api/productos/66,1,0,0,CAT-066,66
+1796090532391,1,GET detalle,200,OK,Escalón a 4 usuarios 1-3,text,true,,225,133,4,4,http://127.0.0.1:8091/api/productos/67,1,0,0,CAT-067,67
+1796090532515,2,GET detalle,200,OK,Escalón a 4 usuarios 1-2,text,true,,222,133,4,4,http://127.0.0.1:8091/api/productos/65,2,0,0,CAT-065,65
+1796090532571,1,GET detalle,200,OK,Escalón a 4 usuarios 1-1,text,true,,225,133,4,4,http://127.0.0.1:8091/api/productos/68,1,0,0,CAT-068,68
+1796090532528,51,GET catálogo,200,OK,Escalón a 4 usuarios 1-4,text,true,,231,153,4,4,http://127.0.0.1:8091/api/productos?q=Marcador+profesional,51,0,0,CAT-069,69
+1796090532754,51,GET catálogo,200,OK,Escalón a 4 usuarios 1-3,text,true,,228,150,4,4,http://127.0.0.1:8091/api/productos?q=Marcador+compacto,51,0,0,CAT-070,70
+1796090532780,75,GET catálogo,200,OK,Escalón a 4 usuarios 1-2,text,true,,229,151,4,4,http://127.0.0.1:8091/api/productos?q=Marcador+reciclado,75,0,0,CAT-071,71
+1796090532785,117,GET catálogo,200,OK,Escalón a 4 usuarios 1-1,text,true,,228,150,4,4,http://127.0.0.1:8091/api/productos?q=Marcador+metalico,117,0,0,CAT-072,72
+1796090532939,1,GET detalle,200,OK,Escalón a 4 usuarios 1-4,text,true,,229,133,4,4,http://127.0.0.1:8091/api/productos/69,1,0,0,CAT-069,69
+1796090533134,0,GET detalle,200,OK,Escalón a 4 usuarios 1-1,text,true,,226,133,4,4,http://127.0.0.1:8091/api/productos/72,0,0,0,CAT-072,72
+1796090533153,1,GET detalle,200,OK,Escalón a 4 usuarios 1-3,text,true,,226,133,4,4,http://127.0.0.1:8091/api/productos/70,1,0,0,CAT-070,70
+1796090533194,1,GET detalle,200,OK,Escalón a 4 usuarios 1-2,text,true,,227,133,4,4,http://127.0.0.1:8091/api/productos/71,1,0,0,CAT-071,71
+1796090533331,2,POST carrito,201,Created,Escalón a 4 usuarios 1-4,text,true,,223,215,4,4,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-069,69
+1796090533357,1,POST carrito,201,Created,Escalón a 4 usuarios 1-3,text,true,,223,215,4,4,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-070,70
+1796090533448,1,POST carrito,201,Created,Escalón a 4 usuarios 1-1,text,true,,223,215,4,4,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-072,72
+1796090533531,2,POST carrito,201,Created,Escalón a 4 usuarios 1-2,text,true,,223,215,4,4,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-071,71
+1796090533560,49,GET catálogo,200,OK,Escalón a 4 usuarios 1-3,text,true,,222,144,4,4,http://127.0.0.1:8091/api/productos?q=Pincel+rojo,49,0,0,CAT-074,74
+1796090533608,49,GET catálogo,200,OK,Escalón a 4 usuarios 1-4,text,true,,946,139,4,4,http://127.0.0.1:8091/api/productos?q=Pincel,49,0,0,CAT-073,73
+1796090533675,49,GET catálogo,200,OK,Escalón a 4 usuarios 1-1,text,true,,223,145,4,4,http://127.0.0.1:8091/api/productos?q=Pincel+verde,49,0,0,CAT-075,75
+1796090533743,51,GET catálogo,200,OK,Escalón a 4 usuarios 1-2,text,true,,223,145,4,4,http://127.0.0.1:8091/api/productos?q=Pincel+negro,51,0,0,CAT-076,76
+1796090533975,2,GET detalle,200,OK,Escalón a 4 usuarios 1-4,text,true,,220,133,4,4,http://127.0.0.1:8091/api/productos/73,1,0,0,CAT-073,73
+1796090533988,2,GET detalle,200,OK,Escalón a 4 usuarios 1-2,text,true,,221,133,4,4,http://127.0.0.1:8091/api/productos/76,2,0,0,CAT-076,76
+1796090534009,2,GET detalle,200,OK,Escalón a 4 usuarios 1-3,text,true,,220,133,4,4,http://127.0.0.1:8091/api/productos/74,2,0,0,CAT-074,74
+1796090534087,1,GET detalle,200,OK,Escalón a 4 usuarios 1-1,text,true,,221,133,4,4,http://127.0.0.1:8091/api/productos/75,1,0,0,CAT-075,75
+1796090534162,50,GET catálogo,200,OK,Escalón a 4 usuarios 1-4,text,true,,222,144,4,4,http://127.0.0.1:8091/api/productos?q=Pincel+gris,49,0,0,CAT-077,77
+1796090534316,52,GET catálogo,200,OK,Escalón a 4 usuarios 1-2,text,true,,224,146,4,5,http://127.0.0.1:8091/api/productos?q=Pincel+blanco,52,0,0,CAT-078,78
+1796090534418,1,GET detalle,200,OK,Escalón a 4 usuarios 1-4,text,true,,220,133,4,5,http://127.0.0.1:8091/api/productos/77,1,0,0,CAT-077,77
+1796090534400,50,GET catálogo,200,OK,Escalón a 4 usuarios 1-3,text,true,,225,147,4,5,http://127.0.0.1:8091/api/productos?q=Pincel+mediano,50,0,0,CAT-079,79
+1796090534433,67,GET catálogo,200,OK,Escalón a 4 usuarios 1-1,text,true,,225,147,4,6,http://127.0.0.1:8091/api/productos?q=Pincel+escolar,67,0,0,CAT-080,80
+1796090534697,1,GET detalle,200,OK,Escalón a 4 usuarios 1-2,text,true,,222,133,4,7,http://127.0.0.1:8091/api/productos/78,1,0,0,CAT-078,78
+1796090534746,50,GET catálogo,200,OK,Escalón a 12 usuarios 2-1,text,true,,229,151,4,8,http://127.0.0.1:8091/api/productos?q=Pincel+profesional,50,0,1,CAT-081,81
+1796090534797,2,GET detalle,200,OK,Escalón a 4 usuarios 1-1,text,true,,223,133,4,8,http://127.0.0.1:8091/api/productos/80,2,0,0,CAT-080,80
+1796090534809,2,GET detalle,200,OK,Escalón a 4 usuarios 1-3,text,true,,223,133,4,8,http://127.0.0.1:8091/api/productos/79,2,0,0,CAT-079,79
+1796090534825,1,POST carrito,201,Created,Escalón a 4 usuarios 1-4,text,true,,223,215,4,8,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-077,77
+1796090534847,52,GET catálogo,200,OK,Escalón a 12 usuarios 2-3,text,true,,227,149,5,9,http://127.0.0.1:8091/api/productos?q=Pincel+reciclado,52,0,1,CAT-083,83
+1796090534853,91,GET catálogo,200,OK,Escalón a 12 usuarios 2-2,text,true,,226,148,5,9,http://127.0.0.1:8091/api/productos?q=Pincel+compacto,91,0,1,CAT-082,82
+1796090534971,1,POST carrito,201,Created,Escalón a 4 usuarios 1-2,text,true,,223,215,4,10,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-078,78
+1796090534964,54,GET catálogo,200,OK,Escalón a 12 usuarios 2-4,text,true,,226,148,6,10,http://127.0.0.1:8091/api/productos?q=Pincel+metalico,54,0,2,CAT-084,84
+1796090535036,2,GET detalle,200,OK,Escalón a 12 usuarios 2-1,text,true,,227,133,6,10,http://127.0.0.1:8091/api/productos/81,2,0,0,CAT-081,81
+1796090535074,3,POST carrito,201,Created,Escalón a 4 usuarios 1-3,text,true,,223,215,4,10,http://127.0.0.1:8091/api/carrito,3,0,0,CAT-079,79
+1796090535081,52,GET catálogo,200,OK,Escalón a 4 usuarios 1-4,text,true,,934,138,4,11,http://127.0.0.1:8091/api/productos?q=Regla,52,0,0,CAT-085,85
+1796090535179,1,POST carrito,201,Created,Escalón a 4 usuarios 1-1,text,true,,223,215,4,11,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-080,80
+1796090535181,1,GET detalle,200,OK,Escalón a 12 usuarios 2-3,text,true,,225,133,7,11,http://127.0.0.1:8091/api/productos/83,1,0,0,CAT-083,83
+1796090535139,47,GET catálogo,200,OK,Escalón a 12 usuarios 2-5,text,true,,221,143,7,11,http://127.0.0.1:8091/api/productos?q=Regla+rojo,47,0,1,CAT-086,86
+1796090535158,78,GET catálogo,200,OK,Escalón a 12 usuarios 2-6,text,true,,222,144,8,12,http://127.0.0.1:8091/api/productos?q=Regla+verde,78,0,1,CAT-087,87
+1796090535244,1,GET detalle,200,OK,Escalón a 12 usuarios 2-2,text,true,,224,133,8,12,http://127.0.0.1:8091/api/productos/82,1,0,0,CAT-082,82
+1796090535291,1,GET detalle,200,OK,Escalón a 12 usuarios 2-4,text,true,,224,133,8,12,http://127.0.0.1:8091/api/productos/84,1,0,0,CAT-084,84
+1796090535287,51,GET catálogo,200,OK,Escalón a 12 usuarios 2-7,text,true,,224,146,8,12,http://127.0.0.1:8091/api/productos?q=Regla+mediano,51,0,1,CAT-091,91
+1796090535364,1,GET detalle,200,OK,Escalón a 4 usuarios 1-4,text,true,,219,133,4,12,http://127.0.0.1:8091/api/productos/85,1,0,0,CAT-085,85
+1796090535291,97,GET catálogo,200,OK,Escalón a 12 usuarios 2-1,text,true,,221,143,8,12,http://127.0.0.1:8091/api/productos?q=Regla+gris,97,0,0,CAT-089,89
+1796090535431,1,GET detalle,200,OK,Escalón a 12 usuarios 2-6,text,true,,220,133,8,12,http://127.0.0.1:8091/api/productos/87,1,0,0,CAT-087,87
+1796090535294,144,GET catálogo,200,OK,Escalón a 4 usuarios 1-3,text,true,,223,145,4,12,http://127.0.0.1:8091/api/productos?q=Regla+blanco,144,0,0,CAT-090,90
+1796090535298,190,GET catálogo,200,OK,Escalón a 4 usuarios 1-2,text,true,,222,144,4,12,http://127.0.0.1:8091/api/productos?q=Regla+negro,190,0,0,CAT-088,88
+1796090535424,112,GET catálogo,200,OK,Escalón a 12 usuarios 2-3,text,true,,228,150,8,12,http://127.0.0.1:8091/api/productos?q=Regla+profesional,112,0,0,CAT-093,93
+1796090535596,2,GET detalle,200,OK,Escalón a 12 usuarios 2-5,text,true,,219,133,8,12,http://127.0.0.1:8091/api/productos/86,2,0,0,CAT-086,86
+1796090535602,2,GET detalle,200,OK,Escalón a 12 usuarios 2-7,text,true,,222,133,8,12,http://127.0.0.1:8091/api/productos/91,2,0,0,CAT-091,91
+1796090535574,51,GET catálogo,200,OK,Escalón a 4 usuarios 1-1,text,true,,224,146,4,12,http://127.0.0.1:8091/api/productos?q=Regla+escolar,51,0,0,CAT-092,92
+1796090535650,1,GET detalle,200,OK,Escalón a 12 usuarios 2-1,text,true,,219,133,8,12,http://127.0.0.1:8091/api/productos/89,1,0,0,CAT-089,89
+1796090535617,53,GET catálogo,200,OK,Escalón a 12 usuarios 2-8,text,true,,225,147,8,12,http://127.0.0.1:8091/api/productos?q=Regla+compacto,53,0,1,CAT-094,94
+1796090535619,101,GET catálogo,200,OK,Escalón a 12 usuarios 2-2,text,true,,226,148,8,12,http://127.0.0.1:8091/api/productos?q=Regla+reciclado,101,0,0,CAT-095,95
+1796090535762,1,GET detalle,200,OK,Escalón a 4 usuarios 1-2,text,true,,220,133,4,12,http://127.0.0.1:8091/api/productos/88,1,0,0,CAT-088,88
+1796090535669,99,GET catálogo,200,OK,Escalón a 12 usuarios 2-4,text,true,,225,147,8,12,http://127.0.0.1:8091/api/productos?q=Regla+metalico,99,0,0,CAT-096,96
+1796090535719,99,GET catálogo,200,OK,Escalón a 4 usuarios 1-4,text,true,,967,140,4,12,http://127.0.0.1:8091/api/productos?q=Carpeta,99,0,0,CAT-097,97
+1796090535840,1,GET detalle,200,OK,Escalón a 4 usuarios 1-3,text,true,,221,133,4,12,http://127.0.0.1:8091/api/productos/90,1,0,0,CAT-090,90
+1796090535811,58,GET catálogo,200,OK,Escalón a 12 usuarios 2-6,text,true,,223,145,8,12,http://127.0.0.1:8091/api/productos?q=Carpeta+rojo,58,0,0,CAT-098,98
+1796090535950,1,GET detalle,200,OK,Escalón a 12 usuarios 2-3,text,true,,226,133,8,12,http://127.0.0.1:8091/api/productos/93,1,0,0,CAT-093,93
+1796090535951,1,GET detalle,200,OK,Escalón a 12 usuarios 2-8,text,true,,223,133,8,12,http://127.0.0.1:8091/api/productos/94,1,0,0,CAT-094,94
+1796090535921,47,GET catálogo,200,OK,Escalón a 12 usuarios 2-7,text,true,,225,146,8,12,http://127.0.0.1:8091/api/productos?q=Carpeta+negro,47,0,0,CAT-100,100
+1796090535989,1,POST carrito,201,Created,Escalón a 12 usuarios 2-1,text,true,,223,215,8,12,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-089,89
+1796090535995,1,GET detalle,200,OK,Escalón a 4 usuarios 1-1,text,true,,222,133,4,12,http://127.0.0.1:8091/api/productos/92,1,0,0,CAT-092,92
+1796090535942,77,GET catálogo,200,OK,Escalón a 12 usuarios 2-5,text,true,,224,146,8,12,http://127.0.0.1:8091/api/productos?q=Carpeta+verde,77,0,0,CAT-099,99
+1796090536028,0,GET detalle,200,OK,Escalón a 12 usuarios 2-4,text,true,,223,133,8,12,http://127.0.0.1:8091/api/productos/96,0,0,0,CAT-096,96
+1796090536072,1,GET detalle,200,OK,Escalón a 4 usuarios 1-4,text,true,,221,133,4,12,http://127.0.0.1:8091/api/productos/97,1,0,0,CAT-097,97
+1796090536091,1,GET detalle,200,OK,Escalón a 12 usuarios 2-2,text,true,,224,133,8,12,http://127.0.0.1:8091/api/productos/95,1,0,0,CAT-095,95
+1796090536070,52,GET catálogo,200,OK,Escalón a 4 usuarios 1-2,text,true,,224,145,4,12,http://127.0.0.1:8091/api/productos?q=Carpeta+gris,52,0,0,CAT-101,101
+1796090536191,57,GET catálogo,200,OK,Escalón a 4 usuarios 1-3,text,true,,226,147,4,12,http://127.0.0.1:8091/api/productos?q=Carpeta+blanco,57,0,0,CAT-102,102
+1796090536273,2,POST carrito,201,Created,Escalón a 12 usuarios 2-4,text,true,,223,215,8,12,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-096,96
+1796090536279,0,GET detalle,200,OK,Escalón a 12 usuarios 2-6,text,true,,221,133,8,12,http://127.0.0.1:8091/api/productos/98,0,0,0,CAT-098,98
+1796090536294,50,GET catálogo,200,OK,Escalón a 4 usuarios 1-1,text,true,,231,152,4,12,http://127.0.0.1:8091/api/productos?q=Carpeta+profesional,50,0,0,CAT-105,105
+1796090536352,1,POST carrito,201,Created,Escalón a 12 usuarios 2-3,text,true,,223,215,8,12,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-093,93
+1796090536368,1,GET detalle,200,OK,Escalón a 12 usuarios 2-7,text,true,,223,134,8,12,http://127.0.0.1:8091/api/productos/100,1,0,0,CAT-100,100
+1796090536375,1,POST carrito,201,Created,Escalón a 12 usuarios 2-2,text,true,,223,215,8,12,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-095,95
+1796090536341,53,GET catálogo,200,OK,Escalón a 12 usuarios 2-8,text,true,,227,148,8,12,http://127.0.0.1:8091/api/productos?q=Carpeta+mediano,53,0,0,CAT-103,103
+1796090536401,1,GET detalle,200,OK,Escalón a 12 usuarios 2-5,text,true,,222,133,8,12,http://127.0.0.1:8091/api/productos/99,1,0,0,CAT-099,99
+1796090536415,1,POST carrito,201,Created,Escalón a 4 usuarios 1-4,text,true,,223,215,4,12,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-097,97
+1796090536369,76,GET catálogo,200,OK,Escalón a 12 usuarios 2-1,text,true,,227,148,8,12,http://127.0.0.1:8091/api/productos?q=Carpeta+escolar,76,0,0,CAT-104,104
+1796090536535,2,POST carrito,201,Created,Escalón a 12 usuarios 2-6,text,true,,223,215,8,12,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-098,98
+1796090536539,1,GET detalle,200,OK,Escalón a 4 usuarios 1-2,text,true,,222,134,4,12,http://127.0.0.1:8091/api/productos/101,1,0,0,CAT-101,101
+1796090536561,1,GET detalle,200,OK,Escalón a 4 usuarios 1-3,text,true,,224,134,4,12,http://127.0.0.1:8091/api/productos/102,1,0,0,CAT-102,102
+1796090536630,1,GET detalle,200,OK,Escalón a 4 usuarios 1-1,text,true,,229,134,4,12,http://127.0.0.1:8091/api/productos/105,1,0,0,CAT-105,105
+1796090536606,51,GET catálogo,200,OK,Escalón a 12 usuarios 2-4,text,true,,228,149,8,12,http://127.0.0.1:8091/api/productos?q=Carpeta+compacto,51,0,0,CAT-106,106
+1796090536635,72,GET catálogo,200,OK,Escalón a 12 usuarios 2-3,text,true,,229,150,8,12,http://127.0.0.1:8091/api/productos?q=Carpeta+reciclado,72,0,0,CAT-107,107
+1796090536710,1,GET detalle,200,OK,Escalón a 12 usuarios 2-1,text,true,,225,134,8,12,http://127.0.0.1:8091/api/productos/104,1,0,0,CAT-104,104
+1796090536733,1,POST carrito,201,Created,Escalón a 12 usuarios 2-7,text,true,,224,216,8,12,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-100,100
+1796090536734,1,POST carrito,201,Created,Escalón a 12 usuarios 2-5,text,true,,223,215,8,12,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-099,99
+1796090536761,1,GET detalle,200,OK,Escalón a 12 usuarios 2-8,text,true,,225,134,8,12,http://127.0.0.1:8091/api/productos/103,1,0,0,CAT-103,103
+1796090536713,51,GET catálogo,200,OK,Escalón a 12 usuarios 2-2,text,true,,228,149,8,12,http://127.0.0.1:8091/api/productos?q=Carpeta+metalico,51,0,0,CAT-108,108
+1796090536753,58,GET catálogo,200,OK,Escalón a 4 usuarios 1-4,text,true,,970,140,4,12,http://127.0.0.1:8091/api/productos?q=Libreta,58,0,0,CAT-109,109
+1796090536812,1,POST carrito,201,Created,Escalón a 4 usuarios 1-3,text,true,,224,216,4,12,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-102,102
+1796090536854,1,POST carrito,201,Created,Escalón a 4 usuarios 1-1,text,true,,224,216,4,12,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-105,105
+1796090536914,2,POST carrito,201,Created,Escalón a 4 usuarios 1-2,text,true,,224,216,4,12,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-101,101
+1796090536956,1,GET detalle,200,OK,Escalón a 12 usuarios 2-3,text,true,,227,134,8,12,http://127.0.0.1:8091/api/productos/107,1,0,0,CAT-107,107
+1796090536974,1,GET detalle,200,OK,Escalón a 12 usuarios 2-2,text,true,,226,134,8,12,http://127.0.0.1:8091/api/productos/108,1,0,0,CAT-108,108
+1796090536923,52,GET catálogo,200,OK,Escalón a 12 usuarios 2-6,text,true,,224,145,8,12,http://127.0.0.1:8091/api/productos?q=Libreta+rojo,52,0,0,CAT-110,110
+1796090536977,51,GET catálogo,200,OK,Escalón a 12 usuarios 2-1,text,true,,225,146,8,12,http://127.0.0.1:8091/api/productos?q=Libreta+verde,51,0,0,CAT-111,111
+1796090537053,1,GET detalle,200,OK,Escalón a 4 usuarios 1-4,text,true,,222,134,4,12,http://127.0.0.1:8091/api/productos/109,1,0,0,CAT-109,109
+1796090537069,1,GET detalle,200,OK,Escalón a 12 usuarios 2-4,text,true,,226,134,8,12,http://127.0.0.1:8091/api/productos/106,1,0,0,CAT-106,106
+1796090536994,80,GET catálogo,200,OK,Escalón a 12 usuarios 2-7,text,true,,225,146,8,12,http://127.0.0.1:8091/api/productos?q=Libreta+negro,80,0,0,CAT-112,112
+1796090537093,51,GET catálogo,200,OK,Escalón a 12 usuarios 2-5,text,true,,224,145,8,12,http://127.0.0.1:8091/api/productos?q=Libreta+gris,51,0,0,CAT-113,113
+1796090537144,2,POST carrito,201,Created,Escalón a 12 usuarios 2-8,text,true,,224,216,8,12,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-103,103
+1796090537182,1,GET detalle,200,OK,Escalón a 12 usuarios 2-6,text,true,,222,134,8,12,http://127.0.0.1:8091/api/productos/110,1,0,0,CAT-110,110
+1796090537168,51,GET catálogo,200,OK,Escalón a 4 usuarios 1-1,text,true,,227,148,4,12,http://127.0.0.1:8091/api/productos?q=Libreta+mediano,51,0,0,CAT-115,115
+1796090537173,95,GET catálogo,200,OK,Escalón a 4 usuarios 1-2,text,true,,227,148,4,12,http://127.0.0.1:8091/api/productos?q=Libreta+escolar,95,0,0,CAT-116,116
+1796090537289,2,GET detalle,200,OK,Escalón a 12 usuarios 2-1,text,true,,223,134,8,12,http://127.0.0.1:8091/api/productos/111,2,0,0,CAT-111,111
+1796090537178,138,GET catálogo,200,OK,Escalón a 12 usuarios 2-3,text,true,,231,152,8,12,http://127.0.0.1:8091/api/productos?q=Libreta+profesional,138,0,0,CAT-117,117
+1796090537183,183,GET catálogo,200,OK,Escalón a 4 usuarios 1-3,text,true,,226,147,4,12,http://127.0.0.1:8091/api/productos?q=Libreta+blanco,183,0,0,CAT-114,114
+1796090537412,1,GET detalle,200,OK,Escalón a 4 usuarios 1-1,text,true,,225,134,4,12,http://127.0.0.1:8091/api/productos/115,1,0,0,CAT-115,115
+1796090537414,1,GET detalle,200,OK,Escalón a 12 usuarios 2-5,text,true,,222,134,8,12,http://127.0.0.1:8091/api/productos/113,1,0,0,CAT-113,113
+1796090537214,202,GET catálogo,200,OK,Escalón a 12 usuarios 2-2,text,true,,228,149,8,12,http://127.0.0.1:8091/api/productos?q=Libreta+compacto,202,0,0,CAT-118,118
+1796090537310,156,GET catálogo,200,OK,Escalón a 4 usuarios 1-4,text,true,,229,150,4,12,http://127.0.0.1:8091/api/productos?q=Libreta+reciclado,156,0,0,CAT-119,119
+1796090537473,1,GET detalle,200,OK,Escalón a 12 usuarios 2-7,text,true,,223,134,8,12,http://127.0.0.1:8091/api/productos/112,1,0,0,CAT-112,112
+1796090537506,1,POST carrito,201,Created,Escalón a 12 usuarios 2-1,text,true,,224,216,8,12,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-111,111
+1796090537332,184,GET catálogo,200,OK,Escalón a 12 usuarios 2-4,text,true,,228,149,8,12,http://127.0.0.1:8091/api/productos?q=Libreta+metalico,184,0,0,CAT-120,120
+1796090537565,1,GET detalle,200,OK,Escalón a 4 usuarios 1-2,text,true,,225,134,4,12,http://127.0.0.1:8091/api/productos/116,1,0,0,CAT-116,116
+1796090537335,231,GET catálogo,200,OK,Escalón a 12 usuarios 2-8,text,true,,949,141,8,12,http://127.0.0.1:8091/api/productos?q=Cuaderno,231,0,0,CAT-001,1
+1796090537597,1,GET detalle,200,OK,Escalón a 4 usuarios 1-3,text,true,,224,134,4,12,http://127.0.0.1:8091/api/productos/114,1,0,0,CAT-114,114
+1796090537434,182,GET catálogo,200,OK,Escalón a 12 usuarios 2-6,text,true,,222,146,8,12,http://127.0.0.1:8091/api/productos?q=Cuaderno+rojo,182,0,0,CAT-002,2
+1796090537686,1,GET detalle,200,OK,Escalón a 4 usuarios 1-4,text,true,,227,134,4,12,http://127.0.0.1:8091/api/productos/119,1,0,0,CAT-119,119
+1796090537720,2,GET detalle,200,OK,Escalón a 12 usuarios 2-3,text,true,,229,134,8,12,http://127.0.0.1:8091/api/productos/117,2,0,0,CAT-117,117
+1796090537671,51,GET catálogo,200,OK,Escalón a 12 usuarios 2-5,text,true,,223,147,8,12,http://127.0.0.1:8091/api/productos?q=Cuaderno+negro,51,0,0,CAT-004,4
+1796090537739,49,GET catálogo,200,OK,Escalón a 4 usuarios 1-1,text,true,,223,147,4,12,http://127.0.0.1:8091/api/productos?q=Cuaderno+verde,48,0,0,CAT-003,3
+1796090537811,2,GET detalle,200,OK,Escalón a 12 usuarios 2-2,text,true,,226,134,8,12,http://127.0.0.1:8091/api/productos/118,2,0,0,CAT-118,118
+1796090537742,93,GET catálogo,200,OK,Escalón a 12 usuarios 2-1,text,true,,224,148,8,12,http://127.0.0.1:8091/api/productos?q=Cuaderno+blanco,93,0,0,CAT-006,6
+1796090537851,1,GET detalle,200,OK,Escalón a 12 usuarios 2-6,text,true,,220,132,8,12,http://127.0.0.1:8091/api/productos/2,1,0,0,CAT-002,2
+1796090537787,95,GET catálogo,200,OK,Escalón a 12 usuarios 2-7,text,true,,222,146,8,12,http://127.0.0.1:8091/api/productos?q=Cuaderno+gris,95,0,0,CAT-005,5
+1796090537913,2,GET detalle,200,OK,Escalón a 12 usuarios 2-4,text,true,,226,134,8,12,http://127.0.0.1:8091/api/productos/120,1,0,0,CAT-120,120
+1796090537923,2,GET detalle,200,OK,Escalón a 12 usuarios 2-8,text,true,,220,132,8,12,http://127.0.0.1:8091/api/productos/1,2,0,0,CAT-001,1
+1796090537954,2,GET detalle,200,OK,Escalón a 12 usuarios 2-5,text,true,,221,132,8,12,http://127.0.0.1:8091/api/productos/4,2,0,0,CAT-004,4
+1796090537956,51,GET catálogo,200,OK,Escalón a 4 usuarios 1-2,text,true,,225,149,4,12,http://127.0.0.1:8091/api/productos?q=Cuaderno+mediano,51,0,0,CAT-007,7
+1796090538006,2,POST carrito,201,Created,Escalón a 4 usuarios 1-4,text,true,,224,216,4,12,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-119,119
+1796090538034,2,GET detalle,200,OK,Escalón a 12 usuarios 2-1,text,true,,222,132,8,12,http://127.0.0.1:8091/api/productos/6,2,0,0,CAT-006,6
+1796090537989,68,GET catálogo,200,OK,Escalón a 4 usuarios 1-3,text,true,,225,149,4,12,http://127.0.0.1:8091/api/productos?q=Cuaderno+escolar,68,0,0,CAT-008,8
+1796090538128,2,POST carrito,201,Created,Escalón a 12 usuarios 2-4,text,true,,224,216,8,12,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-120,120
+1796090538136,1,POST carrito,201,Created,Escalón a 12 usuarios 2-3,text,true,,224,216,8,12,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-117,117
+1796090538181,2,GET detalle,200,OK,Escalón a 12 usuarios 2-7,text,true,,220,132,8,12,http://127.0.0.1:8091/api/productos/5,2,0,0,CAT-005,5
+1796090538188,1,GET detalle,200,OK,Escalón a 4 usuarios 1-1,text,true,,221,132,4,12,http://127.0.0.1:8091/api/productos/3,1,0,0,CAT-003,3
+1796090538205,1,POST carrito,201,Created,Escalón a 12 usuarios 2-6,text,true,,221,214,8,12,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-002,2
+1796090538230,2,POST carrito,201,Created,Escalón a 12 usuarios 2-2,text,true,,224,216,8,12,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-118,118
+1796090538306,1,POST carrito,201,Created,Escalón a 12 usuarios 2-5,text,true,,221,214,8,12,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-004,4
+1796090538274,52,GET catálogo,200,OK,Escalón a 12 usuarios 2-1,text,true,,228,151,8,12,http://127.0.0.1:8091/api/productos?q=Cuaderno+reciclado,52,0,0,CAT-011,11
+1796090538292,82,GET catálogo,200,OK,Escalón a 4 usuarios 1-4,text,true,,227,150,4,12,http://127.0.0.1:8091/api/productos?q=Cuaderno+compacto,82,0,0,CAT-010,10
+1796090538410,2,GET detalle,200,OK,Escalón a 4 usuarios 1-3,text,true,,223,132,4,12,http://127.0.0.1:8091/api/productos/8,1,0,0,CAT-008,8
+1796090538412,1,GET detalle,200,OK,Escalón a 4 usuarios 1-2,text,true,,223,132,4,12,http://127.0.0.1:8091/api/productos/7,1,0,0,CAT-007,7
+1796090538313,106,GET catálogo,200,OK,Escalón a 12 usuarios 2-8,text,true,,229,153,8,12,http://127.0.0.1:8091/api/productos?q=Cuaderno+profesional,106,0,0,CAT-009,9
+1796090538411,54,GET catálogo,200,OK,Escalón a 12 usuarios 2-4,text,true,,227,150,8,12,http://127.0.0.1:8091/api/productos?q=Cuaderno+metalico,54,0,0,CAT-012,12
+1796090538448,68,GET catálogo,200,OK,Escalón a 12 usuarios 2-3,text,true,,922,138,8,12,http://127.0.0.1:8091/api/productos?q=Pluma,67,0,0,CAT-013,13
+1796090538486,76,GET catálogo,200,OK,Escalón a 12 usuarios 2-6,text,true,,220,143,8,12,http://127.0.0.1:8091/api/productos?q=Pluma+rojo,76,0,0,CAT-014,14
+1796090538575,2,GET detalle,200,OK,Escalón a 12 usuarios 2-1,text,true,,226,133,8,12,http://127.0.0.1:8091/api/productos/11,2,0,0,CAT-011,11
+1796090538587,1,POST carrito,201,Created,Escalón a 12 usuarios 2-7,text,true,,221,214,8,12,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-005,5
+1796090538606,1,POST carrito,201,Created,Escalón a 4 usuarios 1-1,text,true,,221,214,4,12,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-003,3
+1796090538547,64,GET catálogo,200,OK,Escalón a 12 usuarios 2-5,text,true,,221,144,8,12,http://127.0.0.1:8091/api/productos?q=Pluma+negro,64,0,0,CAT-016,16
+1796090538656,1,GET detalle,200,OK,Escalón a 4 usuarios 1-4,text,true,,225,133,4,12,http://127.0.0.1:8091/api/productos/10,1,0,0,CAT-010,10
+1796090538614,51,GET catálogo,200,OK,Escalón a 12 usuarios 2-2,text,true,,221,144,8,12,http://127.0.0.1:8091/api/productos?q=Pluma+verde,51,0,0,CAT-015,15
+1796090538719,1,POST carrito,201,Created,Escalón a 4 usuarios 1-3,text,true,,221,214,4,12,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-008,8
+1796090538748,1,POST carrito,201,Created,Escalón a 4 usuarios 1-2,text,true,,222,214,4,12,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-007,7
+1796090538774,1,GET detalle,200,OK,Escalón a 12 usuarios 2-8,text,true,,227,132,8,12,http://127.0.0.1:8091/api/productos/9,1,0,0,CAT-009,9
+1796090538819,2,GET detalle,200,OK,Escalón a 12 usuarios 2-4,text,true,,225,133,8,12,http://127.0.0.1:8091/api/productos/12,2,0,0,CAT-012,12
+1796090538835,1,GET detalle,200,OK,Escalón a 12 usuarios 2-6,text,true,,218,133,8,12,http://127.0.0.1:8091/api/productos/14,1,0,0,CAT-014,14
+1796090538841,0,GET detalle,200,OK,Escalón a 12 usuarios 2-5,text,true,,219,133,8,12,http://127.0.0.1:8091/api/productos/16,0,0,0,CAT-016,16
+1796090538816,52,GET catálogo,200,OK,Escalón a 4 usuarios 1-1,text,true,,222,145,4,12,http://127.0.0.1:8091/api/productos?q=Pluma+blanco,52,0,0,CAT-018,18
+1796090538904,1,GET detalle,200,OK,Escalón a 12 usuarios 2-3,text,true,,218,133,8,12,http://127.0.0.1:8091/api/productos/13,1,0,0,CAT-013,13
+1796090538923,1,POST carrito,201,Created,Escalón a 12 usuarios 2-1,text,true,,223,215,8,12,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-011,11
+1796090538890,51,GET catálogo,200,OK,Escalón a 4 usuarios 1-4,text,true,,223,146,4,12,http://127.0.0.1:8091/api/productos?q=Pluma+mediano,50,0,0,CAT-019,19
+1796090538920,67,GET catálogo,200,OK,Escalón a 12 usuarios 2-7,text,true,,220,143,8,12,http://127.0.0.1:8091/api/productos?q=Pluma+gris,67,0,0,CAT-017,17
+1796090538986,1,GET detalle,200,OK,Escalón a 12 usuarios 2-2,text,true,,219,133,8,12,http://127.0.0.1:8091/api/productos/15,1,0,0,CAT-015,15
+1796090538948,90,GET catálogo,200,OK,Escalón a 4 usuarios 1-2,text,true,,227,150,4,12,http://127.0.0.1:8091/api/productos?q=Pluma+profesional,90,0,0,CAT-021,21
+1796090539029,55,GET catálogo,200,OK,Escalón a 12 usuarios 2-5,text,true,,224,147,8,12,http://127.0.0.1:8091/api/productos?q=Pluma+metalico,55,0,0,CAT-024,24
+1796090539059,74,GET catálogo,200,OK,Escalón a 4 usuarios 1-3,text,true,,223,146,4,12,http://127.0.0.1:8091/api/productos?q=Pluma+escolar,74,0,0,CAT-020,20
+1796090539148,1,GET detalle,200,OK,Escalón a 4 usuarios 1-4,text,true,,221,133,4,12,http://127.0.0.1:8091/api/productos/19,1,0,0,CAT-019,19
+1796090539161,1,POST carrito,201,Created,Escalón a 12 usuarios 2-8,text,true,,221,214,8,12,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-009,9
+1796090539165,1,GET detalle,200,OK,Escalón a 4 usuarios 1-1,text,true,,220,133,4,12,http://127.0.0.1:8091/api/productos/18,1,0,0,CAT-018,18
+1796090539146,50,GET catálogo,200,OK,Escalón a 12 usuarios 2-3,text,true,,994,144,8,12,http://127.0.0.1:8091/api/productos?q=Calculadora,50,0,0,CAT-025,25
+1796090539169,72,GET catálogo,200,OK,Escalón a 12 usuarios 2-4,text,true,,224,147,8,12,http://127.0.0.1:8091/api/productos?q=Pluma+compacto,72,0,0,CAT-022,22
+1796090539240,2,GET detalle,200,OK,Escalón a 4 usuarios 1-2,text,true,,225,133,4,12,http://127.0.0.1:8091/api/productos/21,2,0,0,CAT-021,21
+1796090539249,2,GET detalle,200,OK,Escalón a 12 usuarios 2-7,text,true,,218,133,8,12,http://127.0.0.1:8091/api/productos/17,2,0,0,CAT-017,17
+1796090539195,95,GET catálogo,200,OK,Escalón a 12 usuarios 2-1,text,true,,226,149,8,12,http://127.0.0.1:8091/api/productos?q=Calculadora+rojo,95,0,0,CAT-026,26
+1796090539238,101,GET catálogo,200,OK,Escalón a 12 usuarios 2-6,text,true,,225,148,8,12,http://127.0.0.1:8091/api/productos?q=Pluma+reciclado,101,0,0,CAT-023,23
+1796090539363,52,GET catálogo,200,OK,Escalón a 4 usuarios 1-1,text,true,,226,149,4,12,http://127.0.0.1:8091/api/productos?q=Calculadora+gris,52,0,0,CAT-029,29
+1796090539418,1,GET detalle,200,OK,Escalón a 12 usuarios 2-3,text,true,,224,133,8,12,http://127.0.0.1:8091/api/productos/25,1,0,0,CAT-025,25
+1796090539437,1,GET detalle,200,OK,Escalón a 12 usuarios 2-5,text,true,,222,133,8,12,http://127.0.0.1:8091/api/productos/24,1,0,0,CAT-024,24
+1796090539454,1,GET detalle,200,OK,Escalón a 12 usuarios 2-4,text,true,,222,133,8,12,http://127.0.0.1:8091/api/productos/22,1,0,0,CAT-022,22
+1796090539390,72,GET catálogo,200,OK,Escalón a 12 usuarios 2-2,text,true,,227,150,8,12,http://127.0.0.1:8091/api/productos?q=Calculadora+verde,72,0,0,CAT-027,27
+1796090539494,1,POST carrito,201,Created,Escalón a 4 usuarios 1-4,text,true,,223,215,4,12,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-019,19
+1796090539504,0,GET detalle,200,OK,Escalón a 4 usuarios 1-3,text,true,,221,133,4,12,http://127.0.0.1:8091/api/productos/20,0,0,0,CAT-020,20
+1796090539562,1,GET detalle,200,OK,Escalón a 12 usuarios 2-6,text,true,,223,133,8,12,http://127.0.0.1:8091/api/productos/23,1,0,0,CAT-023,23
+1796090539527,51,GET catálogo,200,OK,Escalón a 4 usuarios 1-2,text,true,,228,151,4,12,http://127.0.0.1:8091/api/productos?q=Calculadora+blanco,51,0,0,CAT-030,30
+1796090539631,1,GET detalle,200,OK,Escalón a 12 usuarios 2-1,text,true,,224,133,8,12,http://127.0.0.1:8091/api/productos/26,1,0,0,CAT-026,26
+1796090539582,51,GET catálogo,200,OK,Escalón a 12 usuarios 2-8,text,true,,227,150,8,12,http://127.0.0.1:8091/api/productos?q=Calculadora+negro,51,0,0,CAT-028,28
+1796090539633,1,POST carrito,201,Created,Escalón a 12 usuarios 2-5,text,true,,222,215,8,12,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-024,24
+1796090539640,1,POST carrito,201,Created,Escalón a 12 usuarios 2-3,text,true,,223,215,8,12,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-025,25
+1796090539653,1,GET detalle,200,OK,Escalón a 12 usuarios 2-2,text,true,,225,133,8,12,http://127.0.0.1:8091/api/productos/27,1,0,0,CAT-027,27
+1796090539625,57,GET catálogo,200,OK,Escalón a 12 usuarios 2-7,text,true,,229,152,8,12,http://127.0.0.1:8091/api/productos?q=Calculadora+mediano,57,0,0,CAT-031,31
+1796090539700,1,GET detalle,200,OK,Escalón a 4 usuarios 1-1,text,true,,224,133,4,12,http://127.0.0.1:8091/api/productos/29,1,0,0,CAT-029,29
+1796090539721,46,GET catálogo,200,OK,Escalón a 4 usuarios 1-3,text,true,,233,156,4,12,http://127.0.0.1:8091/api/productos?q=Calculadora+profesional,46,0,0,CAT-033,33
+1796090539797,0,GET detalle,200,OK,Escalón a 4 usuarios 1-2,text,true,,226,133,4,12,http://127.0.0.1:8091/api/productos/30,0,0,0,CAT-030,30
+1796090539814,1,POST carrito,201,Created,Escalón a 12 usuarios 2-4,text,true,,223,215,8,12,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-022,22
+1796090539842,1,GET detalle,200,OK,Escalón a 12 usuarios 2-8,text,true,,225,133,8,12,http://127.0.0.1:8091/api/productos/28,1,0,0,CAT-028,28
+1796090539845,51,GET catálogo,200,OK,Escalón a 4 usuarios 1-4,text,true,,229,152,4,12,http://127.0.0.1:8091/api/productos?q=Calculadora+escolar,51,0,0,CAT-032,32
+1796090539915,1,POST carrito,201,Created,Escalón a 12 usuarios 2-2,text,true,,223,215,8,12,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-027,27
+1796090539944,2,POST carrito,201,Created,Escalón a 12 usuarios 2-6,text,true,,223,215,8,12,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-023,23
+1796090539951,0,POST carrito,201,Created,Escalón a 4 usuarios 1-1,text,true,,223,215,4,12,http://127.0.0.1:8091/api/carrito,0,0,0,CAT-029,29
+1796090539994,1,GET detalle,200,OK,Escalón a 12 usuarios 2-7,text,true,,227,133,8,12,http://127.0.0.1:8091/api/productos/31,1,0,0,CAT-031,31
+1796090539994,48,GET catálogo,200,OK,Escalón a 12 usuarios 2-3,text,true,,230,153,8,12,http://127.0.0.1:8091/api/productos?q=Calculadora+metalico,48,0,0,CAT-036,36
+1796090540033,57,GET catálogo,200,OK,Escalón a 12 usuarios 2-1,text,true,,230,153,8,12,http://127.0.0.1:8091/api/productos?q=Calculadora+compacto,57,0,0,CAT-034,34
+1796090540127,1,GET detalle,200,OK,Escalón a 4 usuarios 1-3,text,true,,231,133,4,12,http://127.0.0.1:8091/api/productos/33,1,0,0,CAT-033,33
+1796090540054,85,GET catálogo,200,OK,Escalón a 12 usuarios 2-5,text,true,,231,154,8,12,http://127.0.0.1:8091/api/productos?q=Calculadora+reciclado,85,0,0,CAT-035,35
+1796090540182,1,GET detalle,200,OK,Escalón a 4 usuarios 1-4,text,true,,227,133,4,12,http://127.0.0.1:8091/api/productos/32,1,0,0,CAT-032,32
+1796090540182,1,POST carrito,201,Created,Escalón a 4 usuarios 1-2,text,true,,223,215,4,12,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-030,30
+1796090540105,81,GET catálogo,200,OK,Escalón a 12 usuarios 2-2,text,true,,223,146,8,12,http://127.0.0.1:8091/api/productos?q=Mochila+verde,81,0,0,CAT-039,39
+1796090540175,60,GET catálogo,200,OK,Escalón a 12 usuarios 2-4,text,true,,946,140,8,12,http://127.0.0.1:8091/api/productos?q=Mochila,60,0,0,CAT-037,37
+1796090540194,89,GET catálogo,200,OK,Escalón a 12 usuarios 2-8,text,true,,222,145,8,12,http://127.0.0.1:8091/api/productos?q=Mochila+rojo,89,0,0,CAT-038,38
+1796090540254,76,GET catálogo,200,OK,Escalón a 12 usuarios 2-6,text,true,,223,146,8,12,http://127.0.0.1:8091/api/productos?q=Mochila+negro,76,0,0,CAT-040,40
+1796090540333,1,POST carrito,201,Created,Escalón a 4 usuarios 1-3,text,true,,223,215,4,12,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-033,33
+1796090540335,1,GET detalle,200,OK,Escalón a 12 usuarios 2-3,text,true,,228,133,8,12,http://127.0.0.1:8091/api/productos/36,1,0,0,CAT-036,36
+1796090540380,1,GET detalle,200,OK,Escalón a 12 usuarios 2-1,text,true,,228,133,8,12,http://127.0.0.1:8091/api/productos/34,1,0,0,CAT-034,34
+1796090540380,2,POST carrito,201,Created,Escalón a 12 usuarios 2-7,text,true,,223,215,8,12,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-031,31
+1796090540353,48,GET catálogo,200,OK,Escalón a 4 usuarios 1-1,text,true,,222,145,4,12,http://127.0.0.1:8091/api/productos?q=Mochila+gris,48,0,0,CAT-041,41
+1796090540418,1,GET detalle,200,OK,Escalón a 12 usuarios 2-5,text,true,,229,133,8,12,http://127.0.0.1:8091/api/productos/35,1,0,0,CAT-035,35
+1796090540486,1,GET detalle,200,OK,Escalón a 12 usuarios 2-4,text,true,,220,133,8,12,http://127.0.0.1:8091/api/productos/37,1,0,0,CAT-037,37
+1796090540523,2,GET detalle,200,OK,Escalón a 12 usuarios 2-2,text,true,,221,133,8,12,http://127.0.0.1:8091/api/productos/39,2,0,0,CAT-039,39
+1796090540576,0,POST carrito,201,Created,Escalón a 12 usuarios 2-1,text,true,,223,215,8,12,http://127.0.0.1:8091/api/carrito,0,0,0,CAT-034,34
+1796090540588,0,GET detalle,200,OK,Escalón a 12 usuarios 2-6,text,true,,221,133,8,12,http://127.0.0.1:8091/api/productos/40,0,0,0,CAT-040,40
+1796090540568,51,GET catálogo,200,OK,Escalón a 4 usuarios 1-2,text,true,,225,148,4,12,http://127.0.0.1:8091/api/productos?q=Mochila+mediano,51,0,0,CAT-043,43
+1796090540576,89,GET catálogo,200,OK,Escalón a 4 usuarios 1-4,text,true,,224,147,4,12,http://127.0.0.1:8091/api/productos?q=Mochila+blanco,89,0,0,CAT-042,42
+1796090540681,1,GET detalle,200,OK,Escalón a 12 usuarios 2-8,text,true,,220,133,8,12,http://127.0.0.1:8091/api/productos/38,1,0,0,CAT-038,38
+1796090540657,57,GET catálogo,200,OK,Escalón a 12 usuarios 2-3,text,true,,229,152,8,12,http://127.0.0.1:8091/api/productos?q=Mochila+profesional,57,0,0,CAT-045,45
+1796090540690,71,GET catálogo,200,OK,Escalón a 12 usuarios 2-7,text,true,,226,149,8,12,http://127.0.0.1:8091/api/productos?q=Mochila+compacto,71,0,0,CAT-046,46
+1796090540770,0,GET detalle,200,OK,Escalón a 4 usuarios 1-1,text,true,,220,133,4,12,http://127.0.0.1:8091/api/productos/41,0,0,0,CAT-041,41
+1796090540733,76,GET catálogo,200,OK,Escalón a 12 usuarios 2-5,text,true,,227,150,8,12,http://127.0.0.1:8091/api/productos?q=Mochila+reciclado,76,0,0,CAT-047,47
+1796090540753,105,GET catálogo,200,OK,Escalón a 4 usuarios 1-3,text,true,,225,148,4,12,http://127.0.0.1:8091/api/productos?q=Mochila+escolar,105,0,0,CAT-044,44
+1796090540903,2,GET detalle,200,OK,Escalón a 4 usuarios 1-2,text,true,,223,133,4,12,http://127.0.0.1:8091/api/productos/43,2,0,0,CAT-043,43
+1796090540821,86,GET catálogo,200,OK,Escalón a 12 usuarios 2-2,text,true,,958,141,8,12,http://127.0.0.1:8091/api/productos?q=Acuarela,86,0,0,CAT-049,49
+1796090540835,119,GET catálogo,200,OK,Escalón a 12 usuarios 2-1,text,true,,223,146,8,12,http://127.0.0.1:8091/api/productos?q=Acuarela+rojo,119,0,0,CAT-050,50
+1796090540983,1,GET detalle,200,OK,Escalón a 4 usuarios 1-4,text,true,,222,133,4,12,http://127.0.0.1:8091/api/productos/42,1,0,0,CAT-042,42
+1796090540997,1,GET detalle,200,OK,Escalón a 12 usuarios 2-3,text,true,,227,133,8,12,http://127.0.0.1:8091/api/productos/45,1,0,0,CAT-045,45
+1796090540903,99,GET catálogo,200,OK,Escalón a 12 usuarios 2-4,text,true,,226,149,8,12,http://127.0.0.1:8091/api/productos?q=Mochila+metalico,99,0,0,CAT-048,48
+1796090541008,1,GET detalle,200,OK,Escalón a 12 usuarios 2-5,text,true,,225,133,8,12,http://127.0.0.1:8091/api/productos/47,1,0,0,CAT-047,47
+1796090541012,1,GET detalle,200,OK,Escalón a 12 usuarios 2-7,text,true,,224,133,8,12,http://127.0.0.1:8091/api/productos/46,1,0,0,CAT-046,46
+1796090540937,116,GET catálogo,200,OK,Escalón a 12 usuarios 2-6,text,true,,224,147,8,12,http://127.0.0.1:8091/api/productos?q=Acuarela+verde,116,0,0,CAT-051,51
+1796090541090,2,POST carrito,201,Created,Escalón a 12 usuarios 2-8,text,true,,223,215,8,12,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-038,38
+1796090541195,1,POST carrito,201,Created,Escalón a 4 usuarios 1-4,text,true,,223,215,4,12,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-042,42
+1796090541174,50,GET catálogo,200,OK,Escalón a 4 usuarios 1-2,text,true,,223,146,4,12,http://127.0.0.1:8091/api/productos?q=Acuarela+gris,50,0,0,CAT-053,53
+1796090541226,1,GET detalle,200,OK,Escalón a 4 usuarios 1-3,text,true,,223,133,4,12,http://127.0.0.1:8091/api/productos/44,1,0,0,CAT-044,44
+1796090541249,1,GET detalle,200,OK,Escalón a 12 usuarios 2-1,text,true,,221,133,8,12,http://127.0.0.1:8091/api/productos/50,1,0,0,CAT-050,50
+1796090541265,1,GET detalle,200,OK,Escalón a 12 usuarios 2-6,text,true,,222,133,8,12,http://127.0.0.1:8091/api/productos/51,1,0,0,CAT-051,51
+1796090541186,86,GET catálogo,200,OK,Escalón a 4 usuarios 1-1,text,true,,224,147,4,12,http://127.0.0.1:8091/api/productos?q=Acuarela+negro,86,0,0,CAT-052,52
+1796090541317,2,GET detalle,200,OK,Escalón a 12 usuarios 2-4,text,true,,224,133,8,12,http://127.0.0.1:8091/api/productos/48,2,0,0,CAT-048,48
+1796090541329,2,GET detalle,200,OK,Escalón a 12 usuarios 2-2,text,true,,221,133,8,12,http://127.0.0.1:8091/api/productos/49,2,0,0,CAT-049,49
+1796090541299,51,GET catálogo,200,OK,Escalón a 12 usuarios 2-8,text,true,,226,149,8,12,http://127.0.0.1:8091/api/productos?q=Acuarela+mediano,51,0,0,CAT-055,55
+1796090541360,1,POST carrito,201,Created,Escalón a 12 usuarios 2-3,text,true,,223,215,8,12,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-045,45
+1796090541411,2,POST carrito,201,Created,Escalón a 12 usuarios 2-5,text,true,,223,215,8,12,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-047,47
+1796090541427,1,GET detalle,200,OK,Escalón a 4 usuarios 1-2,text,true,,221,133,4,12,http://127.0.0.1:8091/api/productos/53,1,0,0,CAT-053,53
+1796090541394,52,GET catálogo,200,OK,Escalón a 12 usuarios 2-7,text,true,,225,148,8,12,http://127.0.0.1:8091/api/productos?q=Acuarela+blanco,52,0,0,CAT-054,54
+1796090541439,56,GET catálogo,200,OK,Escalón a 4 usuarios 1-3,text,true,,230,153,4,12,http://127.0.0.1:8091/api/productos?q=Acuarela+profesional,56,0,0,CAT-057,57
+1796090541533,1,POST carrito,201,Created,Escalón a 12 usuarios 2-2,text,true,,223,215,8,12,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-049,49
+1796090541534,0,GET detalle,200,OK,Escalón a 4 usuarios 1-1,text,true,,222,133,4,12,http://127.0.0.1:8091/api/productos/52,0,0,0,CAT-052,52
+1796090541503,49,GET catálogo,200,OK,Escalón a 12 usuarios 2-1,text,true,,227,150,8,12,http://127.0.0.1:8091/api/productos?q=Acuarela+compacto,49,0,0,CAT-058,58
+1796090541576,0,POST carrito,201,Created,Escalón a 12 usuarios 2-6,text,true,,223,215,8,12,http://127.0.0.1:8091/api/carrito,0,0,0,CAT-051,51
+1796090541523,77,GET catálogo,200,OK,Escalón a 4 usuarios 1-4,text,true,,226,149,4,12,http://127.0.0.1:8091/api/productos?q=Acuarela+escolar,77,0,0,CAT-056,56
+1796090541635,1,POST carrito,201,Created,Escalón a 12 usuarios 2-4,text,true,,222,215,8,12,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-048,48
+1796090541649,1,POST carrito,201,Created,Escalón a 4 usuarios 1-2,text,true,,223,215,4,12,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-053,53
+1796090541656,0,GET detalle,200,OK,Escalón a 12 usuarios 2-7,text,true,,223,133,8,12,http://127.0.0.1:8091/api/productos/54,0,0,0,CAT-054,54
+1796090541724,1,GET detalle,200,OK,Escalón a 12 usuarios 2-8,text,true,,224,133,8,12,http://127.0.0.1:8091/api/productos/55,1,0,0,CAT-055,55
+1796090541705,51,GET catálogo,200,OK,Escalón a 12 usuarios 2-5,text,true,,227,150,8,12,http://127.0.0.1:8091/api/productos?q=Acuarela+metalico,51,0,0,CAT-060,60
+1796090541743,63,GET catálogo,200,OK,Escalón a 12 usuarios 2-3,text,true,,228,151,8,12,http://127.0.0.1:8091/api/productos?q=Acuarela+reciclado,63,0,0,CAT-059,59
+1796090541841,2,POST carrito,201,Created,Escalón a 4 usuarios 1-1,text,true,,222,215,4,12,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-052,52
+1796090541851,1,GET detalle,200,OK,Escalón a 12 usuarios 2-1,text,true,,225,133,8,12,http://127.0.0.1:8091/api/productos/58,1,0,0,CAT-058,58
+1796090541755,100,GET catálogo,200,OK,Escalón a 12 usuarios 2-2,text,true,,967,141,8,12,http://127.0.0.1:8091/api/productos?q=Marcador,100,0,0,CAT-061,61
+1796090541806,100,GET catálogo,200,OK,Escalón a 12 usuarios 2-6,text,true,,223,146,8,12,http://127.0.0.1:8091/api/productos?q=Marcador+rojo,100,0,0,CAT-062,62
+1796090541906,2,GET detalle,200,OK,Escalón a 4 usuarios 1-4,text,true,,224,133,4,12,http://127.0.0.1:8091/api/productos/56,2,0,0,CAT-056,56
+1796090541914,1,GET detalle,200,OK,Escalón a 4 usuarios 1-3,text,true,,228,133,4,12,http://127.0.0.1:8091/api/productos/57,1,0,0,CAT-057,57
+1796090541844,108,GET catálogo,200,OK,Escalón a 12 usuarios 2-4,text,true,,224,147,8,12,http://127.0.0.1:8091/api/productos?q=Marcador+verde,108,0,0,CAT-063,63
+1796090541955,47,GET catálogo,200,OK,Escalón a 12 usuarios 2-8,text,true,,224,146,8,12,http://127.0.0.1:8091/api/productos?q=Marcador+gris,47,0,0,CAT-065,65
+1796090542025,2,POST carrito,201,Created,Escalón a 12 usuarios 2-7,text,true,,223,215,8,12,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-054,54
+1796090542035,1,GET detalle,200,OK,Escalón a 12 usuarios 2-5,text,true,,225,133,8,12,http://127.0.0.1:8091/api/productos/60,1,0,0,CAT-060,60
+1796090541969,83,GET catálogo,200,OK,Escalón a 4 usuarios 1-2,text,true,,225,147,4,12,http://127.0.0.1:8091/api/productos?q=Marcador+negro,83,0,0,CAT-064,64
+1796090542166,1,POST carrito,201,Created,Escalón a 12 usuarios 2-1,text,true,,223,215,8,12,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-058,58
+1796090542186,1,GET detalle,200,OK,Escalón a 12 usuarios 2-4,text,true,,222,133,8,12,http://127.0.0.1:8091/api/productos/63,1,0,0,CAT-063,63
+1796090542142,48,GET catálogo,200,OK,Escalón a 4 usuarios 1-4,text,true,,227,149,4,12,http://127.0.0.1:8091/api/productos?q=Marcador+mediano,48,0,0,CAT-067,67
+1796090542201,2,GET detalle,200,OK,Escalón a 12 usuarios 2-8,text,true,,222,133,8,12,http://127.0.0.1:8091/api/productos/65,2,0,0,CAT-065,65
+1796090542201,2,GET detalle,200,OK,Escalón a 12 usuarios 2-3,text,true,,226,133,8,12,http://127.0.0.1:8091/api/productos/59,2,0,0,CAT-059,59
+1796090542210,2,POST carrito,201,Created,Escalón a 4 usuarios 1-3,text,true,,223,215,4,12,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-057,57
+1796090542243,2,GET detalle,200,OK,Escalón a 12 usuarios 2-2,text,true,,221,133,8,12,http://127.0.0.1:8091/api/productos/61,2,0,0,CAT-061,61
+1796090542245,1,GET detalle,200,OK,Escalón a 4 usuarios 1-2,text,true,,223,133,4,12,http://127.0.0.1:8091/api/productos/64,1,0,0,CAT-064,64
+1796090542263,1,GET detalle,200,OK,Escalón a 12 usuarios 2-6,text,true,,221,133,8,12,http://127.0.0.1:8091/api/productos/62,1,0,0,CAT-062,62
+1796090542248,50,GET catálogo,200,OK,Escalón a 4 usuarios 1-1,text,true,,226,148,4,12,http://127.0.0.1:8091/api/productos?q=Marcador+blanco,50,0,0,CAT-066,66
+1796090542306,51,GET catálogo,200,OK,Escalón a 12 usuarios 2-7,text,true,,227,149,8,12,http://127.0.0.1:8091/api/productos?q=Marcador+escolar,51,0,0,CAT-068,68
+1796090542380,48,GET catálogo,200,OK,Escalón a 12 usuarios 2-5,text,true,,231,153,8,12,http://127.0.0.1:8091/api/productos?q=Marcador+profesional,48,0,0,CAT-069,69
+1796090542436,50,GET catálogo,200,OK,Escalón a 12 usuarios 2-1,text,true,,228,150,8,12,http://127.0.0.1:8091/api/productos?q=Marcador+compacto,50,0,0,CAT-070,70
+1796090542492,1,POST carrito,201,Created,Escalón a 12 usuarios 2-8,text,true,,223,215,8,12,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-065,65
+1796090542528,0,GET detalle,200,OK,Escalón a 4 usuarios 1-4,text,true,,225,133,4,12,http://127.0.0.1:8091/api/productos/67,0,0,0,CAT-067,67
+1796090542460,76,GET catálogo,200,OK,Escalón a 12 usuarios 2-4,text,true,,229,151,8,12,http://127.0.0.1:8091/api/productos?q=Marcador+reciclado,76,0,0,CAT-071,71
+1796090542494,92,GET catálogo,200,OK,Escalón a 4 usuarios 1-3,text,true,,946,139,4,12,http://127.0.0.1:8091/api/productos?q=Pincel,92,0,0,CAT-073,73
+1796090542614,1,GET detalle,200,OK,Escalón a 12 usuarios 2-5,text,true,,229,133,8,12,http://127.0.0.1:8091/api/productos/69,1,0,0,CAT-069,69
+1796090542504,132,GET catálogo,200,OK,Escalón a 12 usuarios 2-2,text,true,,222,144,8,12,http://127.0.0.1:8091/api/productos?q=Pincel+rojo,132,0,0,CAT-074,74
+1796090542663,1,GET detalle,200,OK,Escalón a 4 usuarios 1-1,text,true,,224,133,4,12,http://127.0.0.1:8091/api/productos/66,1,0,0,CAT-066,66
+1796090542518,163,GET catálogo,200,OK,Escalón a 12 usuarios 2-3,text,true,,228,150,8,12,http://127.0.0.1:8091/api/productos?q=Marcador+metalico,163,0,0,CAT-072,72
+1796090542586,145,GET catálogo,200,OK,Escalón a 4 usuarios 1-2,text,true,,223,145,4,12,http://127.0.0.1:8091/api/productos?q=Pincel+verde,145,0,0,CAT-075,75
+1796090542742,1,GET detalle,200,OK,Escalón a 12 usuarios 2-7,text,true,,225,133,8,12,http://127.0.0.1:8091/api/productos/68,1,0,0,CAT-068,68
+1796090542743,1,POST carrito,201,Created,Escalón a 4 usuarios 1-4,text,true,,223,215,4,12,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-067,67
+1796090542746,0,GET detalle,200,OK,Escalón a 12 usuarios 2-1,text,true,,226,133,8,12,http://127.0.0.1:8091/api/productos/70,0,0,0,CAT-070,70
+1796090542620,162,GET catálogo,200,OK,Escalón a 12 usuarios 2-6,text,true,,223,145,8,12,http://127.0.0.1:8091/api/productos?q=Pincel+negro,162,0,0,CAT-076,76
+1796090542816,2,POST carrito,201,Created,Escalón a 12 usuarios 2-5,text,true,,223,215,8,12,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-069,69
+1796090542712,118,GET catálogo,200,OK,Escalón a 12 usuarios 2-8,text,true,,222,144,8,12,http://127.0.0.1:8091/api/productos?q=Pincel+gris,118,0,0,CAT-077,77
+1796090542880,1,GET detalle,200,OK,Escalón a 4 usuarios 1-3,text,true,,220,133,4,12,http://127.0.0.1:8091/api/productos/73,1,0,0,CAT-073,73
+1796090542902,2,GET detalle,200,OK,Escalón a 12 usuarios 2-4,text,true,,227,133,8,12,http://127.0.0.1:8091/api/productos/71,2,0,0,CAT-071,71
+1796090542963,1,GET detalle,200,OK,Escalón a 12 usuarios 2-2,text,true,,220,133,8,12,http://127.0.0.1:8091/api/productos/74,1,0,0,CAT-074,74
+1796090542922,50,GET catálogo,200,OK,Escalón a 4 usuarios 1-1,text,true,,224,146,4,12,http://127.0.0.1:8091/api/productos?q=Pincel+blanco,50,0,0,CAT-078,78
+1796090543001,51,GET catálogo,200,OK,Escalón a 12 usuarios 2-1,text,true,,229,151,8,12,http://127.0.0.1:8091/api/productos?q=Pincel+profesional,51,0,0,CAT-081,81
+1796090543055,1,GET detalle,200,OK,Escalón a 12 usuarios 2-6,text,true,,221,133,8,12,http://127.0.0.1:8091/api/productos/76,0,0,0,CAT-076,76
+1796090543087,1,GET detalle,200,OK,Escalón a 12 usuarios 2-3,text,true,,226,133,8,12,http://127.0.0.1:8091/api/productos/72,1,0,0,CAT-072,72
+1796090543055,51,GET catálogo,200,OK,Escalón a 4 usuarios 1-4,text,true,,225,147,4,12,http://127.0.0.1:8091/api/productos?q=Pincel+escolar,51,0,0,CAT-080,80
+1796090543131,1,GET detalle,200,OK,Escalón a 4 usuarios 1-2,text,true,,221,133,4,12,http://127.0.0.1:8091/api/productos/75,1,0,0,CAT-075,75
+1796090543060,92,GET catálogo,200,OK,Escalón a 12 usuarios 2-5,text,true,,226,148,8,12,http://127.0.0.1:8091/api/productos?q=Pincel+compacto,92,0,0,CAT-082,82
+1796090543131,67,GET catálogo,200,OK,Escalón a 12 usuarios 2-7,text,true,,225,147,8,12,http://127.0.0.1:8091/api/productos?q=Pincel+mediano,67,0,0,CAT-079,79
+1796090543202,1,GET detalle,200,OK,Escalón a 12 usuarios 2-8,text,true,,220,133,8,12,http://127.0.0.1:8091/api/productos/77,1,0,0,CAT-077,77
+1796090543193,56,GET catálogo,200,OK,Escalón a 4 usuarios 1-3,text,true,,227,149,4,12,http://127.0.0.1:8091/api/productos?q=Pincel+reciclado,56,0,0,CAT-083,83
+1796090543248,1,POST carrito,201,Created,Escalón a 12 usuarios 2-4,text,true,,223,215,8,12,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-071,71
+1796090543287,1,GET detalle,200,OK,Escalón a 4 usuarios 1-1,text,true,,222,133,4,12,http://127.0.0.1:8091/api/productos/78,1,0,0,CAT-078,78
+1796090543294,2,POST carrito,201,Created,Escalón a 12 usuarios 2-2,text,true,,223,215,8,12,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-074,74
+1796090543357,1,GET detalle,200,OK,Escalón a 12 usuarios 2-5,text,true,,224,133,8,12,http://127.0.0.1:8091/api/productos/82,1,0,0,CAT-082,82
+1796090543374,1,POST carrito,201,Created,Escalón a 12 usuarios 2-6,text,true,,223,215,8,12,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-076,76
+1796090543378,1,GET detalle,200,OK,Escalón a 4 usuarios 1-4,text,true,,223,133,4,12,http://127.0.0.1:8091/api/productos/80,1,0,0,CAT-080,80
+1796090543392,1,GET detalle,200,OK,Escalón a 12 usuarios 2-1,text,true,,227,133,8,12,http://127.0.0.1:8091/api/productos/81,1,0,0,CAT-081,81
+1796090543439,0,GET detalle,200,OK,Escalón a 12 usuarios 2-7,text,true,,223,133,8,12,http://127.0.0.1:8091/api/productos/79,0,0,0,CAT-079,79
+1796090543455,1,POST carrito,201,Created,Escalón a 4 usuarios 1-2,text,true,,223,215,4,12,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-075,75
+1796090543459,1,POST carrito,201,Created,Escalón a 12 usuarios 2-3,text,true,,223,215,8,12,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-072,72
+1796090543425,51,GET catálogo,200,OK,Escalón a 12 usuarios 2-8,text,true,,226,148,8,12,http://127.0.0.1:8091/api/productos?q=Pincel+metalico,51,0,0,CAT-084,84
+1796090543569,1,GET detalle,200,OK,Escalón a 4 usuarios 1-3,text,true,,225,133,4,12,http://127.0.0.1:8091/api/productos/83,1,0,0,CAT-083,83
+1796090543577,1,POST carrito,201,Created,Escalón a 4 usuarios 1-1,text,true,,223,215,4,12,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-078,78
+1796090543587,1,POST carrito,201,Created,Escalón a 12 usuarios 2-1,text,true,,223,215,8,12,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-081,81
+1796090543653,51,GET catálogo,200,OK,Escalón a 12 usuarios 2-4,text,true,,934,138,8,12,http://127.0.0.1:8091/api/productos?q=Regla,51,0,0,CAT-085,85
+1796090543679,75,GET catálogo,200,OK,Escalón a 12 usuarios 2-2,text,true,,221,143,8,12,http://127.0.0.1:8091/api/productos?q=Regla+rojo,75,0,0,CAT-086,86
+1796090543685,119,GET catálogo,200,OK,Escalón a 4 usuarios 1-4,text,true,,221,143,4,12,http://127.0.0.1:8091/api/productos?q=Regla+gris,119,0,0,CAT-089,89
+1796090543814,1,GET detalle,200,OK,Escalón a 12 usuarios 2-8,text,true,,224,133,8,12,http://127.0.0.1:8091/api/productos/84,1,0,0,CAT-084,84
+1796090543819,0,POST carrito,201,Created,Escalón a 4 usuarios 1-3,text,true,,223,215,4,12,http://127.0.0.1:8091/api/carrito,0,0,0,CAT-083,83
+1796090543829,1,POST carrito,201,Created,Escalón a 12 usuarios 2-7,text,true,,223,215,8,12,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-079,79
+1796090543752,102,GET catálogo,200,OK,Escalón a 12 usuarios 2-5,text,true,,222,144,8,12,http://127.0.0.1:8091/api/productos?q=Regla+verde,102,0,0,CAT-087,87
+1796090543756,148,GET catálogo,200,OK,Escalón a 12 usuarios 2-6,text,true,,222,144,8,12,http://127.0.0.1:8091/api/productos?q=Regla+negro,148,0,0,CAT-088,88
+1796090543937,0,GET detalle,200,OK,Escalón a 12 usuarios 2-4,text,true,,219,133,8,12,http://127.0.0.1:8091/api/productos/85,0,0,0,CAT-085,85
+1796090543847,107,GET catálogo,200,OK,Escalón a 4 usuarios 1-2,text,true,,223,145,4,12,http://127.0.0.1:8091/api/productos?q=Regla+blanco,107,0,0,CAT-090,90
+1796090543875,128,GET catálogo,200,OK,Escalón a 12 usuarios 2-3,text,true,,224,146,8,12,http://127.0.0.1:8091/api/productos?q=Regla+mediano,128,0,0,CAT-091,91
+1796090544015,2,POST carrito,201,Created,Escalón a 12 usuarios 2-8,text,true,,223,215,8,12,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-084,84
+1796090543936,113,GET catálogo,200,OK,Escalón a 4 usuarios 1-1,text,true,,224,146,4,12,http://127.0.0.1:8091/api/productos?q=Regla+escolar,113,0,0,CAT-092,92
+1796090544009,88,GET catálogo,200,OK,Escalón a 12 usuarios 2-1,text,true,,228,150,8,12,http://127.0.0.1:8091/api/productos?q=Regla+profesional,88,0,0,CAT-093,93
+1796090544102,1,GET detalle,200,OK,Escalón a 12 usuarios 2-2,text,true,,219,133,8,12,http://127.0.0.1:8091/api/productos/86,1,0,0,CAT-086,86
+1796090544131,0,GET detalle,200,OK,Escalón a 12 usuarios 2-5,text,true,,220,133,8,12,http://127.0.0.1:8091/api/productos/87,0,0,0,CAT-087,87
+1796090544069,78,GET catálogo,200,OK,Escalón a 12 usuarios 2-7,text,true,,226,148,8,12,http://127.0.0.1:8091/api/productos?q=Regla+reciclado,78,0,0,CAT-095,95
+1796090544164,1,GET detalle,200,OK,Escalón a 4 usuarios 1-4,text,true,,219,133,4,12,http://127.0.0.1:8091/api/productos/89,1,0,0,CAT-089,89
+1796090544251,1,GET detalle,200,OK,Escalón a 4 usuarios 1-2,text,true,,221,133,4,12,http://127.0.0.1:8091/api/productos/90,1,0,0,CAT-090,90
+1796090544217,51,GET catálogo,200,OK,Escalón a 4 usuarios 1-3,text,true,,225,147,4,12,http://127.0.0.1:8091/api/productos?q=Regla+compacto,51,0,0,CAT-094,94
+1796090544288,0,GET detalle,200,OK,Escalón a 12 usuarios 2-6,text,true,,220,133,8,12,http://127.0.0.1:8091/api/productos/88,0,0,0,CAT-088,88
+1796090544278,51,GET catálogo,200,OK,Escalón a 12 usuarios 2-4,text,true,,225,147,8,12,http://127.0.0.1:8091/api/productos?q=Regla+metalico,51,0,0,CAT-096,96
+1796090544365,0,GET detalle,200,OK,Escalón a 12 usuarios 2-3,text,true,,222,133,8,12,http://127.0.0.1:8091/api/productos/91,0,0,0,CAT-091,91
+1796090544335,47,GET catálogo,200,OK,Escalón a 12 usuarios 2-8,text,true,,967,140,8,12,http://127.0.0.1:8091/api/productos?q=Carpeta,47,0,0,CAT-097,97
+1796090544394,1,GET detalle,200,OK,Escalón a 12 usuarios 2-1,text,true,,226,133,8,12,http://127.0.0.1:8091/api/productos/93,1,0,0,CAT-093,93
+1796090544427,2,GET detalle,200,OK,Escalón a 4 usuarios 1-1,text,true,,222,133,4,12,http://127.0.0.1:8091/api/productos/92,2,0,0,CAT-092,92
+1796090544438,1,GET detalle,200,OK,Escalón a 12 usuarios 2-7,text,true,,224,133,8,12,http://127.0.0.1:8091/api/productos/95,1,0,0,CAT-095,95
+1796090544444,1,POST carrito,201,Created,Escalón a 12 usuarios 2-5,text,true,,223,215,8,12,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-087,87
+1796090544510,2,POST carrito,201,Created,Escalón a 4 usuarios 1-4,text,true,,223,215,4,12,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-089,89
+1796090544488,51,GET catálogo,200,OK,Escalón a 12 usuarios 2-2,text,true,,223,145,8,12,http://127.0.0.1:8091/api/productos?q=Carpeta+rojo,51,0,0,CAT-098,98
+1796090544518,71,GET catálogo,200,OK,Escalón a 12 usuarios 2-6,text,true,,225,146,8,12,http://127.0.0.1:8091/api/productos?q=Carpeta+negro,71,0,0,CAT-100,100
+1796090544590,47,GET catálogo,200,OK,Escalón a 12 usuarios 2-1,text,true,,226,147,8,12,http://127.0.0.1:8091/api/productos?q=Carpeta+blanco,47,0,0,CAT-102,102
+1796090544665,1,GET detalle,200,OK,Escalón a 4 usuarios 1-3,text,true,,223,133,4,12,http://127.0.0.1:8091/api/productos/94,1,0,0,CAT-094,94
+1796090544622,66,GET catálogo,200,OK,Escalón a 4 usuarios 1-2,text,true,,224,146,4,12,http://127.0.0.1:8091/api/productos?q=Carpeta+verde,65,0,0,CAT-099,99
+1796090544643,94,GET catálogo,200,OK,Escalón a 12 usuarios 2-7,text,true,,227,148,8,12,http://127.0.0.1:8091/api/productos?q=Carpeta+escolar,94,0,0,CAT-104,104
+1796090544739,1,GET detalle,200,OK,Escalón a 12 usuarios 2-4,text,true,,223,133,8,12,http://127.0.0.1:8091/api/productos/96,1,0,0,CAT-096,96
+1796090544785,1,GET detalle,200,OK,Escalón a 12 usuarios 2-8,text,true,,221,133,8,12,http://127.0.0.1:8091/api/productos/97,1,0,0,CAT-097,97
+1796090544689,97,GET catálogo,200,OK,Escalón a 4 usuarios 1-1,text,true,,227,148,4,12,http://127.0.0.1:8091/api/productos?q=Carpeta+mediano,97,0,0,CAT-103,103
+1796090544806,0,GET detalle,200,OK,Escalón a 12 usuarios 2-2,text,true,,221,133,8,12,http://127.0.0.1:8091/api/productos/98,0,0,0,CAT-098,98
+1796090544738,94,GET catálogo,200,OK,Escalón a 12 usuarios 2-3,text,true,,224,145,8,12,http://127.0.0.1:8091/api/productos?q=Carpeta+gris,94,0,0,CAT-101,101
+1796090544764,117,GET catálogo,200,OK,Escalón a 4 usuarios 1-4,text,true,,228,149,4,12,http://127.0.0.1:8091/api/productos?q=Carpeta+compacto,117,0,0,CAT-106,106
+1796090544844,87,GET catálogo,200,OK,Escalón a 12 usuarios 2-5,text,true,,231,152,8,12,http://127.0.0.1:8091/api/productos?q=Carpeta+profesional,87,0,0,CAT-105,105
+1796090544975,1,GET detalle,200,OK,Escalón a 12 usuarios 2-6,text,true,,223,134,8,12,http://127.0.0.1:8091/api/productos/100,1,0,0,CAT-100,100
+1796090545001,2,GET detalle,200,OK,Escalón a 4 usuarios 1-2,text,true,,222,133,4,12,http://127.0.0.1:8091/api/productos/99,1,0,0,CAT-099,99
+1796090545015,1,POST carrito,201,Created,Escalón a 12 usuarios 2-2,text,true,,223,215,8,12,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-098,98
+1796090545054,1,GET detalle,200,OK,Escalón a 12 usuarios 2-1,text,true,,224,134,8,12,http://127.0.0.1:8091/api/productos/102,1,0,0,CAT-102,102
+1796090545084,1,GET detalle,200,OK,Escalón a 12 usuarios 2-3,text,true,,222,134,8,12,http://127.0.0.1:8091/api/productos/101,1,0,0,CAT-101,101
+1796090545094,1,POST carrito,201,Created,Escalón a 12 usuarios 2-4,text,true,,223,215,8,12,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-096,96
+1796090545065,50,GET catálogo,200,OK,Escalón a 4 usuarios 1-3,text,true,,229,150,4,12,http://127.0.0.1:8091/api/productos?q=Carpeta+reciclado,50,0,0,CAT-107,107
+1796090545157,2,GET detalle,200,OK,Escalón a 12 usuarios 2-7,text,true,,225,134,8,12,http://127.0.0.1:8091/api/productos/104,2,0,0,CAT-104,104
+1796090545169,1,GET detalle,200,OK,Escalón a 4 usuarios 1-1,text,true,,225,134,4,12,http://127.0.0.1:8091/api/productos/103,1,0,0,CAT-103,103
+1796090545171,1,GET detalle,200,OK,Escalón a 12 usuarios 2-5,text,true,,229,134,8,12,http://127.0.0.1:8091/api/productos/105,0,0,0,CAT-105,105
+1796090545177,51,GET catálogo,200,OK,Escalón a 12 usuarios 2-8,text,true,,228,149,8,12,http://127.0.0.1:8091/api/productos?q=Carpeta+metalico,51,0,0,CAT-108,108
+1796090545257,1,POST carrito,201,Created,Escalón a 12 usuarios 2-6,text,true,,224,216,8,12,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-100,100
+1796090545261,2,POST carrito,201,Created,Escalón a 4 usuarios 1-2,text,true,,223,215,4,12,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-099,99
+1796090545281,1,POST carrito,201,Created,Escalón a 12 usuarios 2-1,text,true,,224,216,8,12,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-102,102
+1796090545284,1,GET detalle,200,OK,Escalón a 4 usuarios 1-4,text,true,,226,134,4,12,http://127.0.0.1:8091/api/productos/106,1,0,0,CAT-106,106
+1796090545335,1,POST carrito,201,Created,Escalón a 12 usuarios 2-3,text,true,,224,216,8,12,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-101,101
+1796090545351,50,GET catálogo,200,OK,Escalón a 12 usuarios 2-4,text,true,,224,145,8,12,http://127.0.0.1:8091/api/productos?q=Libreta+rojo,50,0,0,CAT-110,110
+1796090545427,2,POST carrito,201,Created,Escalón a 12 usuarios 2-7,text,true,,224,216,8,12,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-104,104
+1796090545356,94,GET catálogo,200,OK,Escalón a 12 usuarios 2-2,text,true,,970,140,8,12,http://127.0.0.1:8091/api/productos?q=Libreta,94,0,0,CAT-109,109
+1796090545431,68,GET catálogo,200,OK,Escalón a 12 usuarios 2-5,text,true,,225,146,8,12,http://127.0.0.1:8091/api/productos?q=Libreta+verde,68,0,0,CAT-111,111
+1796090545502,2,POST carrito,201,Created,Escalón a 4 usuarios 1-1,text,true,,224,216,4,12,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-103,103
+1796090545511,1,GET detalle,200,OK,Escalón a 4 usuarios 1-3,text,true,,227,134,4,12,http://127.0.0.1:8091/api/productos/107,1,0,0,CAT-107,107
+1796090545554,2,GET detalle,200,OK,Escalón a 12 usuarios 2-8,text,true,,226,134,8,12,http://127.0.0.1:8091/api/productos/108,2,0,0,CAT-108,108
+1796090545619,52,GET catálogo,200,OK,Escalón a 12 usuarios 2-6,text,true,,225,146,8,12,http://127.0.0.1:8091/api/productos?q=Libreta+negro,52,0,0,CAT-112,112
+1796090545656,64,GET catálogo,200,OK,Escalón a 12 usuarios 2-3,text,true,,227,148,8,12,http://127.0.0.1:8091/api/productos?q=Libreta+escolar,64,0,0,CAT-116,116
+1796090545725,1,POST carrito,201,Created,Escalón a 4 usuarios 1-3,text,true,,224,216,4,12,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-107,107
+1796090545739,1,GET detalle,200,OK,Escalón a 12 usuarios 2-4,text,true,,222,134,8,12,http://127.0.0.1:8091/api/productos/110,1,0,0,CAT-110,110
+1796090545660,109,GET catálogo,200,OK,Escalón a 4 usuarios 1-2,text,true,,224,145,4,12,http://127.0.0.1:8091/api/productos?q=Libreta+gris,109,0,0,CAT-113,113
+1796090545690,129,GET catálogo,200,OK,Escalón a 12 usuarios 2-7,text,true,,231,152,8,12,http://127.0.0.1:8091/api/productos?q=Libreta+profesional,129,0,0,CAT-117,117
+1796090545845,2,GET detalle,200,OK,Escalón a 12 usuarios 2-5,text,true,,223,134,8,12,http://127.0.0.1:8091/api/productos/111,2,0,0,CAT-111,111
+1796090545865,1,GET detalle,200,OK,Escalón a 12 usuarios 2-2,text,true,,222,134,8,12,http://127.0.0.1:8091/api/productos/109,1,0,0,CAT-109,109
+1796090545702,167,GET catálogo,200,OK,Escalón a 4 usuarios 1-4,text,true,,227,148,4,12,http://127.0.0.1:8091/api/productos?q=Libreta+mediano,167,0,0,CAT-115,115
+1796090545706,212,GET catálogo,200,OK,Escalón a 12 usuarios 2-1,text,true,,226,147,8,12,http://127.0.0.1:8091/api/productos?q=Libreta+blanco,212,0,0,CAT-114,114
+1796090545820,146,GET catálogo,200,OK,Escalón a 4 usuarios 1-1,text,true,,228,149,4,12,http://127.0.0.1:8091/api/productos?q=Libreta+compacto,145,0,0,CAT-118,118
+1796090545970,2,POST carrito,201,Created,Escalón a 12 usuarios 2-8,text,true,,224,216,8,12,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-108,108
+1796090546017,1,GET detalle,200,OK,Escalón a 12 usuarios 2-6,text,true,,223,134,8,12,http://127.0.0.1:8091/api/productos/112,1,0,0,CAT-112,112
+1796090546025,1,GET detalle,200,OK,Escalón a 4 usuarios 1-2,text,true,,222,134,4,12,http://127.0.0.1:8091/api/productos/113,1,0,0,CAT-113,113
+1796090545998,52,GET catálogo,200,OK,Escalón a 4 usuarios 1-3,text,true,,229,150,4,12,http://127.0.0.1:8091/api/productos?q=Libreta+reciclado,52,0,0,CAT-119,119
+1796090546125,1,GET detalle,200,OK,Escalón a 12 usuarios 2-3,text,true,,225,134,8,12,http://127.0.0.1:8091/api/productos/116,1,0,0,CAT-116,116
+1796090546128,1,GET detalle,200,OK,Escalón a 4 usuarios 1-4,text,true,,225,134,4,12,http://127.0.0.1:8091/api/productos/115,1,0,0,CAT-115,115
+1796090546133,1,GET detalle,200,OK,Escalón a 12 usuarios 2-7,text,true,,229,134,8,12,http://127.0.0.1:8091/api/productos/117,1,0,0,CAT-117,117
+1796090546102,48,GET catálogo,200,OK,Escalón a 12 usuarios 2-2,text,true,,949,141,8,12,http://127.0.0.1:8091/api/productos?q=Cuaderno,48,0,0,CAT-001,1
+1796090546122,79,GET catálogo,200,OK,Escalón a 12 usuarios 2-4,text,true,,228,149,8,12,http://127.0.0.1:8091/api/productos?q=Libreta+metalico,79,0,0,CAT-120,120
+1796090546227,1,GET detalle,200,OK,Escalón a 4 usuarios 1-1,text,true,,226,134,4,12,http://127.0.0.1:8091/api/productos/118,1,0,0,CAT-118,118
+1796090546236,1,POST carrito,201,Created,Escalón a 12 usuarios 2-5,text,true,,224,216,8,12,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-111,111
+1796090546273,1,GET detalle,200,OK,Escalón a 12 usuarios 2-1,text,true,,224,134,8,12,http://127.0.0.1:8091/api/productos/114,1,0,0,CAT-114,114
+1796090546281,1,GET detalle,200,OK,Escalón a 4 usuarios 1-3,text,true,,227,134,4,12,http://127.0.0.1:8091/api/productos/119,1,0,0,CAT-119,119
+1796090546274,51,GET catálogo,200,OK,Escalón a 12 usuarios 2-6,text,true,,223,147,8,12,http://127.0.0.1:8091/api/productos?q=Cuaderno+verde,51,0,0,CAT-003,3
+1796090546341,49,GET catálogo,200,OK,Escalón a 12 usuarios 2-8,text,true,,222,146,8,12,http://127.0.0.1:8091/api/productos?q=Cuaderno+rojo,49,0,0,CAT-002,2
+1796090546406,2,GET detalle,200,OK,Escalón a 12 usuarios 2-4,text,true,,226,134,8,12,http://127.0.0.1:8091/api/productos/120,2,0,0,CAT-120,120
+1796090546430,1,GET detalle,200,OK,Escalón a 12 usuarios 2-2,text,true,,220,132,8,12,http://127.0.0.1:8091/api/productos/1,1,0,0,CAT-001,1
+1796090546370,70,GET catálogo,200,OK,Escalón a 4 usuarios 1-2,text,true,,223,147,4,12,http://127.0.0.1:8091/api/productos?q=Cuaderno+negro,70,0,0,CAT-004,4
+1796090546487,1,POST carrito,201,Created,Escalón a 4 usuarios 1-4,text,true,,224,216,4,12,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-115,115
+1796090546445,51,GET catálogo,200,OK,Escalón a 12 usuarios 2-3,text,true,,222,146,8,12,http://127.0.0.1:8091/api/productos?q=Cuaderno+gris,51,0,0,CAT-005,5
+1796090546498,51,GET catálogo,200,OK,Escalón a 4 usuarios 1-3,text,true,,227,150,4,12,http://127.0.0.1:8091/api/productos?q=Cuaderno+compacto,51,0,0,CAT-010,10
+1796090546514,85,GET catálogo,200,OK,Escalón a 4 usuarios 1-1,text,true,,225,149,4,12,http://127.0.0.1:8091/api/productos?q=Cuaderno+mediano,85,0,0,CAT-007,7
+1796090546603,2,POST carrito,201,Created,Escalón a 12 usuarios 2-4,text,true,,224,216,8,12,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-120,120
+1796090546611,1,GET detalle,200,OK,Escalón a 12 usuarios 2-8,text,true,,220,132,8,12,http://127.0.0.1:8091/api/productos/2,1,0,0,CAT-002,2
+1796090546550,99,GET catálogo,200,OK,Escalón a 12 usuarios 2-7,text,true,,224,148,8,12,http://127.0.0.1:8091/api/productos?q=Cuaderno+blanco,99,0,0,CAT-006,6
+1796090546551,147,GET catálogo,200,OK,Escalón a 12 usuarios 2-1,text,true,,229,153,8,12,http://127.0.0.1:8091/api/productos?q=Cuaderno+profesional,147,0,0,CAT-009,9
+1796090546731,1,POST carrito,201,Created,Escalón a 12 usuarios 2-2,text,true,,221,214,8,12,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-001,1
+1796090546744,1,GET detalle,200,OK,Escalón a 12 usuarios 2-6,text,true,,221,132,8,12,http://127.0.0.1:8091/api/productos/3,1,0,0,CAT-003,3
+1796090546652,96,GET catálogo,200,OK,Escalón a 12 usuarios 2-5,text,true,,225,149,8,12,http://127.0.0.1:8091/api/productos?q=Cuaderno+escolar,96,0,0,CAT-008,8
+1796090546774,1,GET detalle,200,OK,Escalón a 4 usuarios 1-2,text,true,,221,132,4,12,http://127.0.0.1:8091/api/productos/4,1,0,0,CAT-004,4
+1796090546832,1,GET detalle,200,OK,Escalón a 12 usuarios 2-3,text,true,,220,132,8,12,http://127.0.0.1:8091/api/productos/5,1,0,0,CAT-005,5
+1796090546837,1,GET detalle,200,OK,Escalón a 4 usuarios 1-3,text,true,,225,133,4,12,http://127.0.0.1:8091/api/productos/10,1,0,0,CAT-010,10
+1796090546840,50,GET catálogo,200,OK,Escalón a 12 usuarios 2-8,text,true,,922,138,8,12,http://127.0.0.1:8091/api/productos?q=Pluma,50,0,0,CAT-013,13
+1796090546899,49,GET catálogo,200,OK,Escalón a 4 usuarios 1-4,text,true,,228,151,4,12,http://127.0.0.1:8091/api/productos?q=Cuaderno+reciclado,49,0,0,CAT-011,11
+1796090546956,0,GET detalle,200,OK,Escalón a 4 usuarios 1-1,text,true,,223,132,4,12,http://127.0.0.1:8091/api/productos/7,0,0,0,CAT-007,7
+1796090546961,1,GET detalle,200,OK,Escalón a 12 usuarios 2-5,text,true,,223,132,8,12,http://127.0.0.1:8091/api/productos/8,1,0,0,CAT-008,8
+1796090546962,1,GET detalle,200,OK,Escalón a 12 usuarios 2-7,text,true,,222,132,8,12,http://127.0.0.1:8091/api/productos/6,1,0,0,CAT-006,6
+1796090546971,1,GET detalle,200,OK,Escalón a 12 usuarios 2-1,text,true,,227,132,8,12,http://127.0.0.1:8091/api/productos/9,1,0,0,CAT-009,9
+1796090546952,48,GET catálogo,200,OK,Escalón a 12 usuarios 2-4,text,true,,227,150,8,12,http://127.0.0.1:8091/api/productos?q=Cuaderno+metalico,48,0,0,CAT-012,12
+1796090547043,2,POST carrito,201,Created,Escalón a 12 usuarios 2-6,text,true,,221,214,8,12,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-003,3
+1796090547045,1,POST carrito,201,Created,Escalón a 4 usuarios 1-2,text,true,,221,214,4,12,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-004,4
+1796090547104,2,POST carrito,201,Created,Escalón a 4 usuarios 1-3,text,true,,222,215,4,12,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-010,10
+1796090547106,1,GET detalle,200,OK,Escalón a 12 usuarios 2-8,text,true,,218,133,8,12,http://127.0.0.1:8091/api/productos/13,1,0,0,CAT-013,13
+1796090547076,52,GET catálogo,200,OK,Escalón a 12 usuarios 2-2,text,true,,220,143,8,12,http://127.0.0.1:8091/api/productos?q=Pluma+rojo,52,0,0,CAT-014,14
+1796090547173,1,GET detalle,200,OK,Escalón a 4 usuarios 1-4,text,true,,226,133,4,12,http://127.0.0.1:8091/api/productos/11,1,0,0,CAT-011,11
+1796090547189,2,POST carrito,201,Created,Escalón a 12 usuarios 2-3,text,true,,221,214,8,12,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-005,5
+1796090547289,2,POST carrito,201,Created,Escalón a 12 usuarios 2-7,text,true,,221,214,8,12,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-006,6
+1796090547294,1,POST carrito,201,Created,Escalón a 4 usuarios 1-1,text,true,,222,214,4,12,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-007,7
+1796090547259,51,GET catálogo,200,OK,Escalón a 4 usuarios 1-2,text,true,,220,143,4,12,http://127.0.0.1:8091/api/productos?q=Pluma+gris,51,0,0,CAT-017,17
+1796090547318,1,GET detalle,200,OK,Escalón a 12 usuarios 2-4,text,true,,225,133,8,12,http://127.0.0.1:8091/api/productos/12,1,0,0,CAT-012,12
+1796090547348,2,POST carrito,201,Created,Escalón a 12 usuarios 2-1,text,true,,221,214,8,12,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-009,9
+1796090547294,63,GET catálogo,200,OK,Escalón a 4 usuarios 1-3,text,true,,222,145,4,12,http://127.0.0.1:8091/api/productos?q=Pluma+blanco,63,0,0,CAT-018,18
+1796090547360,1,POST carrito,201,Created,Escalón a 12 usuarios 2-8,text,true,,222,215,8,12,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-013,13
+1796090547370,48,GET catálogo,200,OK,Escalón a 12 usuarios 2-5,text,true,,221,144,8,12,http://127.0.0.1:8091/api/productos?q=Pluma+verde,48,0,0,CAT-015,15
+1796090547465,2,GET detalle,200,OK,Escalón a 12 usuarios 2-2,text,true,,218,133,8,12,http://127.0.0.1:8091/api/productos/14,2,0,0,CAT-014,14
+1796090547412,55,GET catálogo,200,OK,Escalón a 12 usuarios 2-6,text,true,,221,144,8,12,http://127.0.0.1:8091/api/productos?q=Pluma+negro,55,0,0,CAT-016,16
+1796090547444,73,GET catálogo,200,OK,Escalón a 4 usuarios 1-4,text,true,,223,146,4,12,http://127.0.0.1:8091/api/productos?q=Pluma+mediano,73,0,0,CAT-019,19
+1796090547561,2,GET detalle,200,OK,Escalón a 4 usuarios 1-2,text,true,,218,133,4,12,http://127.0.0.1:8091/api/productos/17,2,0,0,CAT-017,17
+1796090547489,78,GET catálogo,200,OK,Escalón a 12 usuarios 2-7,text,true,,227,150,8,12,http://127.0.0.1:8091/api/productos?q=Pluma+profesional,78,0,0,CAT-021,21
+1796090547606,52,GET catálogo,200,OK,Escalón a 12 usuarios 2-1,text,true,,224,147,8,12,http://127.0.0.1:8091/api/productos?q=Pluma+metalico,52,0,0,CAT-024,24
+1796090547679,1,GET detalle,200,OK,Escalón a 4 usuarios 1-3,text,true,,220,133,4,12,http://127.0.0.1:8091/api/productos/18,1,0,0,CAT-018,18
+1796090547614,93,GET catálogo,200,OK,Escalón a 12 usuarios 2-3,text,true,,223,146,8,12,http://127.0.0.1:8091/api/productos?q=Pluma+escolar,93,0,0,CAT-020,20
+1796090547714,2,GET detalle,200,OK,Escalón a 12 usuarios 2-5,text,true,,219,133,8,12,http://127.0.0.1:8091/api/productos/15,1,0,0,CAT-015,15
+1796090547657,100,GET catálogo,200,OK,Escalón a 4 usuarios 1-1,text,true,,224,147,4,12,http://127.0.0.1:8091/api/productos?q=Pluma+compacto,100,0,0,CAT-022,22
+1796090547761,1,GET detalle,200,OK,Escalón a 12 usuarios 2-7,text,true,,225,133,8,12,http://127.0.0.1:8091/api/productos/21,1,0,0,CAT-021,21
+1796090547660,143,GET catálogo,200,OK,Escalón a 12 usuarios 2-4,text,true,,225,148,8,12,http://127.0.0.1:8091/api/productos?q=Pluma+reciclado,143,0,0,CAT-023,23
+1796090547808,1,GET detalle,200,OK,Escalón a 4 usuarios 1-4,text,true,,221,133,4,12,http://127.0.0.1:8091/api/productos/19,1,0,0,CAT-019,19
+1796090547731,122,GET catálogo,200,OK,Escalón a 12 usuarios 2-8,text,true,,994,144,8,12,http://127.0.0.1:8091/api/productos?q=Calculadora,122,0,0,CAT-025,25
+1796090547866,1,GET detalle,200,OK,Escalón a 12 usuarios 2-6,text,true,,219,133,8,12,http://127.0.0.1:8091/api/productos/16,1,0,0,CAT-016,16
+1796090547871,50,GET catálogo,200,OK,Escalón a 12 usuarios 2-2,text,true,,226,149,8,12,http://127.0.0.1:8091/api/productos?q=Calculadora+rojo,50,0,0,CAT-026,26
+1796090547955,1,GET detalle,200,OK,Escalón a 12 usuarios 2-1,text,true,,222,133,8,12,http://127.0.0.1:8091/api/productos/24,1,0,0,CAT-024,24
+1796090547888,84,GET catálogo,200,OK,Escalón a 4 usuarios 1-3,text,true,,227,150,4,12,http://127.0.0.1:8091/api/productos?q=Calculadora+negro,84,0,0,CAT-028,28
+1796090547983,1,GET detalle,200,OK,Escalón a 12 usuarios 2-3,text,true,,221,133,8,12,http://127.0.0.1:8091/api/productos/20,1,0,0,CAT-020,20
+1796090548010,0,GET detalle,200,OK,Escalón a 12 usuarios 2-4,text,true,,223,133,8,12,http://127.0.0.1:8091/api/productos/23,0,0,0,CAT-023,23
+1796090547911,110,GET catálogo,200,OK,Escalón a 4 usuarios 1-2,text,true,,227,150,4,12,http://127.0.0.1:8091/api/productos?q=Calculadora+verde,110,0,0,CAT-027,27
+1796090548056,1,GET detalle,200,OK,Escalón a 4 usuarios 1-1,text,true,,222,133,4,12,http://127.0.0.1:8091/api/productos/22,1,0,0,CAT-022,22
+1796090548035,52,GET catálogo,200,OK,Escalón a 12 usuarios 2-7,text,true,,226,149,8,12,http://127.0.0.1:8091/api/productos?q=Calculadora+gris,52,0,0,CAT-029,29
+1796090548088,1,POST carrito,201,Created,Escalón a 12 usuarios 2-5,text,true,,223,215,8,12,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-015,15
+1796090548120,1,POST carrito,201,Created,Escalón a 4 usuarios 1-4,text,true,,223,215,4,12,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-019,19
+1796090548224,0,GET detalle,200,OK,Escalón a 12 usuarios 2-2,text,true,,224,133,8,12,http://127.0.0.1:8091/api/productos/26,0,0,0,CAT-026,26
+1796090548181,50,GET catálogo,200,OK,Escalón a 12 usuarios 2-6,text,true,,228,151,8,12,http://127.0.0.1:8091/api/productos?q=Calculadora+blanco,50,0,0,CAT-030,30
+1796090548244,1,GET detalle,200,OK,Escalón a 4 usuarios 1-2,text,true,,225,133,4,12,http://127.0.0.1:8091/api/productos/27,1,0,0,CAT-027,27
+1796090548265,1,GET detalle,200,OK,Escalón a 12 usuarios 2-8,text,true,,224,133,8,12,http://127.0.0.1:8091/api/productos/25,1,0,0,CAT-025,25
+1796090548271,1,GET detalle,200,OK,Escalón a 4 usuarios 1-3,text,true,,225,133,4,12,http://127.0.0.1:8091/api/productos/28,1,0,0,CAT-028,28
+1796090548295,47,GET catálogo,200,OK,Escalón a 12 usuarios 2-3,text,true,,229,152,8,12,http://127.0.0.1:8091/api/productos?q=Calculadora+escolar,47,0,0,CAT-032,32
+1796090548387,1,POST carrito,201,Created,Escalón a 12 usuarios 2-4,text,true,,223,215,8,12,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-023,23
+1796090548377,48,GET catálogo,200,OK,Escalón a 12 usuarios 2-1,text,true,,229,152,8,12,http://127.0.0.1:8091/api/productos?q=Calculadora+mediano,48,0,0,CAT-031,31
+1796090548454,1,POST carrito,201,Created,Escalón a 12 usuarios 2-2,text,true,,223,215,8,12,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-026,26
+1796090548377,96,GET catálogo,200,OK,Escalón a 4 usuarios 1-1,text,true,,233,156,4,12,http://127.0.0.1:8091/api/productos?q=Calculadora+profesional,96,0,0,CAT-033,33
+1796090548498,1,POST carrito,201,Created,Escalón a 4 usuarios 1-2,text,true,,223,215,4,12,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-027,27
+1796090548499,1,GET detalle,200,OK,Escalón a 12 usuarios 2-7,text,true,,224,133,8,12,http://127.0.0.1:8091/api/productos/29,1,0,0,CAT-029,29
+1796090548417,106,GET catálogo,200,OK,Escalón a 4 usuarios 1-4,text,true,,231,154,4,12,http://127.0.0.1:8091/api/productos?q=Calculadora+reciclado,106,0,0,CAT-035,35
+1796090548443,129,GET catálogo,200,OK,Escalón a 12 usuarios 2-5,text,true,,230,153,8,12,http://127.0.0.1:8091/api/productos?q=Calculadora+compacto,129,0,0,CAT-034,34
+1796090548602,2,POST carrito,201,Created,Escalón a 4 usuarios 1-3,text,true,,222,215,4,12,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-028,28
+1796090548610,1,GET detalle,200,OK,Escalón a 12 usuarios 2-6,text,true,,226,133,8,12,http://127.0.0.1:8091/api/productos/30,1,0,0,CAT-030,30
+1796090548690,1,GET detalle,200,OK,Escalón a 12 usuarios 2-3,text,true,,227,133,8,12,http://127.0.0.1:8091/api/productos/32,1,0,0,CAT-032,32
+1796090548659,52,GET catálogo,200,OK,Escalón a 12 usuarios 2-8,text,true,,230,153,8,12,http://127.0.0.1:8091/api/productos?q=Calculadora+metalico,52,0,0,CAT-036,36
+1796090548733,2,GET detalle,200,OK,Escalón a 4 usuarios 1-4,text,true,,229,133,4,12,http://127.0.0.1:8091/api/productos/35,2,0,0,CAT-035,35
+1796090548811,1,GET detalle,200,OK,Escalón a 12 usuarios 2-1,text,true,,227,133,8,12,http://127.0.0.1:8091/api/productos/31,1,0,0,CAT-031,31
+1796090548811,1,POST carrito,201,Created,Escalón a 12 usuarios 2-6,text,true,,223,215,8,12,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-030,30
+1796090548767,47,GET catálogo,200,OK,Escalón a 12 usuarios 2-4,text,true,,946,140,8,12,http://127.0.0.1:8091/api/productos?q=Mochila,47,0,0,CAT-037,37
+1796090548834,2,GET detalle,200,OK,Escalón a 4 usuarios 1-1,text,true,,231,133,4,12,http://127.0.0.1:8091/api/productos/33,2,0,0,CAT-033,33
+1796090548791,74,GET catálogo,200,OK,Escalón a 4 usuarios 1-2,text,true,,223,146,4,12,http://127.0.0.1:8091/api/productos?q=Mochila+verde,74,0,0,CAT-039,39
+1796090548888,1,POST carrito,201,Created,Escalón a 12 usuarios 2-7,text,true,,223,215,8,12,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-029,29
+1796090548910,2,GET detalle,200,OK,Escalón a 12 usuarios 2-5,text,true,,228,133,8,12,http://127.0.0.1:8091/api/productos/34,2,0,0,CAT-034,34
+1796090548815,99,GET catálogo,200,OK,Escalón a 12 usuarios 2-2,text,true,,222,145,8,12,http://127.0.0.1:8091/api/productos?q=Mochila+rojo,99,0,0,CAT-038,38
+1796090548910,52,GET catálogo,200,OK,Escalón a 4 usuarios 1-3,text,true,,223,146,4,12,http://127.0.0.1:8091/api/productos?q=Mochila+negro,52,0,0,CAT-040,40
+1796090548995,2,GET detalle,200,OK,Escalón a 12 usuarios 2-8,text,true,,228,133,8,12,http://127.0.0.1:8091/api/productos/36,2,0,0,CAT-036,36
+1796090549040,2,POST carrito,201,Created,Escalón a 12 usuarios 2-3,text,true,,222,215,8,12,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-032,32
+1796090549085,49,GET catálogo,200,OK,Escalón a 4 usuarios 1-4,text,true,,222,145,4,12,http://127.0.0.1:8091/api/productos?q=Mochila+gris,49,0,0,CAT-041,41
+1796090549132,3,POST carrito,201,Created,Escalón a 4 usuarios 1-1,text,true,,223,215,4,12,http://127.0.0.1:8091/api/carrito,3,0,0,CAT-033,33
+1796090549133,2,GET detalle,200,OK,Escalón a 12 usuarios 2-2,text,true,,220,133,8,12,http://127.0.0.1:8091/api/productos/38,2,0,0,CAT-038,38
+1796090549161,0,GET detalle,200,OK,Escalón a 12 usuarios 2-4,text,true,,220,133,8,12,http://127.0.0.1:8091/api/productos/37,0,0,0,CAT-037,37
+1796090549133,52,GET catálogo,200,OK,Escalón a 12 usuarios 2-6,text,true,,224,147,8,12,http://127.0.0.1:8091/api/productos?q=Mochila+blanco,52,0,0,CAT-042,42
+1796090549203,1,GET detalle,200,OK,Escalón a 4 usuarios 1-2,text,true,,221,133,4,12,http://127.0.0.1:8091/api/productos/39,1,0,0,CAT-039,39
+1796090549208,1,POST carrito,201,Created,Escalón a 12 usuarios 2-1,text,true,,223,215,8,12,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-031,31
+1796090549223,51,GET catálogo,200,OK,Escalón a 12 usuarios 2-5,text,true,,225,148,8,12,http://127.0.0.1:8091/api/productos?q=Mochila+escolar,51,0,0,CAT-044,44
+1796090549302,2,POST carrito,201,Created,Escalón a 12 usuarios 2-8,text,true,,222,215,8,12,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-036,36
+1796090549240,81,GET catálogo,200,OK,Escalón a 12 usuarios 2-7,text,true,,225,148,8,12,http://127.0.0.1:8091/api/productos?q=Mochila+mediano,81,0,0,CAT-043,43
+1796090549342,2,GET detalle,200,OK,Escalón a 4 usuarios 1-3,text,true,,221,133,4,12,http://127.0.0.1:8091/api/productos/40,2,0,0,CAT-040,40
+1796090549282,89,GET catálogo,200,OK,Escalón a 12 usuarios 2-3,text,true,,229,152,8,12,http://127.0.0.1:8091/api/productos?q=Mochila+profesional,89,0,0,CAT-045,45
+1796090549396,2,GET detalle,200,OK,Escalón a 4 usuarios 1-4,text,true,,220,133,4,12,http://127.0.0.1:8091/api/productos/41,2,0,0,CAT-041,41
+1796090549353,64,GET catálogo,200,OK,Escalón a 12 usuarios 2-2,text,true,,227,150,8,12,http://127.0.0.1:8091/api/productos?q=Mochila+reciclado,64,0,0,CAT-047,47
+1796090549416,52,GET catálogo,200,OK,Escalón a 12 usuarios 2-4,text,true,,226,149,8,12,http://127.0.0.1:8091/api/productos?q=Mochila+metalico,52,0,0,CAT-048,48
+1796090549495,2,GET detalle,200,OK,Escalón a 12 usuarios 2-5,text,true,,223,133,8,12,http://127.0.0.1:8091/api/productos/44,2,0,0,CAT-044,44
+1796090549472,51,GET catálogo,200,OK,Escalón a 4 usuarios 1-1,text,true,,226,149,4,12,http://127.0.0.1:8091/api/productos?q=Mochila+compacto,51,0,0,CAT-046,46
+1796090549524,1,GET detalle,200,OK,Escalón a 12 usuarios 2-7,text,true,,223,133,8,12,http://127.0.0.1:8091/api/productos/43,1,0,0,CAT-043,43
+1796090549500,71,GET catálogo,200,OK,Escalón a 12 usuarios 2-1,text,true,,223,146,8,12,http://127.0.0.1:8091/api/productos?q=Acuarela+rojo,71,0,0,CAT-050,50
+1796090549610,1,GET detalle,200,OK,Escalón a 12 usuarios 2-6,text,true,,222,133,8,12,http://127.0.0.1:8091/api/productos/42,1,0,0,CAT-042,42
+1796090549537,83,GET catálogo,200,OK,Escalón a 4 usuarios 1-2,text,true,,958,141,4,12,http://127.0.0.1:8091/api/productos?q=Acuarela,83,0,0,CAT-049,49
+1796090549552,118,GET catálogo,200,OK,Escalón a 4 usuarios 1-3,text,true,,224,147,4,12,http://127.0.0.1:8091/api/productos?q=Acuarela+negro,117,0,0,CAT-052,52
+1796090549695,2,GET detalle,200,OK,Escalón a 12 usuarios 2-2,text,true,,225,133,8,12,http://127.0.0.1:8091/api/productos/47,2,0,0,CAT-047,47
+1796090549561,156,GET catálogo,200,OK,Escalón a 12 usuarios 2-8,text,true,,224,147,8,12,http://127.0.0.1:8091/api/productos?q=Acuarela+verde,156,0,0,CAT-051,51
+1796090549732,2,GET detalle,200,OK,Escalón a 12 usuarios 2-4,text,true,,224,133,8,12,http://127.0.0.1:8091/api/productos/48,2,0,0,CAT-048,48
+1796090549752,1,GET detalle,200,OK,Escalón a 4 usuarios 1-1,text,true,,224,133,4,12,http://127.0.0.1:8091/api/productos/46,1,0,0,CAT-046,46
+1796090549752,1,GET detalle,200,OK,Escalón a 12 usuarios 2-3,text,true,,227,133,8,12,http://127.0.0.1:8091/api/productos/45,1,0,0,CAT-045,45
+1796090549759,1,GET detalle,200,OK,Escalón a 12 usuarios 2-1,text,true,,221,133,8,12,http://127.0.0.1:8091/api/productos/50,1,0,0,CAT-050,50
+1796090549805,1,POST carrito,201,Created,Escalón a 4 usuarios 1-4,text,true,,223,215,4,12,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-041,41
+1796090549809,51,GET catálogo,200,OK,Escalón a 12 usuarios 2-6,text,true,,225,148,8,12,http://127.0.0.1:8091/api/productos?q=Acuarela+blanco,51,0,0,CAT-054,54
+1796090549865,1,POST carrito,201,Created,Escalón a 12 usuarios 2-5,text,true,,222,215,8,12,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-044,44
+1796090549827,82,GET catálogo,200,OK,Escalón a 12 usuarios 2-7,text,true,,223,146,8,12,http://127.0.0.1:8091/api/productos?q=Acuarela+gris,82,0,0,CAT-053,53
+1796090549911,1,GET detalle,200,OK,Escalón a 12 usuarios 2-8,text,true,,222,133,8,12,http://127.0.0.1:8091/api/productos/51,1,0,0,CAT-051,51
+1796090549981,2,POST carrito,201,Created,Escalón a 12 usuarios 2-4,text,true,,222,215,8,12,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-048,48
+1796090549992,2,GET detalle,200,OK,Escalón a 4 usuarios 1-2,text,true,,221,133,4,12,http://127.0.0.1:8091/api/productos/49,2,0,0,CAT-049,49
+1796090549955,51,GET catálogo,200,OK,Escalón a 4 usuarios 1-1,text,true,,226,149,4,12,http://127.0.0.1:8091/api/productos?q=Acuarela+escolar,50,0,0,CAT-056,56
+1796090550044,1,POST carrito,201,Created,Escalón a 12 usuarios 2-2,text,true,,223,215,8,12,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-047,47
+1796090550022,50,GET catálogo,200,OK,Escalón a 12 usuarios 2-1,text,true,,230,153,8,12,http://127.0.0.1:8091/api/productos?q=Acuarela+profesional,50,0,0,CAT-057,57
+1796090550077,1,GET detalle,200,OK,Escalón a 4 usuarios 1-3,text,true,,222,133,4,12,http://127.0.0.1:8091/api/productos/52,1,0,0,CAT-052,52
+1796090550085,47,GET catálogo,200,OK,Escalón a 12 usuarios 2-3,text,true,,226,149,8,12,http://127.0.0.1:8091/api/productos?q=Acuarela+mediano,47,0,0,CAT-055,55
+1796090550098,84,GET catálogo,200,OK,Escalón a 4 usuarios 1-4,text,true,,227,150,4,12,http://127.0.0.1:8091/api/productos?q=Acuarela+compacto,84,0,0,CAT-058,58
+1796090550259,2,POST carrito,201,Created,Escalón a 4 usuarios 1-2,text,true,,223,215,4,12,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-049,49
+1796090550215,50,GET catálogo,200,OK,Escalón a 12 usuarios 2-8,text,true,,227,150,8,12,http://127.0.0.1:8091/api/productos?q=Acuarela+metalico,50,0,0,CAT-060,60
+1796090550277,1,GET detalle,200,OK,Escalón a 12 usuarios 2-7,text,true,,221,133,8,12,http://127.0.0.1:8091/api/productos/53,1,0,0,CAT-053,53
+1796090550280,2,GET detalle,200,OK,Escalón a 12 usuarios 2-6,text,true,,223,133,8,12,http://127.0.0.1:8091/api/productos/54,1,0,0,CAT-054,54
+1796090550223,89,GET catálogo,200,OK,Escalón a 12 usuarios 2-5,text,true,,228,151,8,12,http://127.0.0.1:8091/api/productos?q=Acuarela+reciclado,89,0,0,CAT-059,59
+1796090550245,118,GET catálogo,200,OK,Escalón a 12 usuarios 2-4,text,true,,967,141,8,13,http://127.0.0.1:8091/api/productos?q=Marcador,118,0,0,CAT-061,61
+1796090550368,1,GET detalle,200,OK,Escalón a 4 usuarios 1-1,text,true,,224,133,4,13,http://127.0.0.1:8091/api/productos/56,1,0,0,CAT-056,56
+1796090550380,1,GET detalle,200,OK,Escalón a 12 usuarios 2-3,text,true,,224,133,8,13,http://127.0.0.1:8091/api/productos/55,1,0,0,CAT-055,55
+1796090550380,51,GET catálogo,200,OK,Escalón a 12 usuarios 2-2,text,true,,223,146,8,14,http://127.0.0.1:8091/api/productos?q=Marcador+rojo,51,0,0,CAT-062,62
+1796090550466,2,POST carrito,201,Created,Escalón a 12 usuarios 2-6,text,true,,223,215,8,14,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-054,54
+1796090550487,1,GET detalle,200,OK,Escalón a 12 usuarios 2-1,text,true,,228,133,8,14,http://127.0.0.1:8091/api/productos/57,1,0,0,CAT-057,57
+1796090550487,1,POST carrito,201,Created,Escalón a 4 usuarios 1-3,text,true,,222,215,4,14,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-052,52
+1796090550503,1,GET detalle,200,OK,Escalón a 12 usuarios 2-5,text,true,,226,133,8,14,http://127.0.0.1:8091/api/productos/59,1,0,0,CAT-059,59
+1796090550531,1,GET detalle,200,OK,Escalón a 12 usuarios 2-8,text,true,,225,133,8,15,http://127.0.0.1:8091/api/productos/60,1,0,0,CAT-060,60
+1796090550556,1,POST carrito,201,Created,Escalón a 4 usuarios 1-1,text,true,,222,215,4,15,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-056,56
+1796090550590,2,GET detalle,200,OK,Escalón a 4 usuarios 1-4,text,true,,225,133,4,15,http://127.0.0.1:8091/api/productos/58,2,0,0,CAT-058,58
+1796090550605,1,POST carrito,201,Created,Escalón a 12 usuarios 2-7,text,true,,223,215,8,16,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-053,53
+1796090550570,50,GET catálogo,200,OK,Escalón a 4 usuarios 1-2,text,true,,224,147,4,16,http://127.0.0.1:8091/api/productos?q=Marcador+verde,50,0,0,CAT-063,63
+1796090550634,1,POST carrito,201,Created,Escalón a 12 usuarios 2-3,text,true,,223,215,8,16,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-055,55
+1796090550690,2,POST carrito,201,Created,Escalón a 12 usuarios 2-1,text,true,,223,215,8,17,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-057,57
+1796090550660,53,GET catálogo,200,OK,Escalón a 24 usuarios 3-1,text,true,,225,147,5,17,http://127.0.0.1:8091/api/productos?q=Marcador+negro,53,0,2,CAT-064,64
+1796090550695,68,GET catálogo,200,OK,Escalón a 24 usuarios 3-2,text,true,,224,146,5,17,http://127.0.0.1:8091/api/productos?q=Marcador+gris,68,0,1,CAT-065,65
+1796090550764,1,GET detalle,200,OK,Escalón a 12 usuarios 2-4,text,true,,221,133,8,17,http://127.0.0.1:8091/api/productos/61,1,0,0,CAT-061,61
+1796090550793,1,GET detalle,200,OK,Escalón a 12 usuarios 2-2,text,true,,221,133,8,18,http://127.0.0.1:8091/api/productos/62,1,0,0,CAT-062,62
+1796090550716,95,GET catálogo,200,OK,Escalón a 24 usuarios 3-3,text,true,,231,153,6,18,http://127.0.0.1:8091/api/productos?q=Marcador+profesional,95,0,0,CAT-069,69
+1796090550771,90,GET catálogo,200,OK,Escalón a 12 usuarios 2-6,text,true,,226,148,8,19,http://127.0.0.1:8091/api/productos?q=Marcador+blanco,90,0,0,CAT-066,66
+1796090550883,1,GET detalle,200,OK,Escalón a 4 usuarios 1-2,text,true,,222,133,4,19,http://127.0.0.1:8091/api/productos/63,1,0,0,CAT-063,63
+1796090550834,77,GET catálogo,200,OK,Escalón a 12 usuarios 2-5,text,true,,227,149,8,19,http://127.0.0.1:8091/api/productos?q=Marcador+escolar,77,0,0,CAT-068,68
+1796090550927,1,POST carrito,201,Created,Escalón a 12 usuarios 2-8,text,true,,222,215,8,19,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-060,60
+1796090550893,68,GET catálogo,200,OK,Escalón a 24 usuarios 3-4,text,true,,228,150,8,20,http://127.0.0.1:8091/api/productos?q=Marcador+metalico,68,0,1,CAT-072,72
+1796090550894,117,GET catálogo,200,OK,Escalón a 4 usuarios 1-1,text,true,,228,150,4,20,http://127.0.0.1:8091/api/productos?q=Marcador+compacto,117,0,0,CAT-070,70
+1796090551048,2,GET detalle,200,OK,Escalón a 24 usuarios 3-3,text,true,,229,133,9,21,http://127.0.0.1:8091/api/productos/69,2,0,0,CAT-069,69
+1796090551051,1,GET detalle,200,OK,Escalón a 24 usuarios 3-2,text,true,,222,133,9,21,http://127.0.0.1:8091/api/productos/65,1,0,0,CAT-065,65
+1796090550894,166,GET catálogo,200,OK,Escalón a 4 usuarios 1-3,text,true,,227,149,4,21,http://127.0.0.1:8091/api/productos?q=Marcador+mediano,166,0,0,CAT-067,67
+1796090550939,168,GET catálogo,200,OK,Escalón a 24 usuarios 3-5,text,true,,223,145,10,22,http://127.0.0.1:8091/api/productos?q=Pincel+verde,168,0,0,CAT-075,75
+1796090551113,1,GET detalle,200,OK,Escalón a 12 usuarios 2-6,text,true,,224,133,8,22,http://127.0.0.1:8091/api/productos/66,1,0,0,CAT-066,66
+1796090551126,0,GET detalle,200,OK,Escalón a 24 usuarios 3-1,text,true,,223,133,10,22,http://127.0.0.1:8091/api/productos/64,0,0,0,CAT-064,64
+1796090550960,198,GET catálogo,200,OK,Escalón a 12 usuarios 2-7,text,true,,946,139,8,22,http://127.0.0.1:8091/api/productos?q=Pincel,198,0,0,CAT-073,73
+1796090551160,1,GET detalle,200,OK,Escalón a 24 usuarios 3-4,text,true,,226,133,10,22,http://127.0.0.1:8091/api/productos/72,1,0,0,CAT-072,72
+1796090551181,1,GET catálogo,503,Service Unavailable,Escalón a 24 usuarios 3-6,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",221,146,10,22,http://127.0.0.1:8091/api/productos?q=Pincel+blanco,1,0,1,CAT-078,SIN_ID
+1796090550970,238,GET catálogo,200,OK,Escalón a 12 usuarios 2-3,text,true,,222,144,8,23,http://127.0.0.1:8091/api/productos?q=Pincel+rojo,238,0,0,CAT-074,74
+1796090551210,0,GET detalle,200,OK,Escalón a 4 usuarios 1-1,text,true,,226,133,4,23,http://127.0.0.1:8091/api/productos/70,0,0,0,CAT-070,70
+1796090551249,1,GET detalle,200,OK,Escalón a 4 usuarios 1-3,text,true,,225,133,4,23,http://127.0.0.1:8091/api/productos/67,1,0,0,CAT-067,67
+1796090550990,264,GET catálogo,200,OK,Escalón a 4 usuarios 1-4,text,true,,229,151,4,23,http://127.0.0.1:8091/api/productos?q=Marcador+reciclado,264,0,0,CAT-071,71
+1796090551291,1,GET catálogo,503,Service Unavailable,Escalón a 24 usuarios 3-3,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",221,138,12,24,http://127.0.0.1:8091/api/productos?q=Regla,1,0,0,CAT-085,SIN_ID
+1796090551296,1,GET detalle,200,OK,Escalón a 12 usuarios 2-5,text,true,,225,133,8,24,http://127.0.0.1:8091/api/productos/68,1,0,0,CAT-068,68
+1796090551023,278,GET catálogo,200,OK,Escalón a 12 usuarios 2-2,text,true,,225,147,8,24,http://127.0.0.1:8091/api/productos?q=Pincel+mediano,278,0,0,CAT-079,79
+1796090551058,290,GET catálogo,200,OK,Escalón a 12 usuarios 2-1,text,true,,223,145,8,24,http://127.0.0.1:8091/api/productos?q=Pincel+negro,290,0,0,CAT-076,76
+1796090551373,1,GET detalle,200,OK,Escalón a 12 usuarios 2-7,text,true,,220,133,8,24,http://127.0.0.1:8091/api/productos/73,1,0,0,CAT-073,73
+1796090551397,1,GET detalle,200,OK,Escalón a 12 usuarios 2-3,text,true,,220,133,8,24,http://127.0.0.1:8091/api/productos/74,1,0,0,CAT-074,74
+1796090551119,279,GET catálogo,200,OK,Escalón a 24 usuarios 3-7,text,true,,225,147,12,24,http://127.0.0.1:8091/api/productos?q=Pincel+escolar,279,0,1,CAT-080,80
+1796090551422,1,GET detalle,200,OK,Escalón a 24 usuarios 3-5,text,true,,221,133,12,24,http://127.0.0.1:8091/api/productos/75,1,0,0,CAT-075,75
+1796090551135,313,GET catálogo,200,OK,Escalón a 12 usuarios 2-4,text,true,,222,144,8,24,http://127.0.0.1:8091/api/productos?q=Pincel+gris,313,0,0,CAT-077,77
+1796090551484,1,GET catálogo,503,Service Unavailable,Escalón a 24 usuarios 3-4,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",221,145,12,24,http://127.0.0.1:8091/api/productos?q=Regla+blanco,1,0,0,CAT-090,SIN_ID
+1796090551486,1,GET detalle,200,OK,Escalón a 4 usuarios 1-4,text,true,,227,133,4,24,http://127.0.0.1:8091/api/productos/71,1,0,0,CAT-071,71
+1796090551490,2,GET catálogo,503,Service Unavailable,Escalón a 24 usuarios 3-10,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",221,144,12,24,http://127.0.0.1:8091/api/productos?q=Regla+verde,2,0,1,CAT-087,SIN_ID
+1796090551157,338,GET catálogo,200,OK,Escalón a 4 usuarios 1-2,text,true,,229,151,4,24,http://127.0.0.1:8091/api/productos?q=Pincel+profesional,338,0,0,CAT-081,81
+1796090551505,1,GET catálogo,503,Service Unavailable,Escalón a 24 usuarios 3-11,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",221,146,12,24,http://127.0.0.1:8091/api/productos?q=Regla+mediano,1,0,1,CAT-091,SIN_ID
+1796090551507,1,GET catálogo,503,Service Unavailable,Escalón a 24 usuarios 3-1,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",221,143,12,24,http://127.0.0.1:8091/api/productos?q=Regla+gris,1,0,0,CAT-089,SIN_ID
+1796090551534,1,GET catálogo,503,Service Unavailable,Escalón a 4 usuarios 1-3,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",221,147,4,24,http://127.0.0.1:8091/api/productos?q=Regla+compacto,1,0,0,CAT-094,SIN_ID
+1796090551232,309,GET catálogo,200,OK,Escalón a 12 usuarios 2-8,text,true,,226,148,8,24,http://127.0.0.1:8091/api/productos?q=Pincel+compacto,309,0,0,CAT-082,82
+1796090551253,338,GET catálogo,200,OK,Escalón a 24 usuarios 3-2,text,true,,221,143,12,24,http://127.0.0.1:8091/api/productos?q=Regla+rojo,338,0,0,CAT-086,86
+1796090551614,1,GET detalle,200,OK,Escalón a 24 usuarios 3-7,text,true,,223,133,12,24,http://127.0.0.1:8091/api/productos/80,1,0,0,CAT-080,80
+1796090551304,337,GET catálogo,200,OK,Escalón a 24 usuarios 3-8,text,true,,227,149,12,24,http://127.0.0.1:8091/api/productos?q=Pincel+reciclado,337,0,1,CAT-083,83
+1796090551661,1,POST carrito,201,Created,Escalón a 12 usuarios 2-5,text,true,,223,215,8,24,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-068,68
+1796090551669,1,GET detalle,200,OK,Escalón a 12 usuarios 2-2,text,true,,223,133,8,24,http://127.0.0.1:8091/api/productos/79,1,0,0,CAT-079,79
+1796090551405,282,GET catálogo,200,OK,Escalón a 24 usuarios 3-9,text,true,,226,148,12,24,http://127.0.0.1:8091/api/productos?q=Pincel+metalico,282,0,1,CAT-084,84
+1796090551690,1,GET detalle,200,OK,Escalón a 12 usuarios 2-1,text,true,,221,133,8,24,http://127.0.0.1:8091/api/productos/76,1,0,0,CAT-076,76
+1796090551692,1,GET detalle,200,OK,Escalón a 4 usuarios 1-2,text,true,,227,133,4,24,http://127.0.0.1:8091/api/productos/81,1,0,0,CAT-081,81
+1796090551719,1,GET detalle,200,OK,Escalón a 12 usuarios 2-4,text,true,,220,133,8,24,http://127.0.0.1:8091/api/productos/77,1,0,0,CAT-077,77
+1796090551414,319,GET catálogo,200,OK,Escalón a 4 usuarios 1-1,text,true,,228,150,4,24,http://127.0.0.1:8091/api/productos?q=Regla+profesional,319,0,0,CAT-093,93
+1796090551746,1,GET detalle,200,OK,Escalón a 12 usuarios 2-8,text,true,,224,133,8,24,http://127.0.0.1:8091/api/productos/82,1,0,0,CAT-082,82
+1796090551777,2,GET catálogo,503,Service Unavailable,Escalón a 12 usuarios 2-3,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",221,145,8,24,http://127.0.0.1:8091/api/productos?q=Carpeta+rojo,2,0,0,CAT-098,SIN_ID
+1796090551458,321,GET catálogo,200,OK,Escalón a 24 usuarios 3-6,text,true,,224,146,12,24,http://127.0.0.1:8091/api/productos?q=Regla+escolar,321,0,0,CAT-092,92
+1796090551505,324,GET catálogo,200,OK,Escalón a 12 usuarios 2-6,text,true,,222,144,8,24,http://127.0.0.1:8091/api/productos?q=Regla+negro,324,0,0,CAT-088,88
+1796090551844,1,POST carrito,201,Created,Escalón a 4 usuarios 1-4,text,true,,223,215,4,24,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-071,71
+1796090551869,1,POST carrito,201,Created,Escalón a 12 usuarios 2-2,text,true,,223,215,8,24,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-079,79
+1796090551869,1,GET catálogo,503,Service Unavailable,Escalón a 24 usuarios 3-11,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",221,147,12,24,http://127.0.0.1:8091/api/productos?q=Carpeta+blanco,1,0,0,CAT-102,SIN_ID
+1796090551871,1,GET catálogo,503,Service Unavailable,Escalón a 24 usuarios 3-4,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",221,146,12,24,http://127.0.0.1:8091/api/productos?q=Carpeta+negro,1,0,0,CAT-100,SIN_ID
+1796090551601,275,GET catálogo,200,OK,Escalón a 24 usuarios 3-12,text,true,,226,148,12,24,http://127.0.0.1:8091/api/productos?q=Regla+reciclado,275,0,1,CAT-095,95
+1796090551620,306,GET catálogo,200,OK,Escalón a 12 usuarios 2-7,text,true,,967,140,8,24,http://127.0.0.1:8091/api/productos?q=Carpeta,306,0,0,CAT-097,97
+1796090551956,1,GET detalle,200,OK,Escalón a 24 usuarios 3-2,text,true,,219,133,12,24,http://127.0.0.1:8091/api/productos/86,1,0,0,CAT-086,86
+1796090551956,1,GET detalle,200,OK,Escalón a 24 usuarios 3-8,text,true,,225,133,12,24,http://127.0.0.1:8091/api/productos/83,1,0,0,CAT-083,83
+1796090551682,292,GET catálogo,200,OK,Escalón a 24 usuarios 3-10,text,true,,224,145,12,24,http://127.0.0.1:8091/api/productos?q=Carpeta+gris,292,0,0,CAT-101,101
+1796090551975,1,POST carrito,201,Created,Escalón a 12 usuarios 2-4,text,true,,223,215,8,24,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-077,77
+1796090552017,1,GET detalle,200,OK,Escalón a 24 usuarios 3-6,text,true,,222,133,12,24,http://127.0.0.1:8091/api/productos/92,1,0,0,CAT-092,92
+1796090551696,329,GET catálogo,200,OK,Escalón a 24 usuarios 3-3,text,true,,225,147,12,24,http://127.0.0.1:8091/api/productos?q=Regla+metalico,329,0,0,CAT-096,96
+1796090552024,1,POST carrito,201,Created,Escalón a 4 usuarios 1-2,text,true,,223,215,4,24,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-081,81
+1796090552025,1,GET detalle,200,OK,Escalón a 24 usuarios 3-9,text,true,,224,133,12,24,http://127.0.0.1:8091/api/productos/84,1,0,0,CAT-084,84
+1796090552063,2,GET catálogo,503,Service Unavailable,Escalón a 4 usuarios 1-4,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",221,145,4,24,http://127.0.0.1:8091/api/productos?q=Libreta+rojo,2,0,0,CAT-110,SIN_ID
+1796090551758,312,GET catálogo,200,OK,Escalón a 24 usuarios 3-5,text,true,,224,146,12,24,http://127.0.0.1:8091/api/productos?q=Carpeta+verde,312,0,0,CAT-099,99
+1796090551808,312,GET catálogo,200,OK,Escalón a 24 usuarios 3-1,text,true,,227,148,12,24,http://127.0.0.1:8091/api/productos?q=Carpeta+mediano,312,0,0,CAT-103,103
+1796090552128,1,GET detalle,200,OK,Escalón a 4 usuarios 1-1,text,true,,226,133,4,24,http://127.0.0.1:8091/api/productos/93,1,0,0,CAT-093,93
+1796090552136,1,GET detalle,200,OK,Escalón a 24 usuarios 3-12,text,true,,224,133,12,24,http://127.0.0.1:8091/api/productos/95,1,0,0,CAT-095,95
+1796090551849,317,GET catálogo,200,OK,Escalón a 4 usuarios 1-3,text,true,,227,148,4,24,http://127.0.0.1:8091/api/productos?q=Carpeta+escolar,317,0,0,CAT-104,104
+1796090551974,238,GET catálogo,200,OK,Escalón a 12 usuarios 2-5,text,true,,228,149,8,24,http://127.0.0.1:8091/api/productos?q=Carpeta+compacto,238,0,0,CAT-106,106
+1796090552241,1,GET detalle,200,OK,Escalón a 12 usuarios 2-6,text,true,,220,133,8,24,http://127.0.0.1:8091/api/productos/88,0,0,0,CAT-088,88
+1796090552244,1,GET catálogo,503,Service Unavailable,Escalón a 12 usuarios 2-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",221,146,8,24,http://127.0.0.1:8091/api/productos?q=Libreta+verde,1,0,0,CAT-111,SIN_ID
+1796090551980,282,GET catálogo,200,OK,Escalón a 12 usuarios 2-3,text,true,,970,140,8,24,http://127.0.0.1:8091/api/productos?q=Libreta,281,0,0,CAT-109,109
+1796090552010,300,GET catálogo,200,OK,Escalón a 24 usuarios 3-7,text,true,,231,152,12,24,http://127.0.0.1:8091/api/productos?q=Carpeta+profesional,300,0,0,CAT-105,105
+1796090552309,1,GET detalle,200,OK,Escalón a 12 usuarios 2-7,text,true,,221,133,8,24,http://127.0.0.1:8091/api/productos/97,1,0,0,CAT-097,97
+1796090552332,1,GET detalle,200,OK,Escalón a 24 usuarios 3-10,text,true,,222,134,12,24,http://127.0.0.1:8091/api/productos/101,1,0,0,CAT-101,101
+1796090552053,307,GET catálogo,200,OK,Escalón a 12 usuarios 2-1,text,true,,229,150,8,24,http://127.0.0.1:8091/api/productos?q=Carpeta+reciclado,307,0,0,CAT-107,107
+1796090552376,1,POST carrito,201,Created,Escalón a 24 usuarios 3-2,text,true,,223,215,12,24,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-086,86
+1796090552103,307,GET catálogo,200,OK,Escalón a 12 usuarios 2-8,text,true,,228,149,8,24,http://127.0.0.1:8091/api/productos?q=Carpeta+metalico,307,0,0,CAT-108,108
+1796090552411,1,GET detalle,200,OK,Escalón a 4 usuarios 1-3,text,true,,225,134,4,24,http://127.0.0.1:8091/api/productos/104,1,0,0,CAT-104,104
+1796090552428,2,GET catálogo,503,Service Unavailable,Escalón a 24 usuarios 3-9,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",221,149,12,24,http://127.0.0.1:8091/api/productos?q=Libreta+compacto,2,0,0,CAT-118,SIN_ID
+1796090552428,2,GET catálogo,503,Service Unavailable,Escalón a 4 usuarios 1-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",221,152,4,24,http://127.0.0.1:8091/api/productos?q=Libreta+profesional,2,0,0,CAT-117,SIN_ID
+1796090552432,1,GET detalle,200,OK,Escalón a 24 usuarios 3-3,text,true,,223,133,12,24,http://127.0.0.1:8091/api/productos/96,1,0,0,CAT-096,96
+1796090552442,2,GET detalle,200,OK,Escalón a 24 usuarios 3-5,text,true,,222,133,12,24,http://127.0.0.1:8091/api/productos/99,2,0,0,CAT-099,99
+1796090552444,1,GET detalle,200,OK,Escalón a 24 usuarios 3-1,text,true,,225,134,12,24,http://127.0.0.1:8091/api/productos/103,1,0,0,CAT-103,103
+1796090552177,280,GET catálogo,200,OK,Escalón a 24 usuarios 3-8,text,true,,226,147,12,24,http://127.0.0.1:8091/api/productos?q=Libreta+blanco,280,0,0,CAT-114,114
+1796090552474,1,POST carrito,201,Created,Escalón a 4 usuarios 1-1,text,true,,223,215,4,24,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-093,93
+1796090552502,2,GET detalle,200,OK,Escalón a 12 usuarios 2-3,text,true,,222,134,8,24,http://127.0.0.1:8091/api/productos/109,2,0,0,CAT-109,109
+1796090552190,315,GET catálogo,200,OK,Escalón a 24 usuarios 3-11,text,true,,225,146,12,24,http://127.0.0.1:8091/api/productos?q=Libreta+negro,314,0,0,CAT-112,112
+1796090552531,2,POST carrito,201,Created,Escalón a 12 usuarios 2-6,text,true,,223,215,8,24,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-088,88
+1796090552538,1,POST carrito,201,Created,Escalón a 12 usuarios 2-7,text,true,,223,215,8,24,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-097,97
+1796090552221,328,GET catálogo,200,OK,Escalón a 24 usuarios 3-4,text,true,,224,145,12,24,http://127.0.0.1:8091/api/productos?q=Libreta+gris,328,0,0,CAT-113,113
+1796090552585,1,GET detalle,200,OK,Escalón a 12 usuarios 2-1,text,true,,227,134,8,24,http://127.0.0.1:8091/api/productos/107,1,0,0,CAT-107,107
+1796090552275,324,GET catálogo,200,OK,Escalón a 24 usuarios 3-6,text,true,,227,148,12,24,http://127.0.0.1:8091/api/productos?q=Libreta+escolar,324,0,0,CAT-116,116
+1796090552598,2,GET detalle,200,OK,Escalón a 12 usuarios 2-5,text,true,,226,134,8,24,http://127.0.0.1:8091/api/productos/106,2,0,0,CAT-106,106
+1796090552606,2,GET detalle,200,OK,Escalón a 24 usuarios 3-7,text,true,,229,134,12,24,http://127.0.0.1:8091/api/productos/105,1,0,0,CAT-105,105
+1796090552644,2,POST carrito,201,Created,Escalón a 24 usuarios 3-5,text,true,,223,215,12,24,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-099,99
+1796090552339,310,GET catálogo,200,OK,Escalón a 12 usuarios 2-4,text,true,,227,148,8,24,http://127.0.0.1:8091/api/productos?q=Libreta+mediano,310,0,0,CAT-115,115
+1796090552692,1,POST carrito,201,Created,Escalón a 4 usuarios 1-3,text,true,,224,216,4,24,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-104,104
+1796090552694,1,POST carrito,201,Created,Escalón a 12 usuarios 2-3,text,true,,224,216,8,24,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-109,109
+1796090552402,294,GET catálogo,200,OK,Escalón a 4 usuarios 1-4,text,true,,229,150,4,24,http://127.0.0.1:8091/api/productos?q=Libreta+reciclado,294,0,0,CAT-119,119
+1796090552696,1,POST carrito,201,Created,Escalón a 24 usuarios 3-3,text,true,,223,215,12,24,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-096,96
+1796090552698,1,GET detalle,200,OK,Escalón a 12 usuarios 2-8,text,true,,226,134,8,24,http://127.0.0.1:8091/api/productos/108,1,0,0,CAT-108,108
+1796090552413,333,GET catálogo,200,OK,Escalón a 24 usuarios 3-12,text,true,,228,149,12,24,http://127.0.0.1:8091/api/productos?q=Libreta+metalico,333,0,0,CAT-120,120
+1796090552538,257,GET catálogo,200,OK,Escalón a 24 usuarios 3-10,text,true,,222,146,12,24,http://127.0.0.1:8091/api/productos?q=Cuaderno+rojo,257,0,0,CAT-002,2
+1796090552797,1,GET detalle,200,OK,Escalón a 24 usuarios 3-4,text,true,,222,134,12,24,http://127.0.0.1:8091/api/productos/113,1,0,0,CAT-113,113
+1796090552552,292,GET catálogo,200,OK,Escalón a 12 usuarios 2-2,text,true,,949,141,8,24,http://127.0.0.1:8091/api/productos?q=Cuaderno,292,0,0,CAT-001,1
+1796090552844,1,GET detalle,200,OK,Escalón a 24 usuarios 3-8,text,true,,224,134,12,24,http://127.0.0.1:8091/api/productos/114,1,0,0,CAT-114,114
+1796090552858,1,POST carrito,201,Created,Escalón a 12 usuarios 2-1,text,true,,224,216,8,24,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-107,107
+1796090552862,1,POST carrito,201,Created,Escalón a 24 usuarios 3-1,text,true,,224,216,12,24,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-103,103
+1796090552677,218,GET catálogo,200,OK,Escalón a 24 usuarios 3-2,text,true,,223,147,12,24,http://127.0.0.1:8091/api/productos?q=Cuaderno+verde,218,0,0,CAT-003,3
+1796090552895,2,GET detalle,200,OK,Escalón a 4 usuarios 1-4,text,true,,227,134,4,24,http://127.0.0.1:8091/api/productos/119,2,0,0,CAT-119,119
+1796090552911,1,GET detalle,200,OK,Escalón a 24 usuarios 3-11,text,true,,223,134,12,24,http://127.0.0.1:8091/api/productos/112,1,0,0,CAT-112,112
+1796090552924,2,POST carrito,201,Created,Escalón a 24 usuarios 3-7,text,true,,224,216,12,24,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-105,105
+1796090552928,2,POST carrito,201,Created,Escalón a 12 usuarios 2-8,text,true,,224,216,8,24,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-108,108
+1796090552942,1,GET catálogo,503,Service Unavailable,Escalón a 4 usuarios 1-3,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",221,151,4,24,http://127.0.0.1:8091/api/productos?q=Cuaderno+reciclado,1,0,0,CAT-011,SIN_ID
+1796090552699,246,GET catálogo,200,OK,Escalón a 24 usuarios 3-9,text,true,,222,146,12,24,http://127.0.0.1:8091/api/productos?q=Cuaderno+gris,246,0,0,CAT-005,5
+1796090552954,2,GET detalle,200,OK,Escalón a 12 usuarios 2-4,text,true,,225,134,8,24,http://127.0.0.1:8091/api/productos/115,2,0,0,CAT-115,115
+1796090552991,1,GET detalle,200,OK,Escalón a 24 usuarios 3-6,text,true,,225,134,12,24,http://127.0.0.1:8091/api/productos/116,1,0,0,CAT-116,116
+1796090552722,272,GET catálogo,200,OK,Escalón a 12 usuarios 2-6,text,true,,225,149,8,24,http://127.0.0.1:8091/api/productos?q=Cuaderno+mediano,272,0,0,CAT-007,7
+1796090553002,2,GET detalle,200,OK,Escalón a 24 usuarios 3-12,text,true,,226,134,12,24,http://127.0.0.1:8091/api/productos/120,2,0,0,CAT-120,120
+1796090553034,2,POST carrito,201,Created,Escalón a 24 usuarios 3-4,text,true,,224,216,12,24,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-113,113
+1796090553040,1,GET detalle,200,OK,Escalón a 12 usuarios 2-2,text,true,,220,132,8,24,http://127.0.0.1:8091/api/productos/1,1,0,0,CAT-001,1
+1796090552769,272,GET catálogo,200,OK,Escalón a 4 usuarios 1-2,text,true,,223,147,4,24,http://127.0.0.1:8091/api/productos?q=Cuaderno+negro,272,0,0,CAT-004,4
+1796090552854,237,GET catálogo,200,OK,Escalón a 4 usuarios 1-1,text,true,,224,148,4,24,http://127.0.0.1:8091/api/productos?q=Cuaderno+blanco,237,0,0,CAT-006,6
+1796090553110,1,GET detalle,200,OK,Escalón a 24 usuarios 3-2,text,true,,221,132,12,24,http://127.0.0.1:8091/api/productos/3,1,0,0,CAT-003,3
+1796090553139,2,GET detalle,200,OK,Escalón a 24 usuarios 3-10,text,true,,220,132,12,24,http://127.0.0.1:8091/api/productos/2,2,0,0,CAT-002,2
+1796090552887,255,GET catálogo,200,OK,Escalón a 24 usuarios 3-3,text,true,,922,138,12,24,http://127.0.0.1:8091/api/productos?q=Pluma,255,0,0,CAT-013,13
+1796090552922,269,GET catálogo,200,OK,Escalón a 12 usuarios 2-5,text,true,,229,153,8,24,http://127.0.0.1:8091/api/productos?q=Cuaderno+profesional,269,0,0,CAT-009,9
+1796090553191,0,POST carrito,201,Created,Escalón a 24 usuarios 3-8,text,true,,224,216,12,24,http://127.0.0.1:8091/api/carrito,0,0,0,CAT-114,114
+1796090552925,316,GET catálogo,200,OK,Escalón a 12 usuarios 2-7,text,true,,225,149,8,24,http://127.0.0.1:8091/api/productos?q=Cuaderno+escolar,316,0,0,CAT-008,8
+1796090553249,1,GET detalle,200,OK,Escalón a 12 usuarios 2-6,text,true,,223,132,8,24,http://127.0.0.1:8091/api/productos/7,1,0,0,CAT-007,7
+1796090553257,2,POST carrito,201,Created,Escalón a 24 usuarios 3-6,text,true,,224,216,12,24,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-116,116
+1796090553269,1,GET catálogo,503,Service Unavailable,Escalón a 4 usuarios 1-3,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",221,146,4,24,http://127.0.0.1:8091/api/productos?q=Pluma+escolar,1,0,0,CAT-020,SIN_ID
+1796090553269,1,GET catálogo,503,Service Unavailable,Escalón a 24 usuarios 3-11,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",221,143,12,24,http://127.0.0.1:8091/api/productos?q=Pluma+gris,1,0,0,CAT-017,SIN_ID
+1796090553288,1,GET detalle,200,OK,Escalón a 4 usuarios 1-2,text,true,,221,132,4,24,http://127.0.0.1:8091/api/productos/4,1,0,0,CAT-004,4
+1796090552985,307,GET catálogo,200,OK,Escalón a 12 usuarios 2-3,text,true,,227,150,8,24,http://127.0.0.1:8091/api/productos?q=Cuaderno+metalico,306,0,0,CAT-012,12
+1796090553311,1,POST carrito,201,Created,Escalón a 24 usuarios 3-12,text,true,,224,216,12,24,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-120,120
+1796090553328,2,POST carrito,201,Created,Escalón a 24 usuarios 3-10,text,true,,221,214,12,24,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-002,2
+1796090553329,1,GET detalle,200,OK,Escalón a 24 usuarios 3-9,text,true,,220,132,12,24,http://127.0.0.1:8091/api/productos/5,1,0,0,CAT-005,5
+1796090553066,271,GET catálogo,200,OK,Escalón a 24 usuarios 3-5,text,true,,227,150,12,24,http://127.0.0.1:8091/api/productos?q=Cuaderno+compacto,271,0,0,CAT-010,10
+1796090553368,1,GET detalle,200,OK,Escalón a 4 usuarios 1-1,text,true,,222,132,4,24,http://127.0.0.1:8091/api/productos/6,1,0,0,CAT-006,6
+1796090553155,231,GET catálogo,200,OK,Escalón a 24 usuarios 3-7,text,true,,222,145,12,24,http://127.0.0.1:8091/api/productos?q=Pluma+blanco,231,0,0,CAT-018,18
+1796090553424,1,GET detalle,200,OK,Escalón a 12 usuarios 2-7,text,true,,223,132,8,24,http://127.0.0.1:8091/api/productos/8,1,0,0,CAT-008,8
+1796090553161,273,GET catálogo,200,OK,Escalón a 12 usuarios 2-1,text,true,,220,143,8,24,http://127.0.0.1:8091/api/productos?q=Pluma+rojo,273,0,0,CAT-014,14
+1796090553457,1,GET catálogo,503,Service Unavailable,Escalón a 24 usuarios 3-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",221,147,12,24,http://127.0.0.1:8091/api/productos?q=Pluma+metalico,1,0,0,CAT-024,SIN_ID
+1796090553461,1,GET catálogo,503,Service Unavailable,Escalón a 4 usuarios 1-3,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",221,149,4,24,http://127.0.0.1:8091/api/productos?q=Calculadora+gris,1,0,0,CAT-029,SIN_ID
+1796090553481,2,GET catálogo,503,Service Unavailable,Escalón a 24 usuarios 3-6,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",221,150,12,24,http://127.0.0.1:8091/api/productos?q=Calculadora+verde,2,0,0,CAT-027,SIN_ID
+1796090553204,280,GET catálogo,200,OK,Escalón a 4 usuarios 1-4,text,true,,221,144,4,24,http://127.0.0.1:8091/api/productos?q=Pluma+negro,280,0,0,CAT-016,16
+1796090553499,1,GET detalle,200,OK,Escalón a 24 usuarios 3-3,text,true,,218,133,12,24,http://127.0.0.1:8091/api/productos/13,1,0,0,CAT-013,13
+1796090553528,1,GET detalle,200,OK,Escalón a 12 usuarios 2-3,text,true,,225,133,8,24,http://127.0.0.1:8091/api/productos/12,1,0,0,CAT-012,12
+1796090553222,311,GET catálogo,200,OK,Escalón a 24 usuarios 3-1,text,true,,221,144,12,24,http://127.0.0.1:8091/api/productos?q=Pluma+verde,311,0,0,CAT-015,15
+1796090553532,2,POST carrito,201,Created,Escalón a 24 usuarios 3-9,text,true,,221,214,12,24,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-005,5
+1796090553569,1,GET catálogo,503,Service Unavailable,Escalón a 24 usuarios 3-11,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",221,150,12,24,http://127.0.0.1:8091/api/productos?q=Calculadora+negro,1,0,0,CAT-028,SIN_ID
+1796090553571,1,GET detalle,200,OK,Escalón a 12 usuarios 2-5,text,true,,227,132,8,24,http://127.0.0.1:8091/api/productos/9,1,0,0,CAT-009,9
+1796090553262,320,GET catálogo,200,OK,Escalón a 12 usuarios 2-8,text,true,,223,146,8,24,http://127.0.0.1:8091/api/productos?q=Pluma+mediano,320,0,0,CAT-019,19
+1796090553626,1,GET detalle,200,OK,Escalón a 24 usuarios 3-7,text,true,,220,133,12,24,http://127.0.0.1:8091/api/productos/18,1,0,0,CAT-018,18
+1796090553377,256,GET catálogo,200,OK,Escalón a 12 usuarios 2-4,text,true,,227,150,8,24,http://127.0.0.1:8091/api/productos?q=Pluma+profesional,256,0,0,CAT-021,21
+1796090553678,2,GET detalle,200,OK,Escalón a 24 usuarios 3-5,text,true,,225,133,12,24,http://127.0.0.1:8091/api/productos/10,2,0,0,CAT-010,10
+1796090553418,264,GET catálogo,200,OK,Escalón a 24 usuarios 3-8,text,true,,994,144,12,24,http://127.0.0.1:8091/api/productos?q=Calculadora,264,0,0,CAT-025,25
+1796090553682,1,GET detalle,200,OK,Escalón a 12 usuarios 2-1,text,true,,218,133,8,24,http://127.0.0.1:8091/api/productos/14,1,0,0,CAT-014,14
+1796090553712,1,GET catálogo,503,Service Unavailable,Escalón a 12 usuarios 2-7,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",221,153,8,24,http://127.0.0.1:8091/api/productos?q=Calculadora+compacto,1,0,0,CAT-034,SIN_ID
+1796090553434,298,GET catálogo,200,OK,Escalón a 24 usuarios 3-4,text,true,,224,147,12,24,http://127.0.0.1:8091/api/productos?q=Pluma+compacto,298,0,0,CAT-022,22
+1796090553758,1,GET detalle,200,OK,Escalón a 4 usuarios 1-4,text,true,,219,133,4,24,http://127.0.0.1:8091/api/productos/16,1,0,0,CAT-016,16
+1796090553766,1,GET detalle,200,OK,Escalón a 24 usuarios 3-1,text,true,,219,133,12,24,http://127.0.0.1:8091/api/productos/15,1,0,0,CAT-015,15
+1796090553778,2,GET catálogo,503,Service Unavailable,Escalón a 4 usuarios 1-3,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",221,153,4,24,http://127.0.0.1:8091/api/productos?q=Calculadora+metalico,2,0,0,CAT-036,SIN_ID
+1796090553436,346,GET catálogo,200,OK,Escalón a 12 usuarios 2-2,text,true,,225,148,8,24,http://127.0.0.1:8091/api/productos?q=Pluma+reciclado,346,0,0,CAT-023,23
+1796090553819,1,GET catálogo,503,Service Unavailable,Escalón a 24 usuarios 3-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",221,154,12,24,http://127.0.0.1:8091/api/productos?q=Calculadora+reciclado,1,0,0,CAT-035,SIN_ID
+1796090553535,295,GET catálogo,200,OK,Escalón a 24 usuarios 3-10,text,true,,229,152,12,24,http://127.0.0.1:8091/api/productos?q=Calculadora+escolar,295,0,0,CAT-032,32
+1796090553847,1,GET catálogo,503,Service Unavailable,Escalón a 24 usuarios 3-7,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",221,147,12,24,http://127.0.0.1:8091/api/productos?q=Mochila+blanco,1,0,0,CAT-042,SIN_ID
+1796090553850,0,GET catálogo,503,Service Unavailable,Escalón a 12 usuarios 2-3,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",221,146,8,24,http://127.0.0.1:8091/api/productos?q=Mochila+verde,0,0,0,CAT-039,SIN_ID
+1796090553859,1,POST carrito,201,Created,Escalón a 12 usuarios 2-5,text,true,,221,214,8,24,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-009,9
+1796090553861,1,GET catálogo,503,Service Unavailable,Escalón a 24 usuarios 3-11,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",221,145,12,24,http://127.0.0.1:8091/api/productos?q=Mochila+gris,1,0,0,CAT-041,SIN_ID
+1796090553539,340,GET catálogo,200,OK,Escalón a 12 usuarios 2-6,text,true,,226,149,8,24,http://127.0.0.1:8091/api/productos?q=Calculadora+rojo,340,0,0,CAT-026,26
+1796090553895,1,GET detalle,200,OK,Escalón a 12 usuarios 2-4,text,true,,225,133,8,24,http://127.0.0.1:8091/api/productos/21,1,0,0,CAT-021,21
+1796090553911,2,GET detalle,200,OK,Escalón a 12 usuarios 2-8,text,true,,221,133,8,24,http://127.0.0.1:8091/api/productos/19,2,0,0,CAT-019,19
+1796090553620,309,GET catálogo,200,OK,Escalón a 24 usuarios 3-12,text,true,,229,152,12,24,http://127.0.0.1:8091/api/productos?q=Calculadora+mediano,309,0,0,CAT-031,31
+1796090553686,293,GET catálogo,200,OK,Escalón a 24 usuarios 3-3,text,true,,222,145,12,24,http://127.0.0.1:8091/api/productos?q=Mochila+rojo,293,0,0,CAT-038,38
+1796090553983,1,POST carrito,201,Created,Escalón a 4 usuarios 1-4,text,true,,222,215,4,24,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-016,16
+1796090553986,1,GET detalle,200,OK,Escalón a 24 usuarios 3-8,text,true,,224,133,12,24,http://127.0.0.1:8091/api/productos/25,1,0,0,CAT-025,25
+1796090553986,1,GET detalle,200,OK,Escalón a 24 usuarios 3-4,text,true,,222,133,12,24,http://127.0.0.1:8091/api/productos/22,1,0,0,CAT-022,22
+1796090553707,323,GET catálogo,200,OK,Escalón a 4 usuarios 1-2,text,true,,228,151,4,24,http://127.0.0.1:8091/api/productos?q=Calculadora+blanco,323,0,0,CAT-030,30
+1796090553740,343,GET catálogo,200,OK,Escalón a 4 usuarios 1-1,text,true,,233,156,4,24,http://127.0.0.1:8091/api/productos?q=Calculadora+profesional,343,0,0,CAT-033,33
+1796090554094,1,POST carrito,201,Created,Escalón a 12 usuarios 2-4,text,true,,222,215,8,24,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-021,21
+1796090554106,1,GET catálogo,503,Service Unavailable,Escalón a 12 usuarios 2-8,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",221,146,8,24,http://127.0.0.1:8091/api/productos?q=Acuarela+gris,1,0,0,CAT-053,SIN_ID
+1796090554118,1,GET catálogo,503,Service Unavailable,Escalón a 24 usuarios 3-1,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",221,149,12,24,http://127.0.0.1:8091/api/productos?q=Mochila+compacto,1,0,0,CAT-046,SIN_ID
+1796090553812,321,GET catálogo,200,OK,Escalón a 24 usuarios 3-9,text,true,,223,146,12,24,http://127.0.0.1:8091/api/productos?q=Mochila+negro,321,0,0,CAT-040,40
+1796090554156,0,GET detalle,200,OK,Escalón a 24 usuarios 3-10,text,true,,227,133,12,24,http://127.0.0.1:8091/api/productos/32,0,0,0,CAT-032,32
+1796090554155,1,GET detalle,200,OK,Escalón a 12 usuarios 2-2,text,true,,223,133,8,24,http://127.0.0.1:8091/api/productos/23,1,0,0,CAT-023,23
+1796090553835,343,GET catálogo,200,OK,Escalón a 24 usuarios 3-6,text,true,,946,140,12,24,http://127.0.0.1:8091/api/productos?q=Mochila,343,0,0,CAT-037,37
+1796090554192,1,GET detalle,200,OK,Escalón a 12 usuarios 2-6,text,true,,224,133,8,24,http://127.0.0.1:8091/api/productos/26,1,0,0,CAT-026,26
+1796090554213,0,GET catálogo,503,Service Unavailable,Escalón a 24 usuarios 3-4,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",221,149,12,24,http://127.0.0.1:8091/api/productos?q=Acuarela+escolar,0,0,0,CAT-056,SIN_ID
+1796090553898,330,GET catálogo,200,OK,Escalón a 12 usuarios 2-7,text,true,,229,152,8,24,http://127.0.0.1:8091/api/productos?q=Mochila+profesional,330,0,0,CAT-045,45
+1796090554271,1,GET catálogo,503,Service Unavailable,Escalón a 12 usuarios 2-5,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",221,147,8,24,http://127.0.0.1:8091/api/productos?q=Acuarela+verde,1,0,0,CAT-051,SIN_ID
+1796090554068,210,GET catálogo,200,OK,Escalón a 24 usuarios 3-7,text,true,,958,141,12,24,http://127.0.0.1:8091/api/productos?q=Acuarela,210,0,0,CAT-049,49
+1796090554313,0,GET catálogo,503,Service Unavailable,Escalón a 24 usuarios 3-8,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",221,149,12,24,http://127.0.0.1:8091/api/productos?q=Acuarela+mediano,0,0,0,CAT-055,SIN_ID
+1796090554070,255,GET catálogo,200,OK,Escalón a 12 usuarios 2-1,text,true,,225,148,8,24,http://127.0.0.1:8091/api/productos?q=Mochila+escolar,255,0,0,CAT-044,44
+1796090554331,0,GET detalle,200,OK,Escalón a 24 usuarios 3-12,text,true,,227,133,12,24,http://127.0.0.1:8091/api/productos/31,0,0,0,CAT-031,31
+1796090554344,1,GET detalle,200,OK,Escalón a 4 usuarios 1-1,text,true,,231,133,4,24,http://127.0.0.1:8091/api/productos/33,1,0,0,CAT-033,33
+1796090554347,0,GET detalle,200,OK,Escalón a 24 usuarios 3-3,text,true,,220,133,12,24,http://127.0.0.1:8091/api/productos/38,0,0,0,CAT-038,38
+1796090554362,0,GET catálogo,503,Service Unavailable,Escalón a 24 usuarios 3-10,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",221,150,12,24,http://127.0.0.1:8091/api/productos?q=Acuarela+metalico,0,0,0,CAT-060,SIN_ID
+1796090554364,1,GET catálogo,503,Service Unavailable,Escalón a 12 usuarios 2-4,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",221,153,8,24,http://127.0.0.1:8091/api/productos?q=Acuarela+profesional,1,0,0,CAT-057,SIN_ID
+1796090554082,291,GET catálogo,200,OK,Escalón a 24 usuarios 3-5,text,true,,225,148,12,24,http://127.0.0.1:8091/api/productos?q=Mochila+mediano,291,0,0,CAT-043,43
+1796090554393,1,GET detalle,200,OK,Escalón a 4 usuarios 1-2,text,true,,226,133,4,24,http://127.0.0.1:8091/api/productos/30,1,0,0,CAT-030,30
+1796090554397,1,POST carrito,201,Created,Escalón a 12 usuarios 2-2,text,true,,223,215,8,24,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-023,23
+1796090554083,340,GET catálogo,200,OK,Escalón a 12 usuarios 2-3,text,true,,223,146,8,24,http://127.0.0.1:8091/api/productos?q=Acuarela+rojo,340,0,0,CAT-050,50
+1796090554441,1,GET detalle,200,OK,Escalón a 24 usuarios 3-9,text,true,,221,133,12,24,http://127.0.0.1:8091/api/productos/40,1,0,0,CAT-040,40
+1796090554157,314,GET catálogo,200,OK,Escalón a 4 usuarios 1-3,text,true,,227,150,4,24,http://127.0.0.1:8091/api/productos?q=Mochila+reciclado,314,0,0,CAT-047,47
+1796090554514,1,POST carrito,201,Created,Escalón a 12 usuarios 2-6,text,true,,223,215,8,24,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-026,26
+1796090554514,1,GET detalle,200,OK,Escalón a 24 usuarios 3-7,text,true,,221,133,12,24,http://127.0.0.1:8091/api/productos/49,1,0,0,CAT-049,49
+1796090554190,331,GET catálogo,200,OK,Escalón a 24 usuarios 3-2,text,true,,226,149,12,24,http://127.0.0.1:8091/api/productos?q=Mochila+metalico,331,0,0,CAT-048,48
+1796090554530,1,GET detalle,200,OK,Escalón a 12 usuarios 2-7,text,true,,227,133,8,24,http://127.0.0.1:8091/api/productos/45,1,0,0,CAT-045,45
+1796090554268,302,GET catálogo,200,OK,Escalón a 24 usuarios 3-11,text,true,,224,147,12,24,http://127.0.0.1:8091/api/productos?q=Acuarela+negro,302,0,0,CAT-052,52
+1796090554578,1,POST carrito,201,Created,Escalón a 4 usuarios 1-2,text,true,,223,215,4,24,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-030,30
+1796090554579,1,GET detalle,200,OK,Escalón a 24 usuarios 3-6,text,true,,220,133,12,24,http://127.0.0.1:8091/api/productos/37,1,0,0,CAT-037,37
+1796090554583,1,GET detalle,200,OK,Escalón a 12 usuarios 2-1,text,true,,223,133,8,24,http://127.0.0.1:8091/api/productos/44,1,0,0,CAT-044,44
+1796090554289,330,GET catálogo,200,OK,Escalón a 4 usuarios 1-4,text,true,,225,148,4,24,http://127.0.0.1:8091/api/productos?q=Acuarela+blanco,330,0,0,CAT-054,54
+1796090554623,1,GET detalle,200,OK,Escalón a 24 usuarios 3-5,text,true,,223,133,12,24,http://127.0.0.1:8091/api/productos/43,1,0,0,CAT-043,43
+1796090554635,0,GET catálogo,503,Service Unavailable,Escalón a 12 usuarios 2-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",221,149,8,24,http://127.0.0.1:8091/api/productos?q=Marcador+mediano,0,0,0,CAT-067,SIN_ID
+1796090554348,316,GET catálogo,200,OK,Escalón a 12 usuarios 2-8,text,true,,227,150,8,24,http://127.0.0.1:8091/api/productos?q=Acuarela+compacto,316,0,0,CAT-058,58
+1796090554682,1,POST carrito,201,Created,Escalón a 4 usuarios 1-1,text,true,,223,215,4,24,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-033,33
+1796090554694,1,POST carrito,201,Created,Escalón a 24 usuarios 3-3,text,true,,223,215,12,24,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-038,38
+1796090554418,295,GET catálogo,200,OK,Escalón a 24 usuarios 3-4,text,true,,967,141,12,24,http://127.0.0.1:8091/api/productos?q=Marcador,295,0,0,CAT-061,61
+1796090554748,1,GET detalle,200,OK,Escalón a 12 usuarios 2-3,text,true,,221,133,8,24,http://127.0.0.1:8091/api/productos/50,1,0,0,CAT-050,50
+1796090554483,280,GET catálogo,200,OK,Escalón a 24 usuarios 3-1,text,true,,228,151,12,24,http://127.0.0.1:8091/api/productos?q=Acuarela+reciclado,280,0,0,CAT-059,59
+1796090554773,1,POST carrito,201,Created,Escalón a 24 usuarios 3-7,text,true,,223,215,12,24,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-049,49
+1796090554798,2,GET detalle,200,OK,Escalón a 4 usuarios 1-3,text,true,,225,133,4,24,http://127.0.0.1:8091/api/productos/47,2,0,0,CAT-047,47
+1796090554540,271,GET catálogo,200,OK,Escalón a 12 usuarios 2-5,text,true,,223,146,8,24,http://127.0.0.1:8091/api/productos?q=Marcador+rojo,271,0,0,CAT-062,62
+1796090554815,1,GET detalle,200,OK,Escalón a 4 usuarios 1-4,text,true,,223,133,4,24,http://127.0.0.1:8091/api/productos/54,1,0,0,CAT-054,54
+1796090554841,2,POST carrito,201,Created,Escalón a 12 usuarios 2-1,text,true,,222,215,8,24,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-044,44
+1796090554847,1,GET detalle,200,OK,Escalón a 24 usuarios 3-11,text,true,,222,133,12,24,http://127.0.0.1:8091/api/productos/52,1,0,0,CAT-052,52
+1796090554583,274,GET catálogo,200,OK,Escalón a 24 usuarios 3-10,text,true,,224,146,12,24,http://127.0.0.1:8091/api/productos?q=Marcador+gris,274,0,0,CAT-065,65
+1796090554624,281,GET catálogo,200,OK,Escalón a 24 usuarios 3-8,text,true,,224,147,12,24,http://127.0.0.1:8091/api/productos?q=Marcador+verde,281,0,0,CAT-063,63
+1796090554936,1,POST carrito,201,Created,Escalón a 24 usuarios 3-5,text,true,,223,215,12,24,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-043,43
+1796090554936,1,GET detalle,200,OK,Escalón a 24 usuarios 3-2,text,true,,224,133,12,24,http://127.0.0.1:8091/api/productos/48,1,0,0,CAT-048,48
+1796090554626,325,GET catálogo,200,OK,Escalón a 24 usuarios 3-12,text,true,,225,147,12,24,http://127.0.0.1:8091/api/productos?q=Marcador+negro,325,0,0,CAT-064,64
+1796090554949,2,POST carrito,201,Created,Escalón a 12 usuarios 2-7,text,true,,223,215,8,24,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-045,45
+1796090554712,289,GET catálogo,200,OK,Escalón a 24 usuarios 3-9,text,true,,227,149,12,24,http://127.0.0.1:8091/api/productos?q=Marcador+escolar,289,0,0,CAT-068,68
+1796090555007,1,GET detalle,200,OK,Escalón a 12 usuarios 2-8,text,true,,225,133,8,24,http://127.0.0.1:8091/api/productos/58,1,0,0,CAT-058,58
+1796090554732,315,GET catálogo,200,OK,Escalón a 12 usuarios 2-4,text,true,,226,148,8,24,http://127.0.0.1:8091/api/productos?q=Marcador+blanco,315,0,0,CAT-066,66
+1796090555055,1,POST carrito,201,Created,Escalón a 12 usuarios 2-3,text,true,,223,215,8,24,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-050,50
+1796090555061,1,GET detalle,200,OK,Escalón a 24 usuarios 3-1,text,true,,226,133,12,24,http://127.0.0.1:8091/api/productos/59,1,0,0,CAT-059,59
+1796090555083,0,GET detalle,200,OK,Escalón a 24 usuarios 3-4,text,true,,221,133,12,24,http://127.0.0.1:8091/api/productos/61,0,0,0,CAT-061,61
+1796090554815,281,GET catálogo,200,OK,Escalón a 12 usuarios 2-6,text,true,,231,153,8,24,http://127.0.0.1:8091/api/productos?q=Marcador+profesional,281,0,0,CAT-069,69
+1796090555124,1,POST carrito,201,Created,Escalón a 24 usuarios 3-11,text,true,,222,215,12,24,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-052,52
+1796090554871,272,GET catálogo,200,OK,Escalón a 12 usuarios 2-2,text,true,,228,150,8,24,http://127.0.0.1:8091/api/productos?q=Marcador+metalico,272,0,0,CAT-072,72
+1796090554897,293,GET catálogo,200,OK,Escalón a 4 usuarios 1-2,text,true,,228,150,4,24,http://127.0.0.1:8091/api/productos?q=Marcador+compacto,293,0,0,CAT-070,70
+1796090555200,1,GET detalle,200,OK,Escalón a 24 usuarios 3-12,text,true,,223,133,12,24,http://127.0.0.1:8091/api/productos/64,1,0,0,CAT-064,64
+1796090555203,1,POST carrito,201,Created,Escalón a 24 usuarios 3-2,text,true,,222,215,12,24,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-048,48
+1796090555219,1,GET detalle,200,OK,Escalón a 24 usuarios 3-10,text,true,,222,133,12,24,http://127.0.0.1:8091/api/productos/65,1,0,0,CAT-065,65
+1796090555231,1,GET detalle,200,OK,Escalón a 12 usuarios 2-5,text,true,,221,133,8,24,http://127.0.0.1:8091/api/productos/62,1,0,0,CAT-062,62
+1796090554911,324,GET catálogo,200,OK,Escalón a 4 usuarios 1-1,text,true,,946,139,4,24,http://127.0.0.1:8091/api/productos?q=Pincel,324,0,0,CAT-073,73
+1796090555255,1,GET detalle,200,OK,Escalón a 24 usuarios 3-8,text,true,,222,133,12,24,http://127.0.0.1:8091/api/productos/63,1,0,0,CAT-063,63
+1796090554964,321,GET catálogo,200,OK,Escalón a 24 usuarios 3-6,text,true,,229,151,12,24,http://127.0.0.1:8091/api/productos?q=Marcador+reciclado,321,0,0,CAT-071,71
+1796090555307,1,POST carrito,201,Created,Escalón a 12 usuarios 2-8,text,true,,223,215,8,24,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-058,58
+1796090555319,1,GET detalle,200,OK,Escalón a 12 usuarios 2-4,text,true,,224,133,8,24,http://127.0.0.1:8091/api/productos/66,1,0,0,CAT-066,66
+1796090555034,299,GET catálogo,200,OK,Escalón a 24 usuarios 3-3,text,true,,222,144,12,24,http://127.0.0.1:8091/api/productos?q=Pincel+rojo,299,0,0,CAT-074,74
+1796090555340,2,GET detalle,200,OK,Escalón a 24 usuarios 3-9,text,true,,225,133,12,24,http://127.0.0.1:8091/api/productos/68,2,0,0,CAT-068,68
+1796090555069,310,GET catálogo,200,OK,Escalón a 4 usuarios 1-3,text,true,,223,145,4,24,http://127.0.0.1:8091/api/productos?q=Pincel+negro,310,0,0,CAT-076,76
+1796090555386,1,POST carrito,201,Created,Escalón a 24 usuarios 3-4,text,true,,223,215,12,24,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-061,61
+1796090555408,1,POST carrito,201,Created,Escalón a 24 usuarios 3-1,text,true,,223,215,12,24,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-059,59
+1796090555127,300,GET catálogo,200,OK,Escalón a 12 usuarios 2-1,text,true,,224,146,8,24,http://127.0.0.1:8091/api/productos?q=Pincel+blanco,300,0,0,CAT-078,78
+1796090555433,1,GET detalle,200,OK,Escalón a 12 usuarios 2-2,text,true,,226,133,8,24,http://127.0.0.1:8091/api/productos/72,1,0,0,CAT-072,72
+1796090555444,1,POST carrito,201,Created,Escalón a 24 usuarios 3-10,text,true,,223,215,12,24,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-065,65
+1796090555453,1,GET detalle,200,OK,Escalón a 4 usuarios 1-2,text,true,,226,133,4,24,http://127.0.0.1:8091/api/productos/70,0,0,0,CAT-070,70
+1796090555470,1,GET detalle,200,OK,Escalón a 12 usuarios 2-6,text,true,,229,133,8,24,http://127.0.0.1:8091/api/productos/69,1,0,0,CAT-069,69
+1796090555166,309,GET catálogo,200,OK,Escalón a 24 usuarios 3-7,text,true,,223,145,12,24,http://127.0.0.1:8091/api/productos?q=Pincel+verde,309,0,0,CAT-075,75
+1796090555207,318,GET catálogo,200,OK,Escalón a 4 usuarios 1-4,text,true,,222,144,4,24,http://127.0.0.1:8091/api/productos?q=Pincel+gris,318,0,0,CAT-077,77
+1796090555270,305,GET catálogo,200,OK,Escalón a 24 usuarios 3-5,text,true,,225,147,12,24,http://127.0.0.1:8091/api/productos?q=Pincel+mediano,305,0,0,CAT-079,79
+1796090555582,2,GET detalle,200,OK,Escalón a 4 usuarios 1-1,text,true,,220,133,4,24,http://127.0.0.1:8091/api/productos/73,1,0,0,CAT-073,73
+1796090555590,2,GET detalle,200,OK,Escalón a 24 usuarios 3-6,text,true,,227,133,12,24,http://127.0.0.1:8091/api/productos/71,2,0,0,CAT-071,71
+1796090555595,1,POST carrito,201,Created,Escalón a 24 usuarios 3-12,text,true,,223,215,12,24,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-064,64
+1796090555607,2,POST carrito,201,Created,Escalón a 24 usuarios 3-8,text,true,,223,215,12,24,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-063,63
+1796090555621,2,GET detalle,200,OK,Escalón a 12 usuarios 2-1,text,true,,222,133,8,24,http://127.0.0.1:8091/api/productos/78,1,0,0,CAT-078,78
+1796090555324,301,GET catálogo,200,OK,Escalón a 12 usuarios 2-7,text,true,,225,147,8,24,http://127.0.0.1:8091/api/productos?q=Pincel+escolar,301,0,0,CAT-080,80
+1796090555341,329,GET catálogo,200,OK,Escalón a 24 usuarios 3-11,text,true,,226,148,12,24,http://127.0.0.1:8091/api/productos?q=Pincel+compacto,329,0,0,CAT-082,82
+1796090555700,2,GET detalle,200,OK,Escalón a 24 usuarios 3-7,text,true,,221,133,12,24,http://127.0.0.1:8091/api/productos/75,2,0,0,CAT-075,75
+1796090555712,2,POST carrito,201,Created,Escalón a 24 usuarios 3-9,text,true,,223,215,12,24,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-068,68
+1796090555716,1,GET catálogo,503,Service Unavailable,Escalón a 12 usuarios 2-8,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",221,138,8,24,http://127.0.0.1:8091/api/productos?q=Regla,1,0,0,CAT-085,SIN_ID
+1796090555719,1,GET catálogo,503,Service Unavailable,Escalón a 24 usuarios 3-10,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",221,145,12,24,http://127.0.0.1:8091/api/productos?q=Regla+blanco,1,0,0,CAT-090,SIN_ID
+1796090555473,247,GET catálogo,200,OK,Escalón a 12 usuarios 2-3,text,true,,229,151,8,24,http://127.0.0.1:8091/api/productos?q=Pincel+profesional,247,0,0,CAT-081,81
+1796090555749,2,GET detalle,200,OK,Escalón a 24 usuarios 3-3,text,true,,220,133,12,24,http://127.0.0.1:8091/api/productos/74,2,0,0,CAT-074,74
+1796090555763,1,GET detalle,200,OK,Escalón a 24 usuarios 3-5,text,true,,223,133,12,24,http://127.0.0.1:8091/api/productos/79,1,0,0,CAT-079,79
+1796090555587,183,GET catálogo,200,OK,Escalón a 24 usuarios 3-2,text,true,,227,149,12,24,http://127.0.0.1:8091/api/productos?q=Pincel+reciclado,183,0,0,CAT-083,83
+1796090555786,1,GET detalle,200,OK,Escalón a 4 usuarios 1-3,text,true,,221,133,4,24,http://127.0.0.1:8091/api/productos/76,1,0,0,CAT-076,76
+1796090555816,1,POST carrito,201,Created,Escalón a 24 usuarios 3-6,text,true,,223,215,12,24,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-071,71
+1796090555598,222,GET catálogo,200,OK,Escalón a 12 usuarios 2-5,text,true,,226,148,8,24,http://127.0.0.1:8091/api/productos?q=Pincel+metalico,222,0,0,CAT-084,84
+1796090555828,1,GET detalle,200,OK,Escalón a 4 usuarios 1-4,text,true,,220,133,4,24,http://127.0.0.1:8091/api/productos/77,1,0,0,CAT-077,77
+1796090555848,1,GET catálogo,503,Service Unavailable,Escalón a 12 usuarios 2-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",221,143,8,24,http://127.0.0.1:8091/api/productos?q=Regla+gris,1,0,0,CAT-089,SIN_ID
+1796090555854,1,GET catálogo,503,Service Unavailable,Escalón a 12 usuarios 2-1,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",221,147,8,24,http://127.0.0.1:8091/api/productos?q=Regla+metalico,1,0,0,CAT-096,SIN_ID
+1796090555869,1,GET detalle,200,OK,Escalón a 24 usuarios 3-11,text,true,,224,133,12,24,http://127.0.0.1:8091/api/productos/82,1,0,0,CAT-082,82
+1796090555869,1,GET detalle,200,OK,Escalón a 12 usuarios 2-7,text,true,,223,133,8,24,http://127.0.0.1:8091/api/productos/80,1,0,0,CAT-080,80
+1796090555633,237,GET catálogo,200,OK,Escalón a 24 usuarios 3-4,text,true,,222,144,12,24,http://127.0.0.1:8091/api/productos?q=Regla+verde,237,0,0,CAT-087,87
+1796090555665,252,GET catálogo,200,OK,Escalón a 24 usuarios 3-1,text,true,,222,144,12,24,http://127.0.0.1:8091/api/productos?q=Regla+negro,252,0,0,CAT-088,88
+1796090555686,281,GET catálogo,200,OK,Escalón a 12 usuarios 2-4,text,true,,221,143,8,24,http://127.0.0.1:8091/api/productos?q=Regla+rojo,281,0,0,CAT-086,86
+1796090556007,1,GET detalle,200,OK,Escalón a 12 usuarios 2-3,text,true,,227,133,8,24,http://127.0.0.1:8091/api/productos/81,1,0,0,CAT-081,81
+1796090555695,319,GET catálogo,200,OK,Escalón a 12 usuarios 2-6,text,true,,224,146,8,24,http://127.0.0.1:8091/api/productos?q=Regla+escolar,319,0,0,CAT-092,92
+1796090556019,1,POST carrito,201,Created,Escalón a 4 usuarios 1-4,text,true,,223,215,4,24,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-077,77
+1796090555811,254,GET catálogo,200,OK,Escalón a 4 usuarios 1-1,text,true,,228,150,4,24,http://127.0.0.1:8091/api/productos?q=Regla+profesional,254,0,0,CAT-093,93
+1796090556066,1,GET detalle,200,OK,Escalón a 24 usuarios 3-4,text,true,,220,133,12,24,http://127.0.0.1:8091/api/productos/87,1,0,0,CAT-087,87
+1796090556095,1,GET catálogo,503,Service Unavailable,Escalón a 12 usuarios 2-8,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",221,146,8,24,http://127.0.0.1:8091/api/productos?q=Carpeta+verde,1,0,0,CAT-099,SIN_ID
+1796090556106,1,GET catálogo,503,Service Unavailable,Escalón a 24 usuarios 3-9,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",221,145,12,24,http://127.0.0.1:8091/api/productos?q=Carpeta+rojo,1,0,0,CAT-098,SIN_ID
+1796090556108,1,GET catálogo,503,Service Unavailable,Escalón a 24 usuarios 3-5,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",221,147,12,24,http://127.0.0.1:8091/api/productos?q=Carpeta+blanco,1,0,0,CAT-102,SIN_ID
+1796090555817,294,GET catálogo,200,OK,Escalón a 4 usuarios 1-2,text,true,,224,146,4,24,http://127.0.0.1:8091/api/productos?q=Regla+mediano,294,0,0,CAT-091,91
+1796090556117,1,GET detalle,200,OK,Escalón a 24 usuarios 3-2,text,true,,225,133,12,24,http://127.0.0.1:8091/api/productos/83,1,0,0,CAT-083,83
+1796090555844,317,GET catálogo,200,OK,Escalón a 24 usuarios 3-8,text,true,,226,148,12,24,http://127.0.0.1:8091/api/productos?q=Regla+reciclado,317,0,0,CAT-095,95
+1796090556199,1,POST carrito,201,Created,Escalón a 4 usuarios 1-3,text,true,,223,215,4,24,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-076,76
+1796090556208,2,GET detalle,200,OK,Escalón a 24 usuarios 3-1,text,true,,220,133,12,24,http://127.0.0.1:8091/api/productos/88,2,0,0,CAT-088,88
+1796090555914,297,GET catálogo,200,OK,Escalón a 24 usuarios 3-7,text,true,,967,140,12,24,http://127.0.0.1:8091/api/productos?q=Carpeta,297,0,0,CAT-097,97
+1796090556223,1,GET detalle,200,OK,Escalón a 12 usuarios 2-5,text,true,,224,133,8,24,http://127.0.0.1:8091/api/productos/84,1,0,0,CAT-084,84
+1796090556251,1,GET detalle,200,OK,Escalón a 12 usuarios 2-4,text,true,,219,133,8,24,http://127.0.0.1:8091/api/productos/86,1,0,0,CAT-086,86
+1796090555929,329,GET catálogo,200,OK,Escalón a 24 usuarios 3-10,text,true,,225,146,12,24,http://127.0.0.1:8091/api/productos?q=Carpeta+negro,329,0,0,CAT-100,100
+1796090556272,1,GET catálogo,503,Service Unavailable,Escalón a 4 usuarios 1-4,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",221,140,4,24,http://127.0.0.1:8091/api/productos?q=Libreta,1,0,0,CAT-109,SIN_ID
+1796090556295,2,GET detalle,200,OK,Escalón a 12 usuarios 2-6,text,true,,222,133,8,24,http://127.0.0.1:8091/api/productos/92,2,0,0,CAT-092,92
+1796090556295,2,GET catálogo,503,Service Unavailable,Escalón a 12 usuarios 2-8,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",221,146,8,24,http://127.0.0.1:8091/api/productos?q=Libreta+verde,2,0,0,CAT-111,SIN_ID
+1796090556305,1,GET catálogo,503,Service Unavailable,Escalón a 12 usuarios 2-3,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",221,149,8,24,http://127.0.0.1:8091/api/productos?q=Carpeta+metalico,1,0,0,CAT-108,SIN_ID
+1796090555986,321,GET catálogo,200,OK,Escalón a 24 usuarios 3-12,text,true,,225,147,12,24,http://127.0.0.1:8091/api/productos?q=Regla+compacto,321,0,0,CAT-094,94
+1796090556082,271,GET catálogo,200,OK,Escalón a 12 usuarios 2-2,text,true,,227,148,8,24,http://127.0.0.1:8091/api/productos?q=Carpeta+escolar,271,0,0,CAT-104,104
+1796090556374,1,GET detalle,200,OK,Escalón a 4 usuarios 1-1,text,true,,226,133,4,24,http://127.0.0.1:8091/api/productos/93,1,0,0,CAT-093,93
+1796090556090,308,GET catálogo,200,OK,Escalón a 24 usuarios 3-11,text,true,,228,149,12,24,http://127.0.0.1:8091/api/productos?q=Carpeta+compacto,308,0,0,CAT-106,106
+1796090556442,2,POST carrito,201,Created,Escalón a 12 usuarios 2-5,text,true,,223,215,8,24,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-084,84
+1796090556130,319,GET catálogo,200,OK,Escalón a 24 usuarios 3-3,text,true,,224,145,12,24,http://127.0.0.1:8091/api/productos?q=Carpeta+gris,319,0,0,CAT-101,101
+1796090556462,1,GET detalle,200,OK,Escalón a 4 usuarios 1-2,text,true,,222,133,4,24,http://127.0.0.1:8091/api/productos/91,1,0,0,CAT-091,91
+1796090556481,1,GET detalle,200,OK,Escalón a 24 usuarios 3-7,text,true,,221,133,12,24,http://127.0.0.1:8091/api/productos/97,1,0,0,CAT-097,97
+1796090556488,1,GET catálogo,503,Service Unavailable,Escalón a 24 usuarios 3-5,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",221,145,12,24,http://127.0.0.1:8091/api/productos?q=Libreta+gris,1,0,0,CAT-113,SIN_ID
+1796090556225,270,GET catálogo,200,OK,Escalón a 12 usuarios 2-7,text,true,,229,150,8,24,http://127.0.0.1:8091/api/productos?q=Carpeta+reciclado,270,0,0,CAT-107,107
+1796090556524,1,GET catálogo,503,Service Unavailable,Escalón a 12 usuarios 2-8,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",221,149,8,24,http://127.0.0.1:8091/api/productos?q=Libreta+compacto,1,0,0,CAT-118,SIN_ID
+1796090556527,1,GET detalle,200,OK,Escalón a 24 usuarios 3-12,text,true,,223,133,12,24,http://127.0.0.1:8091/api/productos/94,1,0,0,CAT-094,94
+1796090556534,0,GET detalle,200,OK,Escalón a 24 usuarios 3-8,text,true,,224,133,12,24,http://127.0.0.1:8091/api/productos/95,0,0,0,CAT-095,95
+1796090556227,315,GET catálogo,200,OK,Escalón a 24 usuarios 3-6,text,true,,227,148,12,24,http://127.0.0.1:8091/api/productos?q=Carpeta+mediano,315,0,0,CAT-103,103
+1796090556584,2,POST carrito,201,Created,Escalón a 4 usuarios 1-1,text,true,,223,215,4,24,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-093,93
+1796090556268,323,GET catálogo,200,OK,Escalón a 12 usuarios 2-1,text,true,,231,152,8,24,http://127.0.0.1:8091/api/productos?q=Carpeta+profesional,323,0,0,CAT-105,105
+1796090556590,2,GET detalle,200,OK,Escalón a 24 usuarios 3-10,text,true,,223,134,12,24,http://127.0.0.1:8091/api/productos/100,2,0,0,CAT-100,100
+1796090556601,1,POST carrito,201,Created,Escalón a 12 usuarios 2-4,text,true,,223,215,8,24,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-086,86
+1796090556324,318,GET catálogo,200,OK,Escalón a 24 usuarios 3-4,text,true,,224,145,12,24,http://127.0.0.1:8091/api/productos?q=Libreta+rojo,318,0,0,CAT-110,110
+1796090556405,285,GET catálogo,200,OK,Escalón a 24 usuarios 3-1,text,true,,227,148,12,24,http://127.0.0.1:8091/api/productos?q=Libreta+escolar,285,0,0,CAT-116,116
+1796090556710,1,POST carrito,201,Created,Escalón a 12 usuarios 2-6,text,true,,223,215,8,24,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-092,92
+1796090556722,2,GET detalle,200,OK,Escalón a 24 usuarios 3-11,text,true,,226,134,12,24,http://127.0.0.1:8091/api/productos/106,2,0,0,CAT-106,106
+1796090556728,1,GET detalle,200,OK,Escalón a 24 usuarios 3-3,text,true,,222,134,12,24,http://127.0.0.1:8091/api/productos/101,1,0,0,CAT-101,101
+1796090556735,2,GET detalle,200,OK,Escalón a 12 usuarios 2-2,text,true,,225,134,8,24,http://127.0.0.1:8091/api/productos/104,2,0,0,CAT-104,104
+1796090556443,295,GET catálogo,200,OK,Escalón a 24 usuarios 3-9,text,true,,225,146,12,24,http://127.0.0.1:8091/api/productos?q=Libreta+negro,295,0,0,CAT-112,112
+1796090556745,1,POST carrito,201,Created,Escalón a 4 usuarios 1-2,text,true,,223,215,4,24,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-091,91
+1796090556462,326,GET catálogo,200,OK,Escalón a 24 usuarios 3-2,text,true,,226,147,12,24,http://127.0.0.1:8091/api/productos?q=Libreta+blanco,325,0,0,CAT-114,114
+1796090556811,2,POST carrito,201,Created,Escalón a 24 usuarios 3-7,text,true,,223,215,12,24,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-097,97
+1796090556824,2,GET detalle,200,OK,Escalón a 12 usuarios 2-7,text,true,,227,134,8,24,http://127.0.0.1:8091/api/productos/107,2,0,0,CAT-107,107
+1796090556824,2,GET detalle,200,OK,Escalón a 24 usuarios 3-6,text,true,,225,134,12,24,http://127.0.0.1:8091/api/productos/103,2,0,0,CAT-103,103
+1796090556494,344,GET catálogo,200,OK,Escalón a 4 usuarios 1-3,text,true,,227,148,4,24,http://127.0.0.1:8091/api/productos?q=Libreta+mediano,344,0,0,CAT-115,115
+1796090556874,1,GET detalle,200,OK,Escalón a 12 usuarios 2-1,text,true,,229,134,8,24,http://127.0.0.1:8091/api/productos/105,1,0,0,CAT-105,105
+1796090556877,2,GET catálogo,503,Service Unavailable,Escalón a 12 usuarios 2-4,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",221,149,8,24,http://127.0.0.1:8091/api/productos?q=Cuaderno+mediano,2,0,0,CAT-007,SIN_ID
+1796090556625,263,GET catálogo,200,OK,Escalón a 4 usuarios 1-4,text,true,,231,152,4,24,http://127.0.0.1:8091/api/productos?q=Libreta+profesional,263,0,0,CAT-117,117
+1796090556677,259,GET catálogo,200,OK,Escalón a 12 usuarios 2-3,text,true,,229,150,8,24,http://127.0.0.1:8091/api/productos?q=Libreta+reciclado,259,0,0,CAT-119,119
+1796090556974,1,GET catálogo,503,Service Unavailable,Escalón a 12 usuarios 2-6,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",221,149,8,24,http://127.0.0.1:8091/api/productos?q=Cuaderno+escolar,1,0,0,CAT-008,SIN_ID
+1796090556769,217,GET catálogo,200,OK,Escalón a 24 usuarios 3-12,text,true,,223,147,12,24,http://127.0.0.1:8091/api/productos?q=Cuaderno+verde,217,0,0,CAT-003,3
+1796090556985,2,POST carrito,201,Created,Escalón a 24 usuarios 3-11,text,true,,224,216,12,24,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-106,106
+1796090557008,2,GET detalle,200,OK,Escalón a 24 usuarios 3-4,text,true,,222,134,12,24,http://127.0.0.1:8091/api/productos/110,2,0,0,CAT-110,110
+1796090556797,238,GET catálogo,200,OK,Escalón a 24 usuarios 3-5,text,true,,949,141,12,24,http://127.0.0.1:8091/api/productos?q=Cuaderno,238,0,0,CAT-001,1
+1796090557036,1,GET detalle,200,OK,Escalón a 4 usuarios 1-3,text,true,,225,134,4,24,http://127.0.0.1:8091/api/productos/115,1,0,0,CAT-115,115
+1796090557078,1,GET detalle,200,OK,Escalón a 24 usuarios 3-2,text,true,,224,134,12,24,http://127.0.0.1:8091/api/productos/114,1,0,0,CAT-114,114
+1796090556824,258,GET catálogo,200,OK,Escalón a 12 usuarios 2-5,text,true,,228,149,8,24,http://127.0.0.1:8091/api/productos?q=Libreta+metalico,258,0,0,CAT-120,120
+1796090557093,2,POST carrito,201,Created,Escalón a 24 usuarios 3-3,text,true,,224,216,12,24,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-101,101
+1796090557098,1,POST carrito,201,Created,Escalón a 12 usuarios 2-2,text,true,,224,216,8,24,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-104,104
+1796090557103,1,POST carrito,201,Created,Escalón a 12 usuarios 2-1,text,true,,224,216,8,24,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-105,105
+1796090557106,1,GET detalle,200,OK,Escalón a 24 usuarios 3-1,text,true,,225,134,12,24,http://127.0.0.1:8091/api/productos/116,1,0,0,CAT-116,116
+1796090557114,1,GET detalle,200,OK,Escalón a 24 usuarios 3-9,text,true,,223,134,12,24,http://127.0.0.1:8091/api/productos/112,1,0,0,CAT-112,112
+1796090556836,296,GET catálogo,200,OK,Escalón a 12 usuarios 2-8,text,true,,222,146,8,24,http://127.0.0.1:8091/api/productos?q=Cuaderno+rojo,296,0,0,CAT-002,2
+1796090557152,1,POST carrito,201,Created,Escalón a 12 usuarios 2-7,text,true,,224,216,8,24,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-107,107
+1796090556867,315,GET catálogo,200,OK,Escalón a 4 usuarios 1-1,text,true,,222,146,4,24,http://127.0.0.1:8091/api/productos?q=Cuaderno+gris,315,0,0,CAT-005,5
+1796090556894,338,GET catálogo,200,OK,Escalón a 24 usuarios 3-8,text,true,,223,147,12,24,http://127.0.0.1:8091/api/productos?q=Cuaderno+negro,338,0,0,CAT-004,4
+1796090557249,2,GET detalle,200,OK,Escalón a 12 usuarios 2-3,text,true,,227,134,8,24,http://127.0.0.1:8091/api/productos/119,2,0,0,CAT-119,119
+1796090557249,2,GET detalle,200,OK,Escalón a 4 usuarios 1-4,text,true,,229,134,4,24,http://127.0.0.1:8091/api/productos/117,2,0,0,CAT-117,117
+1796090556973,309,GET catálogo,200,OK,Escalón a 24 usuarios 3-10,text,true,,224,148,12,24,http://127.0.0.1:8091/api/productos?q=Cuaderno+blanco,309,0,0,CAT-006,6
+1796090557295,2,GET detalle,200,OK,Escalón a 12 usuarios 2-5,text,true,,226,134,8,24,http://127.0.0.1:8091/api/productos/120,2,0,0,CAT-120,120
+1796090557327,2,GET detalle,200,OK,Escalón a 24 usuarios 3-12,text,true,,221,132,12,24,http://127.0.0.1:8091/api/productos/3,2,0,0,CAT-003,3
+1796090556985,347,GET catálogo,200,OK,Escalón a 4 usuarios 1-2,text,true,,229,153,4,24,http://127.0.0.1:8091/api/productos?q=Cuaderno+profesional,347,0,0,CAT-009,9
+1796090557345,1,POST carrito,201,Created,Escalón a 24 usuarios 3-2,text,true,,224,216,12,24,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-114,114
+1796090557114,265,GET catálogo,200,OK,Escalón a 24 usuarios 3-7,text,true,,227,150,12,24,http://127.0.0.1:8091/api/productos?q=Cuaderno+compacto,265,0,0,CAT-010,10
+1796090557412,1,POST carrito,201,Created,Escalón a 24 usuarios 3-1,text,true,,224,216,12,24,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-116,116
+1796090557140,288,GET catálogo,200,OK,Escalón a 24 usuarios 3-6,text,true,,228,151,12,24,http://127.0.0.1:8091/api/productos?q=Cuaderno+reciclado,288,0,0,CAT-011,11
+1796090557428,2,POST carrito,201,Created,Escalón a 24 usuarios 3-4,text,true,,224,216,12,24,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-110,110
+1796090557450,2,GET detalle,200,OK,Escalón a 24 usuarios 3-5,text,true,,220,132,12,24,http://127.0.0.1:8091/api/productos/1,2,0,0,CAT-001,1
+1796090557442,9,POST carrito,201,Created,Escalón a 12 usuarios 2-3,text,true,,224,216,8,24,http://127.0.0.1:8091/api/carrito,9,0,0,CAT-119,119
+1796090557461,1,GET catálogo,503,Service Unavailable,Escalón a 4 usuarios 1-3,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",221,144,4,24,http://127.0.0.1:8091/api/productos?q=Pluma+verde,1,0,0,CAT-015,SIN_ID
+1796090557469,0,GET detalle,200,OK,Escalón a 12 usuarios 2-8,text,true,,220,132,8,24,http://127.0.0.1:8091/api/productos/2,0,0,0,CAT-002,2
+1796090557219,259,GET catálogo,200,OK,Escalón a 12 usuarios 2-4,text,true,,227,150,8,24,http://127.0.0.1:8091/api/productos?q=Cuaderno+metalico,259,0,0,CAT-012,12
+1796090557491,1,GET detalle,200,OK,Escalón a 4 usuarios 1-1,text,true,,220,132,4,24,http://127.0.0.1:8091/api/productos/5,1,0,0,CAT-005,5
+1796090557506,1,GET catálogo,503,Service Unavailable,Escalón a 4 usuarios 1-4,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",221,150,4,24,http://127.0.0.1:8091/api/productos?q=Pluma+profesional,1,0,0,CAT-021,SIN_ID
+1796090557369,159,GET catálogo,200,OK,Escalón a 12 usuarios 2-6,text,true,,922,138,8,24,http://127.0.0.1:8091/api/productos?q=Pluma,159,0,0,CAT-013,13
+1796090557542,1,GET detalle,200,OK,Escalón a 4 usuarios 1-2,text,true,,227,132,4,24,http://127.0.0.1:8091/api/productos/9,1,0,0,CAT-009,9
+1796090557558,1,GET detalle,200,OK,Escalón a 24 usuarios 3-10,text,true,,222,132,12,24,http://127.0.0.1:8091/api/productos/6,1,0,0,CAT-006,6
+1796090557564,1,GET detalle,200,OK,Escalón a 24 usuarios 3-8,text,true,,221,132,12,24,http://127.0.0.1:8091/api/productos/4,1,0,0,CAT-004,4
+1796090557382,192,GET catálogo,200,OK,Escalón a 24 usuarios 3-11,text,true,,220,143,12,24,http://127.0.0.1:8091/api/productos?q=Pluma+rojo,192,0,0,CAT-014,14
+1796090557603,2,POST carrito,201,Created,Escalón a 24 usuarios 3-12,text,true,,221,214,12,24,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-003,3
+1796090557392,228,GET catálogo,200,OK,Escalón a 24 usuarios 3-3,text,true,,221,144,12,24,http://127.0.0.1:8091/api/productos?q=Pluma+negro,228,0,0,CAT-016,16
+1796090557620,1,GET detalle,200,OK,Escalón a 24 usuarios 3-7,text,true,,225,133,12,24,http://127.0.0.1:8091/api/productos/10,1,0,0,CAT-010,10
+1796090557420,250,GET catálogo,200,OK,Escalón a 12 usuarios 2-1,text,true,,222,145,8,24,http://127.0.0.1:8091/api/productos?q=Pluma+blanco,250,0,0,CAT-018,18
+1796090557672,1,GET detalle,200,OK,Escalón a 12 usuarios 2-4,text,true,,225,133,8,24,http://127.0.0.1:8091/api/productos/12,1,0,0,CAT-012,12
+1796090557424,296,GET catálogo,200,OK,Escalón a 12 usuarios 2-2,text,true,,220,143,8,24,http://127.0.0.1:8091/api/productos?q=Pluma+gris,296,0,0,CAT-017,17
+1796090557749,2,GET catálogo,503,Service Unavailable,Escalón a 24 usuarios 3-4,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",221,144,12,24,http://127.0.0.1:8091/api/productos?q=Calculadora,2,0,0,CAT-025,SIN_ID
+1796090557755,0,GET detalle,200,OK,Escalón a 24 usuarios 3-6,text,true,,226,133,12,24,http://127.0.0.1:8091/api/productos/11,0,0,0,CAT-011,11
+1796090557427,343,GET catálogo,200,OK,Escalón a 12 usuarios 2-7,text,true,,223,146,8,24,http://127.0.0.1:8091/api/productos?q=Pluma+escolar,343,0,0,CAT-020,20
+1796090557785,2,GET detalle,200,OK,Escalón a 24 usuarios 3-11,text,true,,218,133,12,24,http://127.0.0.1:8091/api/productos/14,2,0,0,CAT-014,14
+1796090557802,2,POST carrito,201,Created,Escalón a 24 usuarios 3-8,text,true,,221,214,12,24,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-004,4
+1796090557807,2,GET catálogo,503,Service Unavailable,Escalón a 24 usuarios 3-12,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",221,152,12,24,http://127.0.0.1:8091/api/productos?q=Calculadora+escolar,2,0,0,CAT-032,SIN_ID
+1796090557496,323,GET catálogo,200,OK,Escalón a 24 usuarios 3-9,text,true,,223,146,12,24,http://127.0.0.1:8091/api/productos?q=Pluma+mediano,323,0,0,CAT-019,19
+1796090557857,1,GET catálogo,503,Service Unavailable,Escalón a 24 usuarios 3-7,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",221,156,12,24,http://127.0.0.1:8091/api/productos?q=Calculadora+profesional,1,0,0,CAT-033,SIN_ID
+1796090557594,271,GET catálogo,200,OK,Escalón a 12 usuarios 2-5,text,true,,224,147,8,24,http://127.0.0.1:8091/api/productos?q=Pluma+compacto,271,0,0,CAT-022,22
+1796090557864,1,POST carrito,201,Created,Escalón a 24 usuarios 3-5,text,true,,221,214,12,24,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-001,1
+1796090557891,1,GET catálogo,503,Service Unavailable,Escalón a 4 usuarios 1-4,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",221,151,4,24,http://127.0.0.1:8091/api/productos?q=Calculadora+blanco,1,0,0,CAT-030,SIN_ID
+1796090557906,1,GET detalle,200,OK,Escalón a 12 usuarios 2-6,text,true,,218,133,8,24,http://127.0.0.1:8091/api/productos/13,1,0,0,CAT-013,13
+1796090557915,0,GET detalle,200,OK,Escalón a 24 usuarios 3-3,text,true,,219,133,12,24,http://127.0.0.1:8091/api/productos/16,0,0,0,CAT-016,16
+1796090557703,212,GET catálogo,200,OK,Escalón a 12 usuarios 2-8,text,true,,227,150,8,24,http://127.0.0.1:8091/api/productos?q=Calculadora+negro,212,0,0,CAT-028,28
+1796090557916,0,GET detalle,200,OK,Escalón a 12 usuarios 2-1,text,true,,220,133,8,24,http://127.0.0.1:8091/api/productos/18,0,0,0,CAT-018,18
+1796090557717,245,GET catálogo,200,OK,Escalón a 4 usuarios 1-1,text,true,,226,149,4,24,http://127.0.0.1:8091/api/productos?q=Calculadora+gris,245,0,0,CAT-029,29
+1796090557962,1,POST carrito,201,Created,Escalón a 24 usuarios 3-10,text,true,,221,214,12,24,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-006,6
+1796090557971,0,POST carrito,201,Created,Escalón a 24 usuarios 3-6,text,true,,223,215,12,24,http://127.0.0.1:8091/api/carrito,0,0,0,CAT-011,11
+1796090557729,280,GET catálogo,200,OK,Escalón a 24 usuarios 3-1,text,true,,224,147,12,24,http://127.0.0.1:8091/api/productos?q=Pluma+metalico,280,0,0,CAT-024,24
+1796090558040,1,GET detalle,200,OK,Escalón a 12 usuarios 2-2,text,true,,218,133,8,24,http://127.0.0.1:8091/api/productos/17,1,0,0,CAT-017,17
+1796090558048,1,GET detalle,200,OK,Escalón a 12 usuarios 2-7,text,true,,221,133,8,24,http://127.0.0.1:8091/api/productos/20,1,0,0,CAT-020,20
+1796090557730,329,GET catálogo,200,OK,Escalón a 24 usuarios 3-2,text,true,,225,148,12,24,http://127.0.0.1:8091/api/productos?q=Pluma+reciclado,329,0,0,CAT-023,23
+1796090558089,1,GET detalle,200,OK,Escalón a 24 usuarios 3-9,text,true,,221,133,12,24,http://127.0.0.1:8091/api/productos/19,1,0,0,CAT-019,19
+1796090557802,306,GET catálogo,200,OK,Escalón a 12 usuarios 2-3,text,true,,226,149,8,24,http://127.0.0.1:8091/api/productos?q=Calculadora+rojo,306,0,0,CAT-026,26
+1796090558112,1,GET detalle,200,OK,Escalón a 12 usuarios 2-8,text,true,,225,133,8,24,http://127.0.0.1:8091/api/productos/28,1,0,0,CAT-028,28
+1796090558146,1,GET catálogo,503,Service Unavailable,Escalón a 24 usuarios 3-5,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",221,146,12,24,http://127.0.0.1:8091/api/productos?q=Mochila+negro,1,0,0,CAT-040,SIN_ID
+1796090557825,328,GET catálogo,200,OK,Escalón a 4 usuarios 1-3,text,true,,227,150,4,24,http://127.0.0.1:8091/api/productos?q=Calculadora+verde,328,0,0,CAT-027,27
+1796090558170,1,GET catálogo,503,Service Unavailable,Escalón a 24 usuarios 3-3,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",221,148,12,24,http://127.0.0.1:8091/api/productos?q=Mochila+mediano,1,0,0,CAT-043,SIN_ID
+1796090558188,1,GET catálogo,503,Service Unavailable,Escalón a 24 usuarios 3-12,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",221,145,12,24,http://127.0.0.1:8091/api/productos?q=Mochila+rojo,1,0,0,CAT-038,SIN_ID
+1796090557886,317,GET catálogo,200,OK,Escalón a 4 usuarios 1-2,text,true,,229,152,4,24,http://127.0.0.1:8091/api/productos?q=Calculadora+mediano,317,0,0,CAT-031,31
+1796090557988,263,GET catálogo,200,OK,Escalón a 12 usuarios 2-4,text,true,,230,153,8,24,http://127.0.0.1:8091/api/productos?q=Calculadora+compacto,263,0,0,CAT-034,34
+1796090558262,1,GET detalle,200,OK,Escalón a 12 usuarios 2-5,text,true,,222,133,8,24,http://127.0.0.1:8091/api/productos/22,1,0,0,CAT-022,22
+1796090558285,2,GET catálogo,503,Service Unavailable,Escalón a 12 usuarios 2-1,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",221,148,8,24,http://127.0.0.1:8091/api/productos?q=Mochila+escolar,2,0,0,CAT-044,SIN_ID
+1796090558289,1,GET catálogo,503,Service Unavailable,Escalón a 12 usuarios 2-7,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",221,149,8,24,http://127.0.0.1:8091/api/productos?q=Mochila+metalico,1,0,0,CAT-048,SIN_ID
+1796090558018,283,GET catálogo,200,OK,Escalón a 24 usuarios 3-11,text,true,,230,153,12,24,http://127.0.0.1:8091/api/productos?q=Calculadora+metalico,283,0,0,CAT-036,36
+1796090558300,2,GET detalle,200,OK,Escalón a 12 usuarios 2-3,text,true,,224,133,8,24,http://127.0.0.1:8091/api/productos/26,2,0,0,CAT-026,26
+1796090558334,1,GET detalle,200,OK,Escalón a 4 usuarios 1-1,text,true,,224,133,4,24,http://127.0.0.1:8091/api/productos/29,1,0,0,CAT-029,29
+1796090558343,1,GET catálogo,503,Service Unavailable,Escalón a 24 usuarios 3-10,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",221,152,12,24,http://127.0.0.1:8091/api/productos?q=Mochila+profesional,1,0,0,CAT-045,SIN_ID
+1796090558086,264,GET catálogo,200,OK,Escalón a 24 usuarios 3-8,text,true,,946,140,12,24,http://127.0.0.1:8091/api/productos?q=Mochila,264,0,0,CAT-037,37
+1796090558351,1,GET detalle,200,OK,Escalón a 24 usuarios 3-1,text,true,,222,133,12,24,http://127.0.0.1:8091/api/productos/24,1,0,0,CAT-024,24
+1796090558374,1,POST carrito,201,Created,Escalón a 24 usuarios 3-9,text,true,,223,215,12,24,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-019,19
+1796090558378,1,GET detalle,200,OK,Escalón a 4 usuarios 1-3,text,true,,225,133,4,24,http://127.0.0.1:8091/api/productos/27,0,0,0,CAT-027,27
+1796090558385,1,POST carrito,201,Created,Escalón a 12 usuarios 2-8,text,true,,222,215,8,24,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-028,28
+1796090558113,285,GET catálogo,200,OK,Escalón a 12 usuarios 2-6,text,true,,224,147,8,24,http://127.0.0.1:8091/api/productos?q=Mochila+blanco,285,0,0,CAT-042,42
+1796090558430,2,GET detalle,200,OK,Escalón a 24 usuarios 3-2,text,true,,223,133,12,24,http://127.0.0.1:8091/api/productos/23,2,0,0,CAT-023,23
+1796090558136,308,GET catálogo,200,OK,Escalón a 24 usuarios 3-4,text,true,,231,154,12,24,http://127.0.0.1:8091/api/productos?q=Calculadora+reciclado,308,0,0,CAT-035,35
+1796090558448,1,GET detalle,200,OK,Escalón a 4 usuarios 1-2,text,true,,227,133,4,24,http://127.0.0.1:8091/api/productos/31,1,0,0,CAT-031,31
+1796090558493,2,GET detalle,200,OK,Escalón a 24 usuarios 3-11,text,true,,228,133,12,24,http://127.0.0.1:8091/api/productos/36,2,0,0,CAT-036,36
+1796090558153,342,GET catálogo,200,OK,Escalón a 24 usuarios 3-7,text,true,,223,146,12,24,http://127.0.0.1:8091/api/productos?q=Mochila+verde,342,0,0,CAT-039,39
+1796090558536,0,POST carrito,201,Created,Escalón a 4 usuarios 1-1,text,true,,223,215,4,24,http://127.0.0.1:8091/api/carrito,0,0,0,CAT-029,29
+1796090558258,283,GET catálogo,200,OK,Escalón a 12 usuarios 2-2,text,true,,227,150,8,24,http://127.0.0.1:8091/api/productos?q=Mochila+reciclado,283,0,0,CAT-047,47
+1796090558544,0,GET detalle,200,OK,Escalón a 12 usuarios 2-4,text,true,,228,133,8,24,http://127.0.0.1:8091/api/productos/34,0,0,0,CAT-034,34
+1796090558262,330,GET catálogo,200,OK,Escalón a 4 usuarios 1-4,text,true,,222,145,4,24,http://127.0.0.1:8091/api/productos?q=Mochila+gris,330,0,0,CAT-041,41
+1796090558606,1,POST carrito,201,Created,Escalón a 12 usuarios 2-5,text,true,,223,215,8,24,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-022,22
+1796090558336,304,GET catálogo,200,OK,Escalón a 24 usuarios 3-5,text,true,,958,141,12,24,http://127.0.0.1:8091/api/productos?q=Acuarela,304,0,0,CAT-049,49
+1796090558641,1,POST carrito,201,Created,Escalón a 4 usuarios 1-2,text,true,,223,215,4,24,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-031,31
+1796090558679,1,GET detalle,200,OK,Escalón a 24 usuarios 3-8,text,true,,220,133,12,24,http://127.0.0.1:8091/api/productos/37,1,0,0,CAT-037,37
+1796090558394,293,GET catálogo,200,OK,Escalón a 24 usuarios 3-6,text,true,,226,149,12,24,http://127.0.0.1:8091/api/productos?q=Mochila+compacto,293,0,0,CAT-046,46
+1796090558692,1,POST carrito,201,Created,Escalón a 24 usuarios 3-11,text,true,,222,215,12,24,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-036,36
+1796090558438,299,GET catálogo,200,OK,Escalón a 24 usuarios 3-3,text,true,,223,146,12,24,http://127.0.0.1:8091/api/productos?q=Acuarela+rojo,299,0,0,CAT-050,50
+1796090558756,1,GET detalle,200,OK,Escalón a 12 usuarios 2-6,text,true,,222,133,8,24,http://127.0.0.1:8091/api/productos/42,1,0,0,CAT-042,42
+1796090558760,0,GET catálogo,503,Service Unavailable,Escalón a 4 usuarios 1-1,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",221,150,4,24,http://127.0.0.1:8091/api/productos?q=Acuarela+metalico,0,0,0,CAT-060,SIN_ID
+1796090558773,1,GET detalle,200,OK,Escalón a 24 usuarios 3-7,text,true,,221,133,12,24,http://127.0.0.1:8091/api/productos/39,1,0,0,CAT-039,39
+1796090558775,0,GET catálogo,503,Service Unavailable,Escalón a 24 usuarios 3-1,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",221,149,12,24,http://127.0.0.1:8091/api/productos?q=Acuarela+escolar,0,0,0,CAT-056,SIN_ID
+1796090558784,1,GET catálogo,503,Service Unavailable,Escalón a 24 usuarios 3-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",221,151,12,24,http://127.0.0.1:8091/api/productos?q=Acuarela+reciclado,0,0,0,CAT-059,SIN_ID
+1796090558519,267,GET catálogo,200,OK,Escalón a 12 usuarios 2-1,text,true,,224,147,8,24,http://127.0.0.1:8091/api/productos?q=Acuarela+negro,267,0,0,CAT-052,52
+1796090558792,1,POST carrito,201,Created,Escalón a 4 usuarios 1-3,text,true,,223,215,4,24,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-027,27
+1796090558796,0,GET detalle,200,OK,Escalón a 4 usuarios 1-4,text,true,,220,133,4,24,http://127.0.0.1:8091/api/productos/41,0,0,0,CAT-041,41
+1796090558820,1,GET detalle,200,OK,Escalón a 24 usuarios 3-4,text,true,,229,133,12,24,http://127.0.0.1:8091/api/productos/35,1,0,0,CAT-035,35
+1796090558541,291,GET catálogo,200,OK,Escalón a 24 usuarios 3-12,text,true,,224,147,12,24,http://127.0.0.1:8091/api/productos?q=Acuarela+verde,291,0,0,CAT-051,51
+1796090558863,1,GET detalle,200,OK,Escalón a 12 usuarios 2-2,text,true,,225,133,8,24,http://127.0.0.1:8091/api/productos/47,1,0,0,CAT-047,47
+1796090558636,241,GET catálogo,200,OK,Escalón a 12 usuarios 2-3,text,true,,225,148,8,24,http://127.0.0.1:8091/api/productos?q=Acuarela+blanco,241,0,0,CAT-054,54
+1796090558894,1,GET detalle,200,OK,Escalón a 24 usuarios 3-5,text,true,,221,133,12,24,http://127.0.0.1:8091/api/productos/49,1,0,0,CAT-049,49
+1796090558641,287,GET catálogo,200,OK,Escalón a 12 usuarios 2-8,text,true,,227,150,8,24,http://127.0.0.1:8091/api/productos?q=Acuarela+compacto,287,0,0,CAT-058,58
+1796090558969,1,POST carrito,201,Created,Escalón a 12 usuarios 2-4,text,true,,223,215,8,24,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-034,34
+1796090558677,299,GET catálogo,200,OK,Escalón a 12 usuarios 2-7,text,true,,223,146,8,24,http://127.0.0.1:8091/api/productos?q=Acuarela+gris,299,0,0,CAT-053,53
+1796090558980,2,POST carrito,201,Created,Escalón a 4 usuarios 1-4,text,true,,223,215,4,24,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-041,41
+1796090558997,1,POST carrito,201,Created,Escalón a 12 usuarios 2-6,text,true,,223,215,8,24,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-042,42
+1796090559000,0,GET detalle,200,OK,Escalón a 12 usuarios 2-1,text,true,,222,133,8,24,http://127.0.0.1:8091/api/productos/52,0,0,0,CAT-052,52
+1796090559004,0,GET catálogo,503,Service Unavailable,Escalón a 4 usuarios 1-1,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",221,146,4,24,http://127.0.0.1:8091/api/productos?q=Marcador+gris,0,0,0,CAT-065,SIN_ID
+1796090559016,0,GET catálogo,503,Service Unavailable,Escalón a 4 usuarios 1-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",221,146,4,24,http://127.0.0.1:8091/api/productos?q=Marcador+rojo,0,0,0,CAT-062,SIN_ID
+1796090559020,0,GET detalle,200,OK,Escalón a 24 usuarios 3-6,text,true,,224,133,12,24,http://127.0.0.1:8091/api/productos/46,0,0,0,CAT-046,46
+1796090558728,298,GET catálogo,200,OK,Escalón a 24 usuarios 3-9,text,true,,230,153,12,24,http://127.0.0.1:8091/api/productos?q=Acuarela+profesional,298,0,0,CAT-057,57
+1796090558758,317,GET catálogo,200,OK,Escalón a 24 usuarios 3-10,text,true,,226,149,12,24,http://127.0.0.1:8091/api/productos?q=Acuarela+mediano,317,0,0,CAT-055,55
+1796090559080,1,GET detalle,200,OK,Escalón a 12 usuarios 2-3,text,true,,223,133,8,24,http://127.0.0.1:8091/api/productos/54,1,0,0,CAT-054,54
+1796090559101,1,GET detalle,200,OK,Escalón a 24 usuarios 3-3,text,true,,221,133,12,24,http://127.0.0.1:8091/api/productos/50,1,0,0,CAT-050,50
+1796090559108,1,POST carrito,201,Created,Escalón a 24 usuarios 3-7,text,true,,223,215,12,24,http://127.0.0.1:8091/api/carrito,1,0,0,CAT-039,39
+1796090558886,234,GET catálogo,200,OK,Escalón a 24 usuarios 3-8,text,true,,224,147,12,24,http://127.0.0.1:8091/api/productos?q=Marcador+verde,234,0,0,CAT-063,63
+1796090559144,1,GET detalle,200,OK,Escalón a 24 usuarios 3-12,text,true,,222,133,12,24,http://127.0.0.1:8091/api/productos/51,1,0,0,CAT-051,51
+1796090559148,1,GET detalle,200,OK,Escalón a 12 usuarios 2-8,text,true,,225,133,8,24,http://127.0.0.1:8091/api/productos/58,0,0,0,CAT-058,58
+1796090558935,236,GET catálogo,200,OK,Escalón a 24 usuarios 3-11,text,true,,225,147,12,24,http://127.0.0.1:8091/api/productos?q=Marcador+negro,236,0,0,CAT-064,64
+1796090559178,2,POST carrito,201,Created,Escalón a 12 usuarios 2-2,text,true,,223,215,8,24,http://127.0.0.1:8091/api/carrito,2,0,0,CAT-047,47
+1796090559200,1,GET detalle,200,OK,Escalón a 12 usuarios 2-7,text,true,,221,133,8,24,http://127.0.0.1:8091/api/productos/53,1,0,0,CAT-053,53
+1796090558969,252,GET catálogo,200,OK,Escalón a 12 usuarios 2-5,text,true,,967,141,8,24,http://127.0.0.1:8091/api/productos?q=Marcador,252,0,0,CAT-061,61
+1796090558984,287,GET catálogo,200,OK,Escalón a 4 usuarios 1-3,text,true,,227,149,2,20,http://127.0.0.1:8091/api/productos?q=Marcador+escolar,287,0,0,CAT-068,68
+1796090558987,334,GET catálogo,200,OK,Escalón a 24 usuarios 3-2,text,true,,227,149,11,17,http://127.0.0.1:8091/api/productos?q=Marcador+mediano,334,0,0,CAT-067,67
+1796090559053,316,GET catálogo,200,OK,Escalón a 24 usuarios 3-1,text,true,,226,148,8,12,http://127.0.0.1:8091/api/productos?q=Marcador+blanco,316,0,0,CAT-066,66
+1796090559174,245,GET catálogo,200,OK,Escalón a 24 usuarios 3-5,text,true,,228,150,5,7,http://127.0.0.1:8091/api/productos?q=Marcador+compacto,245,0,0,CAT-070,70
+1796090559183,286,GET catálogo,200,OK,Escalón a 24 usuarios 3-4,text,true,,231,153,3,5,http://127.0.0.1:8091/api/productos?q=Marcador+profesional,286,0,0,CAT-069,69
