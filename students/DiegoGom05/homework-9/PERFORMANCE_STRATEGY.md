@@ -292,14 +292,14 @@ A run is discarded and repeated if:
 
 ## 6. Test Environment
 
-| Item            | Value                                                             |
-| --------------- | ----------------------------------------------------------------- |
-| Application URL | https://jsonplaceholder.typicode.com                              |
-| JMeter version  | _TBD_                                                             |
-| JMeter plugins  | Plugins Manager · Custom Thread Groups · AutoStop Listener        |
-| Java version    | _TBD_                                                             |
-| Test machine    | _TBD (CPU, RAM, OS)_                                              |
-| Network         | _TBD (Wi-Fi or Ethernet; download/upload Mbps from a speed test)_ |
+| Item            | Value                                                           |
+| --------------- | --------------------------------------------------------------- |
+| Application URL | https://jsonplaceholder.typicode.com                            |
+| JMeter version  | 5.6.3                                                           |
+| JMeter plugins  | Plugins Manager · Custom Thread Groups · AutoStop Listener      |
+| Java version    | 21.0.9 LTS                                                      |
+| Test machine    | AMD Ryzen 5 6600H (6C/12T), 16 GB RAM, Windows 11 Home          |
+| Network         | Wi-Fi 6 (speed test not recorded; see PERFORMANCE_REPORT.md §2) |
 
 ---
 
