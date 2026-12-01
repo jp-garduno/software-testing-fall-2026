@@ -164,15 +164,15 @@ One JMeter iteration = one user visit. Every visit lists posts and reads one; so
 
 ```
 User Workflow: Browse, Read and Contribute
- 1. GET  /posts                 (list)       - 100% of sessions
+ 1. GET  /posts                 (list)       - 100% of sessions   → picks a random post from the response
  2. Think time: 2–5 seconds
- 3. GET  /posts/{id}            (detail)     - 100% of sessions
+ 3. GET  /posts/{id}            (detail)     - 100% of sessions   → id = the post picked in step 1
  4. Think time: 3–8 seconds
  5. GET  /posts/{id}/comments   (comments)   -  60% of sessions
  6. Think time: 2–5 seconds
- 7. POST /posts                 (create)     -  20% of sessions
+ 7. POST /posts                 (create)     -  20% of sessions   → body from the CSV
  8. Think time: 2–4 seconds
- 9. PUT  /posts/{id}            (update)     -  10% of sessions
+ 9. PUT  /posts/{id}            (update)     -  10% of sessions   → edits the post read in step 3
 10. Think time: 2–4 seconds
 ```
 
@@ -193,9 +193,20 @@ Steps 5, 7 and 9 (each with its think time) sit inside Throughput Controllers se
 
 ### 3.3 Test data
 
-- File: `jmeter/data/posts.csv`, ≥ 100 rows with columns `postId` (1–100), `userId` (1–10), `title`, `body`
+- File: `jmeter/data/posts.csv`, 150 rows with columns `postId` (1–100), `userId` (1–10), `title`, `body`
 - CSV Data Set Config: shared by all threads, recycle on end of file
-- `{id}` in E2, E3 and E5 comes from `postId`; POST and PUT bodies use `userId`, `title` and `body`
+- POST bodies use `userId`, `title` and `body` from the CSV; the PUT body uses the CSV `body`
+- `postId`, `userId` and `title` are also the fallback values if a correlation (§3.5) finds nothing
+
+### 3.5 Correlation (dynamic data)
+
+Like a real user, each session works with data it receives from the API instead of hard-coded values. JSON Extractors capture values from one response and reuse them in the next requests:
+
+| Variable         | Extracted from    | JSONPath                 | Reused in                                                        | Fallback     |
+| ---------------- | ----------------- | ------------------------ | ---------------------------------------------------------------- | ------------ |
+| `selectedPostId` | GET `/posts`      | `$[*].id` (random match) | GET `/posts/{id}`, GET `/posts/{id}/comments`, PUT `/posts/{id}` | CSV `postId` |
+| `postOwnerId`    | GET `/posts/{id}` | `$.userId`               | PUT body `userId`                                                | CSV `userId` |
+| `currentTitle`   | GET `/posts/{id}` | `$.title`                | PUT body `title` (+ " (edited)")                                 | CSV `title`  |
 
 ### 3.4 Request configuration
 

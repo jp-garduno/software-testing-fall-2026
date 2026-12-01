@@ -1,1 +1,16 @@
+# JMeter log (se crea en la carpeta desde donde se abre JMeter)
 jmeter.log
+*.log
+
+# Corridas individuales de la prueba de carga (run_tests.sh).
+# La corrida representativa se copia a load_test_results.jtl / load_test_report/,
+# que son los que se entregan.
+results/load_test_run*_results.jtl
+results/load_test_run*_report/
+
+# Archivos del sistema y de editores
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
