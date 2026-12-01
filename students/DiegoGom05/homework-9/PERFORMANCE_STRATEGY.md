@@ -260,7 +260,7 @@ A run is discarded and repeated if:
 
 ## 5. Execution Approach
 
-1. **Smoke test** before each test: 1 user, 1 iteration in the GUI with View Results Tree, to check status codes, payloads and caching headers.
+1. **Smoke test** before each test: 1 user for 30 s in the GUI (`-Jthreads=1 -Jrampup=1 -Jduration=30`) with View Results Tree, to check status codes, payloads and caching headers.
 2. **Run in CLI (non-GUI) mode** and generate the HTML report:
 
    ```bash
@@ -272,7 +272,7 @@ A run is discarded and repeated if:
 
    The 10-second granularity is required to measure recovery times shorter than 60 s (the report's default granularity is 1 minute).
 
-3. **Listeners:** View Results Tree stays in every plan (required) but is disabled during CLI runs to save memory.
+3. **Listeners:** View Results Tree stays enabled in every plan (required) for GUI smoke tests. In CLI runs there is no GUI and it writes no file, so it adds no load.
 4. **Clean data:** delete old `.jtl` files and report folders before each run.
 5. **Cool-down:** at least 10 minutes between runs, for consistent results and as a courtesy to the public API.
 6. **Record conditions** for every run: date and time, network type and measured bandwidth.
