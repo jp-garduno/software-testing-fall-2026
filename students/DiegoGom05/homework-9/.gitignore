@@ -14,3 +14,11 @@ desktop.ini
 .DS_Store
 .vscode/
 .idea/
+
+# Los .jtl pesan más que el límite del hook check-added-large-files (1000 KB).
+# Se entregan comprimidos (results/*.jtl.gz); descomprimir con: gunzip -k results/<test>_results.jtl.gz
+results/*.jtl
+
+# El .gitignore raíz ignora dist/, pero los reportes HTML de JMeter necesitan
+# jQuery y Bootstrap de sbadmin2-1.0.7/bower_components/*/dist/
+!results/*_report/**/dist/
