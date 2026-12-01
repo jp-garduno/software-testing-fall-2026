@@ -1,0 +1,24 @@
+{
+  "test": "stress",
+  "started_ms": 1796088792697,
+  "wall_seconds": 534.3,
+  "properties": {},
+  "exit_criterion": {
+    "stopped_at_ms": 1796089315128,
+    "breach_started_ms": 1796089300071,
+    "window_error_rate": 0.4448
+  },
+  "after_test": {
+    "server_process_alive": true,
+    "/health": {
+      "status": 200,
+      "ms": 3.5
+    },
+    "/posts/1/comments": {
+      "status": 200,
+      "ms": 18.6
+    }
+  },
+  "cpu_pinning": true,
+  "python": "3.13.18"
+}

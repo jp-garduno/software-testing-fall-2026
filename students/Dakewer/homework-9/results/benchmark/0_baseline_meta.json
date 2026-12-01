@@ -1,0 +1,23 @@
+{
+  "test": "0_baseline",
+  "started_ms": 1796088597039,
+  "wall_seconds": 46.5,
+  "properties": {
+    "users": 20,
+    "duration": 40
+  },
+  "exit_criterion": null,
+  "after_test": {
+    "server_process_alive": true,
+    "/health": {
+      "status": 200,
+      "ms": 2.2
+    },
+    "/posts/1/comments": {
+      "status": 200,
+      "ms": 17.9
+    }
+  },
+  "cpu_pinning": true,
+  "python": "3.13.18"
+}
