@@ -29,9 +29,9 @@ homework-9/
 │   ├── spike_test.jmx
 │   └── data/posts.csv           # 150 rows of test data
 ├── results/
-│   ├── load_test_results.jtl    + load_test_report/    (HTML)
-│   ├── stress_test_results.jtl  + stress_test_report/  (HTML)
-│   ├── spike_test_results.jtl   + spike_test_report/   (HTML)
+│   ├── load_test_results.jtl.gz    + load_test_report/    (HTML)
+│   ├── stress_test_results.jtl.gz  + stress_test_report/  (HTML)
+│   ├── spike_test_results.jtl.gz   + spike_test_report/   (HTML)
 │   ├── resource_monitor.csv     # client CPU / memory / network during stress + spike
 │   └── run_log.txt              # start/end time of every run
 └── screenshots/                 # Aggregate Report and dashboard graphs
@@ -83,7 +83,8 @@ JMETER=/path/to/jmeter bash run_tests.sh                   # if JMeter is not fo
 
 The script deletes old results of the same test, runs JMeter, generates the HTML report, and logs every step to
 `results/run_log.txt`. The load runs are saved as `load_test_run{1,2,3}_*` (git-ignored). Copy the representative
-run to `results/load_test_results.jtl` and `results/load_test_report/`.
+run to `results/load_test_results.jtl` and `results/load_test_report/`, then compress the results before committing:
+`gzip -9 -k -f results/*_test_results.jtl` (plain `.jtl` files are git-ignored).
 
 ### One test by hand
 
@@ -115,7 +116,11 @@ Run it with the green ▶ button and check the **View Results Tree** listener.
 
 ### Regenerating a report from an existing `.jtl`
 
+The `.jtl` files are committed gzip-compressed (`*.jtl.gz`) because they are larger than the repository's 1,000 KB
+file limit. Decompress them first:
+
 ```bash
+gunzip -k results/stress_test_results.jtl.gz
 jmeter -g results/stress_test_results.jtl -o results/stress_test_report \
        -Jjmeter.reportgenerator.overall_granularity=10000
 ```
@@ -126,7 +131,7 @@ jmeter -g results/stress_test_results.jtl -o results/stress_test_report \
 
 - **HTML dashboards:** open `results/<test>_report/index.html` in a browser.
 - **Aggregate Report in the GUI:** open any plan, select the _Aggregate Report_ listener, click **Browse…** and load
-  a `.jtl` from `results/`. (Do not save the plan afterwards, or the file path is stored in the `.jmx`.)
+  a `.jtl` from `results/` (decompress the `.jtl.gz` first). (Do not save the plan afterwards, or the file path is stored in the `.jmx`.)
 
 ---
 

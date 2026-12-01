@@ -4,15 +4,18 @@ All tests ran on **2026-11-30** from the same laptop and Wi-Fi network, in JMete
 (see `results/run_log.txt`). Metrics below were computed from the `.jtl` files; the HTML dashboards in
 `results/*_report/` show the same data as graphs.
 
-| Test        | Start (local) | Duration | Samples | Result file                         | HTML report                   |
-| ----------- | ------------- | -------- | ------- | ----------------------------------- | ----------------------------- |
-| Load, run 1 | 20:17:40      | 360 s    | 7,908   | `results/load_test_results.jtl` (¹) | `results/load_test_report/`   |
-| Load, run 2 | 20:33:47      | 360 s    | 7,940   | not delivered (²)                   | not delivered (²)             |
-| Stress      | 20:51:57      | 459 s    | 45,258  | `results/stress_test_results.jtl`   | `results/stress_test_report/` |
-| Spike       | 21:09:44      | 420 s    | 15,549  | `results/spike_test_results.jtl`    | `results/spike_test_report/`  |
+| Test        | Start (local) | Duration | Samples | Result file                            | HTML report                   |
+| ----------- | ------------- | -------- | ------- | -------------------------------------- | ----------------------------- |
+| Load, run 1 | 20:17:40      | 360 s    | 7,908   | `results/load_test_results.jtl.gz` (¹) | `results/load_test_report/`   |
+| Load, run 2 | 20:33:47      | 360 s    | 7,940   | not delivered (²)                      | not delivered (²)             |
+| Stress      | 20:51:57      | 459 s    | 45,258  | `results/stress_test_results.jtl.gz`   | `results/stress_test_report/` |
+| Spike       | 21:09:44      | 420 s    | 15,549  | `results/spike_test_results.jtl.gz`    | `results/spike_test_report/`  |
 
 (¹) Run 1 is the representative run (byte-identical copy of `load_test_run1_results.jtl`).
 (²) Individual runs are kept locally but git-ignored (`.gitignore`); their numbers are included below.
+
+The `.jtl` files are delivered **gzip-compressed** because they exceed the repository's 1,000 KB file limit
+(pre-commit `check-added-large-files`). Decompress with `gunzip -k results/<test>_results.jtl.gz`.
 
 **Deviations from the strategy (§5):**
 
