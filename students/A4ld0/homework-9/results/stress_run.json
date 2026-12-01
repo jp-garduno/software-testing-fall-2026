@@ -1,0 +1,22 @@
+{
+  "startedAt": "2026-11-29T01:50:14.826Z",
+  "port": 8099,
+  "node": "v24.13.1",
+  "os": "win32 10.0.26200",
+  "cpu": "12th Gen Intel(R) Core(TM) i5-12450H",
+  "logicalCpus": 12,
+  "ramGiB": 15.69,
+  "singleHost": true,
+  "network": "IPv4 loopback",
+  "java": "openjdk version \"17.0.20\" 2026-07-21",
+  "jmeter": "5.6.3",
+  "cutoff": {
+    "windowStart": 40,
+    "rates": [
+      0.06286701208981002,
+      0.06147968044459882
+    ],
+    "signalAt": "2026-11-29T01:51:08.679Z"
+  },
+  "finishedAt": "2026-11-29T01:51:12.557Z"
+}

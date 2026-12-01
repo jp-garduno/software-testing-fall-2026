@@ -1,0 +1,6 @@
+{
+  "p95_ms": 1000,
+  "avg_ms": 500,
+  "error_pct": 1.0,
+  "throughput_rps": 2.0
+}

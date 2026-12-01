@@ -1,0 +1,20 @@
+{
+  "test": "load",
+  "started_ms": 1796088285778,
+  "wall_seconds": 309.3,
+  "properties": {},
+  "exit_criterion": null,
+  "after_test": {
+    "server_process_alive": true,
+    "/health": {
+      "status": 200,
+      "ms": 3.0
+    },
+    "/posts/1/comments": {
+      "status": 200,
+      "ms": 18.0
+    }
+  },
+  "cpu_pinning": true,
+  "python": "3.13.18"
+}

@@ -1,0 +1,24 @@
+# JMeter log (se crea en la carpeta desde donde se abre JMeter)
+jmeter.log
+*.log
+
+# Corridas individuales de la prueba de carga (run_tests.sh).
+# La corrida representativa se copia a load_test_results.jtl / load_test_report/,
+# que son los que se entregan.
+results/load_test_run*_results.jtl
+results/load_test_run*_report/
+
+# Archivos del sistema y de editores
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+
+# Los .jtl pesan más que el límite del hook check-added-large-files (1000 KB).
+# Se entregan comprimidos (results/*.jtl.gz); descomprimir con: gunzip -k results/<test>_results.jtl.gz
+results/*.jtl
+
+# El .gitignore raíz ignora dist/, pero los reportes HTML de JMeter necesitan
+# jQuery y Bootstrap de sbadmin2-1.0.7/bower_components/*/dist/
+!results/*_report/**/dist/

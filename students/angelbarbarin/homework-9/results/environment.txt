@@ -1,0 +1,8 @@
+﻿Fecha: 2026-11-30 10:18:43 -06:00
+SO: Microsoft Windows 11 Home Single Language 10.0.26200
+CPU: AMD Ryzen 5 5600H with Radeon Graphics (6 núcleos / 12 hilos)
+RAM: 7.4 GB
+Java: openjdk version "17.0.17" 2025-10-21
+Node: v24.19.0
+JMeter: 5.6.3 (C:\Users\angel\AppData\Local\apache-jmeter-5.6.3)
+HEAP JMeter: -Xms1g -Xmx2g -XX:MaxMetaspaceSize=256m
