@@ -1,0 +1,84 @@
+# Homework 9 bonus B (carloso222): CI performance gate.
+# Runs a short JMeter load test against JSONPlaceholder on every pull request
+# that changes the homework, fails the build when the performance budget is
+# broken or p95 regresses against the committed baseline, and uploads the
+# JMeter HTML report as an artifact.
+name: "HW9 performance gate (carloso222)"
+
+on:
+  pull_request:
+    paths:
+      - "students/carloso222/homework-9/**"
+      - ".github/workflows/carloso222-homework-9-performance.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: hw9-performance-carloso222-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  JMETER_VERSION: "5.6.3"
+  HW_DIR: students/carloso222/homework-9
+
+jobs:
+  load-test:
+    name: JMeter load test (10 users, 60 s)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: ${{ env.HW_DIR }}
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Cache JMeter
+        id: cache-jmeter
+        uses: actions/cache@v4
+        with:
+          path: ~/apache-jmeter-${{ env.JMETER_VERSION }}
+          key: jmeter-${{ env.JMETER_VERSION }}
+
+      - name: Download and verify JMeter
+        if: steps.cache-jmeter.outputs.cache-hit != 'true'
+        working-directory: ${{ runner.temp }}
+        run: |
+          base="https://archive.apache.org/dist/jmeter/binaries"
+          curl -fsSL -o jmeter.tgz "$base/apache-jmeter-${JMETER_VERSION}.tgz"
+          curl -fsSL -o jmeter.tgz.sha512 "$base/apache-jmeter-${JMETER_VERSION}.tgz.sha512"
+          echo "$(awk '{print tolower($1)}' jmeter.tgz.sha512)  jmeter.tgz" | sha512sum -c -
+          tar -xzf jmeter.tgz -C "$HOME"
+
+      - name: Run load test
+        run: bash scripts/run-tests.sh --ci --jmeter-home "$HOME/apache-jmeter-${JMETER_VERSION}"
+
+      # check_thresholds.py only needs the Python standard library
+      - name: Check performance budget and regression
+        run: >
+          python scripts/check_thresholds.py results/ci/ci_load_results.jtl
+          --p95-ms 500 --write-p95-ms 800 --max-error-pct 1
+          --baseline results/summary/load_summary.json --max-regression-pct 50
+
+      - name: Upload HTML report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: hw9-load-test-report
+          path: ${{ env.HW_DIR }}/results/ci/
+          if-no-files-found: warn
+          retention-days: 14

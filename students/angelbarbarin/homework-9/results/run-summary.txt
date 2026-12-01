@@ -1,0 +1,4 @@
+﻿load_test                muestras=   8300  errores=  0.00%  prom=   35.4 ms  p95=   59.0 ms  throughput=   28.0/s
+stress_test              muestras=  71373  errores= 47.09%  prom=  497.7 ms  p95=1,079.0 ms  throughput=  252.1/s
+spike_test               muestras=  13304  errores= 71.87%  prom=  706.4 ms  p95=1,029.0 ms  throughput=   74.7/s
+jsonplaceholder_load     muestras=    633  errores=  0.16%  prom=   78.0 ms  p95=  184.6 ms  throughput=    5.4/s

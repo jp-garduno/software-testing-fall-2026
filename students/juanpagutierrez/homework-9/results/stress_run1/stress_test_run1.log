@@ -1,0 +1,531 @@
+2026-11-30 12:12:43,396 INFO o.a.j.u.JMeterUtils: Setting Locale to en_EN
+2026-11-30 12:12:43,595 INFO o.a.j.JMeter: Loading user properties from: C:\Users\juanpa\AppData\Local\Temp\claude\8e3ba6ff129e7b4f\6aef8b90-76e3-4757-b843-f33843258a37\scratchpad\jm\apache-jmeter-5.6.3\bin\user.properties
+2026-11-30 12:12:43,596 INFO o.a.j.JMeter: Loading system properties from: C:\Users\juanpa\AppData\Local\Temp\claude\8e3ba6ff129e7b4f\6aef8b90-76e3-4757-b843-f33843258a37\scratchpad\jm\apache-jmeter-5.6.3\bin\system.properties
+2026-11-30 12:12:43,609 INFO o.a.j.JMeter: Copyright (c) 1998-2024 The Apache Software Foundation
+2026-11-30 12:12:43,610 INFO o.a.j.JMeter: Version 5.6.3
+2026-11-30 12:12:43,610 INFO o.a.j.JMeter: java.version=21.0.13.1
+2026-11-30 12:12:43,610 INFO o.a.j.JMeter: java.vm.name=OpenJDK 64-Bit Server VM
+2026-11-30 12:12:43,610 INFO o.a.j.JMeter: os.name=Windows 11
+2026-11-30 12:12:43,611 INFO o.a.j.JMeter: os.arch=amd64
+2026-11-30 12:12:43,611 INFO o.a.j.JMeter: os.version=10.0
+2026-11-30 12:12:43,611 INFO o.a.j.JMeter: file.encoding=UTF-8
+2026-11-30 12:12:43,611 INFO o.a.j.JMeter: java.awt.headless=true
+2026-11-30 12:12:43,611 INFO o.a.j.JMeter: Max memory     =1073741824
+2026-11-30 12:12:43,611 INFO o.a.j.JMeter: Available Processors =22
+2026-11-30 12:12:43,635 INFO o.a.j.JMeter: Default Locale=English (EN)
+2026-11-30 12:12:43,635 INFO o.a.j.JMeter: JMeter  Locale=English (EN)
+2026-11-30 12:12:43,635 INFO o.a.j.JMeter: JMeterHome=C:\Users\juanpa\AppData\Local\Temp\claude\8e3ba6ff129e7b4f\6aef8b90-76e3-4757-b843-f33843258a37\scratchpad\jm\apache-jmeter-5.6.3
+2026-11-30 12:12:43,635 INFO o.a.j.JMeter: user.dir  =C:\Users\juanpa\Documents\Pruebas\Tarea9\repo\students\juanpagutierrez\homework-9
+2026-11-30 12:12:43,636 INFO o.a.j.JMeter: PWD       =C:\Users\juanpa\Documents\Pruebas\Tarea9\repo\students\juanpagutierrez\homework-9
+2026-11-30 12:12:43,638 INFO o.a.j.JMeter: IP: <redacted> Name: LOADGEN FullName: <redacted>
+2026-11-30 12:12:43,656 INFO o.a.j.JMeter: Setting property 'jmeter.reportgenerator.outputdir' to:'C:\Users\juanpa\Documents\Pruebas\Tarea9\repo\students\juanpagutierrez\homework-9\results\stress_test_report'
+2026-11-30 12:12:43,659 INFO o.a.j.s.FileServer: Default base='C:\Users\juanpa\Documents\Pruebas\Tarea9\repo\students\juanpagutierrez\homework-9'
+2026-11-30 12:12:43,661 INFO o.a.j.s.FileServer: Set new base='C:\Users\juanpa\Documents\Pruebas\Tarea9\repo\students\juanpagutierrez\homework-9\jmeter'
+2026-11-30 12:12:43,947 INFO o.a.j.s.SaveService: Testplan (JMX) version: 2.2. Testlog (JTL) version: 2.2
+2026-11-30 12:12:43,990 INFO o.a.j.s.SaveService: Using SaveService properties version 5.0
+2026-11-30 12:12:43,994 INFO o.a.j.s.SaveService: Using SaveService properties file encoding UTF-8
+2026-11-30 12:12:44,001 INFO o.a.j.s.SaveService: Loading file: jmeter\stress_test.jmx
+2026-11-30 12:12:44,114 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/html is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-11-30 12:12:44,116 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xhtml+xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-11-30 12:12:44,116 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-11-30 12:12:44,116 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-11-30 12:12:44,116 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/vnd.wap.wml is org.apache.jmeter.protocol.http.parser.RegexpHTMLParser
+2026-11-30 12:12:44,116 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/css is org.apache.jmeter.protocol.http.parser.CssParser
+2026-11-30 12:12:44,271 INFO o.a.j.JMeter: Creating summariser <summary>
+2026-11-30 12:12:44,278 INFO o.a.j.r.d.ReportGenerator: ReportGenerator will use for Parsing the separator: ','
+2026-11-30 12:12:44,278 INFO o.a.j.r.d.ReportGenerator: Will generate report at end of test from  results file: results/stress_test_results.jtl
+2026-11-30 12:12:44,278 INFO o.a.j.r.d.ReportGenerator: Reading report generator properties from: C:\Users\juanpa\AppData\Local\Temp\claude\8e3ba6ff129e7b4f\6aef8b90-76e3-4757-b843-f33843258a37\scratchpad\jm\apache-jmeter-5.6.3\bin\reportgenerator.properties
+2026-11-30 12:12:44,279 INFO o.a.j.r.d.ReportGenerator: Merging with JMeter properties
+2026-11-30 12:12:44,284 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.temp_dir' not found, using default value 'temp' instead.
+2026-11-30 12:12:44,287 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.apdex_per_transaction' not found, using default value 'null' instead.
+2026-11-30 12:12:44,287 INFO o.a.j.r.c.ReportGeneratorConfiguration: apdex_per_transaction is empty, not APDEX per transaction customization
+2026-11-30 12:12:44,287 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.sample_filter' not found, using default value 'null' instead.
+2026-11-30 12:12:44,287 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.report_title' not found, using default value 'null' instead.
+2026-11-30 12:12:44,287 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.start_date' not found, using default value 'null' instead.
+2026-11-30 12:12:44,287 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.end_date' not found, using default value 'null' instead.
+2026-11-30 12:12:44,287 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.date_format' not found, using default value 'null' instead.
+2026-11-30 12:12:44,288 INFO o.a.j.r.c.ReportGeneratorConfiguration: Will use date range start date: null, end date: null
+2026-11-30 12:12:44,292 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.totalTPS.exclude_controllers' not found, using default value 'false' instead.
+2026-11-30 12:12:44,292 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.activeThreadsOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-11-30 12:12:44,293 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.timeVsThreads.exclude_controllers' not found, using default value 'false' instead.
+2026-11-30 12:12:44,293 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimeDistribution.exclude_controllers' not found, using default value 'false' instead.
+2026-11-30 12:12:44,293 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.transactionsPerSecond.exclude_controllers' not found, using default value 'false' instead.
+2026-11-30 12:12:44,293 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimePercentiles.exclude_controllers' not found, using default value 'false' instead.
+2026-11-30 12:12:44,294 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimePercentilesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-11-30 12:12:44,294 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-11-30 12:12:44,294 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.connectTimeOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-11-30 12:12:44,294 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.latenciesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-11-30 12:12:44,295 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.filters_only_sample_series' not found, using default value 'true' instead.
+2026-11-30 12:12:44,295 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.series_filter' not found, using default value '' instead.
+2026-11-30 12:12:44,296 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.show_controllers_only' not found, using default value 'false' instead.
+2026-11-30 12:12:44,296 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.filters_only_sample_series' not found, using default value 'true' instead.
+2026-11-30 12:12:44,296 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.series_filter' not found, using default value '' instead.
+2026-11-30 12:12:44,296 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.show_controllers_only' not found, using default value 'false' instead.
+2026-11-30 12:12:44,312 INFO o.a.j.e.StandardJMeterEngine: Running the test!
+2026-11-30 12:12:44,314 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-11-30 12:12:44,314 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-11-30 12:12:44,320 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must contain the string: '.functions.'
+2026-11-30 12:12:44,320 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must not contain the string: '.gui.'
+2026-11-30 12:12:45,015 INFO o.a.j.JMeter: Running test (1796062365014)
+2026-11-30 12:12:45,046 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 1 : Stress step 1 (+25 users @ 0s, total 25)
+2026-11-30 12:12:45,046 INFO o.a.j.e.StandardJMeterEngine: Starting 25 threads for group Stress step 1 (+25 users @ 0s, total 25).
+2026-11-30 12:12:45,046 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-11-30 12:12:45,047 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=25 ramp-up=10 delayedStart=true
+2026-11-30 12:12:45,051 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2026-11-30 12:12:45,052 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 2 : Stress step 2 (+25 users @ 60s, total 50)
+2026-11-30 12:12:45,052 INFO o.a.j.e.StandardJMeterEngine: Starting 25 threads for group Stress step 2 (+25 users @ 60s, total 50).
+2026-11-30 12:12:45,052 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-11-30 12:12:45,052 INFO o.a.j.t.ThreadGroup: Starting thread group... number=2 threads=25 ramp-up=10 delayedStart=true
+2026-11-30 12:12:45,053 INFO o.a.j.t.ThreadGroup: Started thread group number 2
+2026-11-30 12:12:45,053 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 3 : Stress step 3 (+25 users @ 120s, total 75)
+2026-11-30 12:12:45,053 INFO o.a.j.e.StandardJMeterEngine: Starting 25 threads for group Stress step 3 (+25 users @ 120s, total 75).
+2026-11-30 12:12:45,053 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-11-30 12:12:45,053 INFO o.a.j.t.ThreadGroup: Starting thread group... number=3 threads=25 ramp-up=10 delayedStart=true
+2026-11-30 12:12:45,054 INFO o.a.j.t.ThreadGroup: Started thread group number 3
+2026-11-30 12:12:45,055 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 4 : Stress step 4 (+25 users @ 180s, total 100)
+2026-11-30 12:12:45,055 INFO o.a.j.e.StandardJMeterEngine: Starting 25 threads for group Stress step 4 (+25 users @ 180s, total 100).
+2026-11-30 12:12:45,055 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-11-30 12:12:45,056 INFO o.a.j.t.ThreadGroup: Starting thread group... number=4 threads=25 ramp-up=10 delayedStart=true
+2026-11-30 12:12:45,056 INFO o.a.j.t.ThreadGroup: Started thread group number 4
+2026-11-30 12:12:45,056 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 5 : Stress step 5 (+25 users @ 240s, total 125)
+2026-11-30 12:12:45,056 INFO o.a.j.e.StandardJMeterEngine: Starting 25 threads for group Stress step 5 (+25 users @ 240s, total 125).
+2026-11-30 12:12:45,056 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-11-30 12:12:45,056 INFO o.a.j.t.ThreadGroup: Starting thread group... number=5 threads=25 ramp-up=10 delayedStart=true
+2026-11-30 12:12:45,057 INFO o.a.j.t.ThreadGroup: Started thread group number 5
+2026-11-30 12:12:45,057 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 6 : Stress step 6 (+25 users @ 300s, total 150)
+2026-11-30 12:12:45,057 INFO o.a.j.e.StandardJMeterEngine: Starting 25 threads for group Stress step 6 (+25 users @ 300s, total 150).
+2026-11-30 12:12:45,057 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-11-30 12:12:45,057 INFO o.a.j.t.ThreadGroup: Starting thread group... number=6 threads=25 ramp-up=10 delayedStart=true
+2026-11-30 12:12:45,058 INFO o.a.j.t.ThreadGroup: Started thread group number 6
+2026-11-30 12:12:45,058 INFO o.a.j.e.StandardJMeterEngine: All thread groups have been started
+2026-11-30 12:12:45,099 INFO o.a.j.t.JMeterThread: Thread started: Stress step 1 (+25 users @ 0s, total 25) 1-1
+2026-11-30 12:12:45,102 INFO o.a.j.s.FileServer: Stored: data/posts.csv
+2026-11-30 12:12:45,458 INFO o.a.j.p.h.s.HTTPHCAbstractImpl: Local host = LOADGEN
+2026-11-30 12:12:45,472 INFO o.a.j.p.h.s.HTTPHC4Impl: HTTP request retry count = 0
+2026-11-30 12:12:45,475 INFO o.a.j.s.SampleResult: Note: Sample TimeStamps are START times
+2026-11-30 12:12:45,475 INFO o.a.j.s.SampleResult: sampleresult.default.encoding is set to UTF-8
+2026-11-30 12:12:45,476 INFO o.a.j.s.SampleResult: sampleresult.useNanoTime=true
+2026-11-30 12:12:45,476 INFO o.a.j.s.SampleResult: sampleresult.nanoThreadSleep=5000
+2026-11-30 12:12:45,490 INFO o.a.j.t.JMeterThread: Thread started: Stress step 1 (+25 users @ 0s, total 25) 1-2
+2026-11-30 12:12:45,746 INFO o.a.j.p.h.s.h.LazyLayeredConnectionSocketFactory: Setting up HTTPS TrustAll Socket Factory
+2026-11-30 12:12:45,757 INFO o.a.j.u.JsseSSLManager: Using default SSL protocol: TLS
+2026-11-30 12:12:45,757 INFO o.a.j.u.JsseSSLManager: SSL session context: per-thread
+2026-11-30 12:12:46,026 INFO o.a.j.t.JMeterThread: Thread started: Stress step 1 (+25 users @ 0s, total 25) 1-3
+2026-11-30 12:12:46,143 INFO o.a.j.u.SSLManager: JmeterKeyStore Location:  type JKS
+2026-11-30 12:12:46,151 INFO o.a.j.u.SSLManager: KeyStore created OK
+2026-11-30 12:12:46,151 WARN o.a.j.u.SSLManager: Keystore file not found, loading empty keystore
+2026-11-30 12:12:46,331 INFO o.a.j.t.JMeterThread: Thread started: Stress step 1 (+25 users @ 0s, total 25) 1-4
+2026-11-30 12:12:46,747 INFO o.a.j.t.JMeterThread: Thread started: Stress step 1 (+25 users @ 0s, total 25) 1-5
+2026-11-30 12:12:47,165 INFO o.a.j.t.JMeterThread: Thread started: Stress step 1 (+25 users @ 0s, total 25) 1-6
+2026-11-30 12:12:47,583 INFO o.a.j.t.JMeterThread: Thread started: Stress step 1 (+25 users @ 0s, total 25) 1-7
+2026-11-30 12:12:48,002 INFO o.a.j.t.JMeterThread: Thread started: Stress step 1 (+25 users @ 0s, total 25) 1-8
+2026-11-30 12:12:48,420 INFO o.a.j.t.JMeterThread: Thread started: Stress step 1 (+25 users @ 0s, total 25) 1-9
+2026-11-30 12:12:48,837 INFO o.a.j.t.JMeterThread: Thread started: Stress step 1 (+25 users @ 0s, total 25) 1-10
+2026-11-30 12:12:49,256 INFO o.a.j.t.JMeterThread: Thread started: Stress step 1 (+25 users @ 0s, total 25) 1-11
+2026-11-30 12:12:49,673 INFO o.a.j.t.JMeterThread: Thread started: Stress step 1 (+25 users @ 0s, total 25) 1-12
+2026-11-30 12:12:50,092 INFO o.a.j.t.JMeterThread: Thread started: Stress step 1 (+25 users @ 0s, total 25) 1-13
+2026-11-30 12:12:50,508 INFO o.a.j.t.JMeterThread: Thread started: Stress step 1 (+25 users @ 0s, total 25) 1-14
+2026-11-30 12:12:50,923 INFO o.a.j.t.JMeterThread: Thread started: Stress step 1 (+25 users @ 0s, total 25) 1-15
+2026-11-30 12:12:51,338 INFO o.a.j.t.JMeterThread: Thread started: Stress step 1 (+25 users @ 0s, total 25) 1-16
+2026-11-30 12:12:51,753 INFO o.a.j.t.JMeterThread: Thread started: Stress step 1 (+25 users @ 0s, total 25) 1-17
+2026-11-30 12:12:52,170 INFO o.a.j.t.JMeterThread: Thread started: Stress step 1 (+25 users @ 0s, total 25) 1-18
+2026-11-30 12:12:52,585 INFO o.a.j.t.JMeterThread: Thread started: Stress step 1 (+25 users @ 0s, total 25) 1-19
+2026-11-30 12:12:52,999 INFO o.a.j.t.JMeterThread: Thread started: Stress step 1 (+25 users @ 0s, total 25) 1-20
+2026-11-30 12:12:53,412 INFO o.a.j.t.JMeterThread: Thread started: Stress step 1 (+25 users @ 0s, total 25) 1-21
+2026-11-30 12:12:53,826 INFO o.a.j.t.JMeterThread: Thread started: Stress step 1 (+25 users @ 0s, total 25) 1-22
+2026-11-30 12:12:54,237 INFO o.a.j.t.JMeterThread: Thread started: Stress step 1 (+25 users @ 0s, total 25) 1-23
+2026-11-30 12:12:54,649 INFO o.a.j.t.JMeterThread: Thread started: Stress step 1 (+25 users @ 0s, total 25) 1-24
+2026-11-30 12:12:55,059 INFO o.a.j.t.JMeterThread: Thread started: Stress step 1 (+25 users @ 0s, total 25) 1-25
+2026-11-30 12:13:00,008 INFO o.a.j.r.Summariser: summary +    858 in 00:00:15 =   57.2/s Avg:    65 Min:    39 Max:  1016 Err:     0 (0.00%) Active: 25 Started: 25 Finished: 0
+2026-11-30 12:13:30,001 INFO o.a.j.r.Summariser: summary +   2903 in 00:00:30 =   96.8/s Avg:    56 Min:    39 Max:   221 Err:     0 (0.00%) Active: 25 Started: 25 Finished: 0
+2026-11-30 12:13:30,002 INFO o.a.j.r.Summariser: summary =   3761 in 00:00:45 =   83.6/s Avg:    58 Min:    39 Max:  1016 Err:     0 (0.00%)
+2026-11-30 12:13:45,057 INFO o.a.j.t.JMeterThread: Thread started: Stress step 2 (+25 users @ 60s, total 50) 2-1
+2026-11-30 12:13:45,474 INFO o.a.j.t.JMeterThread: Thread started: Stress step 2 (+25 users @ 60s, total 50) 2-2
+2026-11-30 12:13:45,894 INFO o.a.j.t.JMeterThread: Thread started: Stress step 2 (+25 users @ 60s, total 50) 2-3
+2026-11-30 12:13:46,311 INFO o.a.j.t.JMeterThread: Thread started: Stress step 2 (+25 users @ 60s, total 50) 2-4
+2026-11-30 12:13:46,729 INFO o.a.j.t.JMeterThread: Thread started: Stress step 2 (+25 users @ 60s, total 50) 2-5
+2026-11-30 12:13:47,152 INFO o.a.j.t.JMeterThread: Thread started: Stress step 2 (+25 users @ 60s, total 50) 2-6
+2026-11-30 12:13:47,568 INFO o.a.j.t.JMeterThread: Thread started: Stress step 2 (+25 users @ 60s, total 50) 2-7
+2026-11-30 12:13:47,987 INFO o.a.j.t.JMeterThread: Thread started: Stress step 2 (+25 users @ 60s, total 50) 2-8
+2026-11-30 12:13:48,403 INFO o.a.j.t.JMeterThread: Thread started: Stress step 2 (+25 users @ 60s, total 50) 2-9
+2026-11-30 12:13:48,823 INFO o.a.j.t.JMeterThread: Thread started: Stress step 2 (+25 users @ 60s, total 50) 2-10
+2026-11-30 12:13:49,239 INFO o.a.j.t.JMeterThread: Thread started: Stress step 2 (+25 users @ 60s, total 50) 2-11
+2026-11-30 12:13:49,656 INFO o.a.j.t.JMeterThread: Thread started: Stress step 2 (+25 users @ 60s, total 50) 2-12
+2026-11-30 12:13:50,073 INFO o.a.j.t.JMeterThread: Thread started: Stress step 2 (+25 users @ 60s, total 50) 2-13
+2026-11-30 12:13:50,491 INFO o.a.j.t.JMeterThread: Thread started: Stress step 2 (+25 users @ 60s, total 50) 2-14
+2026-11-30 12:13:50,910 INFO o.a.j.t.JMeterThread: Thread started: Stress step 2 (+25 users @ 60s, total 50) 2-15
+2026-11-30 12:13:51,327 INFO o.a.j.t.JMeterThread: Thread started: Stress step 2 (+25 users @ 60s, total 50) 2-16
+2026-11-30 12:13:51,744 INFO o.a.j.t.JMeterThread: Thread started: Stress step 2 (+25 users @ 60s, total 50) 2-17
+2026-11-30 12:13:52,159 INFO o.a.j.t.JMeterThread: Thread started: Stress step 2 (+25 users @ 60s, total 50) 2-18
+2026-11-30 12:13:52,576 INFO o.a.j.t.JMeterThread: Thread started: Stress step 2 (+25 users @ 60s, total 50) 2-19
+2026-11-30 12:13:52,994 INFO o.a.j.t.JMeterThread: Thread started: Stress step 2 (+25 users @ 60s, total 50) 2-20
+2026-11-30 12:13:53,413 INFO o.a.j.t.JMeterThread: Thread started: Stress step 2 (+25 users @ 60s, total 50) 2-21
+2026-11-30 12:13:53,822 INFO o.a.j.t.JMeterThread: Thread started: Stress step 2 (+25 users @ 60s, total 50) 2-22
+2026-11-30 12:13:54,235 INFO o.a.j.t.JMeterThread: Thread started: Stress step 2 (+25 users @ 60s, total 50) 2-23
+2026-11-30 12:13:54,645 INFO o.a.j.t.JMeterThread: Thread started: Stress step 2 (+25 users @ 60s, total 50) 2-24
+2026-11-30 12:13:55,058 INFO o.a.j.t.JMeterThread: Thread started: Stress step 2 (+25 users @ 60s, total 50) 2-25
+2026-11-30 12:14:00,002 INFO o.a.j.r.Summariser: summary +   3844 in 00:00:30 =  128.1/s Avg:    57 Min:    39 Max:   361 Err:     0 (0.00%) Active: 50 Started: 50 Finished: 0
+2026-11-30 12:14:00,002 INFO o.a.j.r.Summariser: summary =   7605 in 00:01:15 =  101.4/s Avg:    57 Min:    39 Max:  1016 Err:     0 (0.00%)
+2026-11-30 12:14:30,009 INFO o.a.j.r.Summariser: summary +   5697 in 00:00:30 =  189.9/s Avg:    61 Min:    37 Max:   217 Err:     0 (0.00%) Active: 50 Started: 50 Finished: 0
+2026-11-30 12:14:30,010 INFO o.a.j.r.Summariser: summary =  13302 in 00:01:45 =  126.7/s Avg:    59 Min:    37 Max:  1016 Err:     0 (0.00%)
+2026-11-30 12:14:45,058 INFO o.a.j.t.JMeterThread: Thread started: Stress step 3 (+25 users @ 120s, total 75) 3-1
+2026-11-30 12:14:45,478 INFO o.a.j.t.JMeterThread: Thread started: Stress step 3 (+25 users @ 120s, total 75) 3-2
+2026-11-30 12:14:45,898 INFO o.a.j.t.JMeterThread: Thread started: Stress step 3 (+25 users @ 120s, total 75) 3-3
+2026-11-30 12:14:46,314 INFO o.a.j.t.JMeterThread: Thread started: Stress step 3 (+25 users @ 120s, total 75) 3-4
+2026-11-30 12:14:46,731 INFO o.a.j.t.JMeterThread: Thread started: Stress step 3 (+25 users @ 120s, total 75) 3-5
+2026-11-30 12:14:47,149 INFO o.a.j.t.JMeterThread: Thread started: Stress step 3 (+25 users @ 120s, total 75) 3-6
+2026-11-30 12:14:47,569 INFO o.a.j.t.JMeterThread: Thread started: Stress step 3 (+25 users @ 120s, total 75) 3-7
+2026-11-30 12:14:47,989 INFO o.a.j.t.JMeterThread: Thread started: Stress step 3 (+25 users @ 120s, total 75) 3-8
+2026-11-30 12:14:48,406 INFO o.a.j.t.JMeterThread: Thread started: Stress step 3 (+25 users @ 120s, total 75) 3-9
+2026-11-30 12:14:48,823 INFO o.a.j.t.JMeterThread: Thread started: Stress step 3 (+25 users @ 120s, total 75) 3-10
+2026-11-30 12:14:49,241 INFO o.a.j.t.JMeterThread: Thread started: Stress step 3 (+25 users @ 120s, total 75) 3-11
+2026-11-30 12:14:49,660 INFO o.a.j.t.JMeterThread: Thread started: Stress step 3 (+25 users @ 120s, total 75) 3-12
+2026-11-30 12:14:50,078 INFO o.a.j.t.JMeterThread: Thread started: Stress step 3 (+25 users @ 120s, total 75) 3-13
+2026-11-30 12:14:50,495 INFO o.a.j.t.JMeterThread: Thread started: Stress step 3 (+25 users @ 120s, total 75) 3-14
+2026-11-30 12:14:50,914 INFO o.a.j.t.JMeterThread: Thread started: Stress step 3 (+25 users @ 120s, total 75) 3-15
+2026-11-30 12:14:51,328 INFO o.a.j.t.JMeterThread: Thread started: Stress step 3 (+25 users @ 120s, total 75) 3-16
+2026-11-30 12:14:51,745 INFO o.a.j.t.JMeterThread: Thread started: Stress step 3 (+25 users @ 120s, total 75) 3-17
+2026-11-30 12:14:52,160 INFO o.a.j.t.JMeterThread: Thread started: Stress step 3 (+25 users @ 120s, total 75) 3-18
+2026-11-30 12:14:52,576 INFO o.a.j.t.JMeterThread: Thread started: Stress step 3 (+25 users @ 120s, total 75) 3-19
+2026-11-30 12:14:52,991 INFO o.a.j.t.JMeterThread: Thread started: Stress step 3 (+25 users @ 120s, total 75) 3-20
+2026-11-30 12:14:53,407 INFO o.a.j.t.JMeterThread: Thread started: Stress step 3 (+25 users @ 120s, total 75) 3-21
+2026-11-30 12:14:53,823 INFO o.a.j.t.JMeterThread: Thread started: Stress step 3 (+25 users @ 120s, total 75) 3-22
+2026-11-30 12:14:54,235 INFO o.a.j.t.JMeterThread: Thread started: Stress step 3 (+25 users @ 120s, total 75) 3-23
+2026-11-30 12:14:54,649 INFO o.a.j.t.JMeterThread: Thread started: Stress step 3 (+25 users @ 120s, total 75) 3-24
+2026-11-30 12:14:55,058 INFO o.a.j.t.JMeterThread: Thread started: Stress step 3 (+25 users @ 120s, total 75) 3-25
+2026-11-30 12:15:00,000 INFO o.a.j.r.Summariser: summary +   6733 in 00:00:30 =  224.5/s Avg:    57 Min:    38 Max:   312 Err:     0 (0.00%) Active: 75 Started: 75 Finished: 0
+2026-11-30 12:15:00,001 INFO o.a.j.r.Summariser: summary =  20035 in 00:02:15 =  148.4/s Avg:    58 Min:    37 Max:  1016 Err:     0 (0.00%)
+2026-11-30 12:15:30,004 INFO o.a.j.r.Summariser: summary +   8768 in 00:00:30 =  292.2/s Avg:    54 Min:    36 Max:   317 Err:     0 (0.00%) Active: 75 Started: 75 Finished: 0
+2026-11-30 12:15:30,004 INFO o.a.j.r.Summariser: summary =  28803 in 00:02:45 =  174.6/s Avg:    57 Min:    36 Max:  1016 Err:     0 (0.00%)
+2026-11-30 12:15:45,060 INFO o.a.j.t.JMeterThread: Thread started: Stress step 4 (+25 users @ 180s, total 100) 4-1
+2026-11-30 12:15:45,478 INFO o.a.j.t.JMeterThread: Thread started: Stress step 4 (+25 users @ 180s, total 100) 4-2
+2026-11-30 12:15:45,898 INFO o.a.j.t.JMeterThread: Thread started: Stress step 4 (+25 users @ 180s, total 100) 4-3
+2026-11-30 12:15:46,315 INFO o.a.j.t.JMeterThread: Thread started: Stress step 4 (+25 users @ 180s, total 100) 4-4
+2026-11-30 12:15:46,732 INFO o.a.j.t.JMeterThread: Thread started: Stress step 4 (+25 users @ 180s, total 100) 4-5
+2026-11-30 12:15:47,149 INFO o.a.j.t.JMeterThread: Thread started: Stress step 4 (+25 users @ 180s, total 100) 4-6
+2026-11-30 12:15:47,566 INFO o.a.j.t.JMeterThread: Thread started: Stress step 4 (+25 users @ 180s, total 100) 4-7
+2026-11-30 12:15:47,982 INFO o.a.j.t.JMeterThread: Thread started: Stress step 4 (+25 users @ 180s, total 100) 4-8
+2026-11-30 12:15:48,400 INFO o.a.j.t.JMeterThread: Thread started: Stress step 4 (+25 users @ 180s, total 100) 4-9
+2026-11-30 12:15:48,819 INFO o.a.j.t.JMeterThread: Thread started: Stress step 4 (+25 users @ 180s, total 100) 4-10
+2026-11-30 12:15:49,236 INFO o.a.j.t.JMeterThread: Thread started: Stress step 4 (+25 users @ 180s, total 100) 4-11
+2026-11-30 12:15:49,654 INFO o.a.j.t.JMeterThread: Thread started: Stress step 4 (+25 users @ 180s, total 100) 4-12
+2026-11-30 12:15:50,071 INFO o.a.j.t.JMeterThread: Thread started: Stress step 4 (+25 users @ 180s, total 100) 4-13
+2026-11-30 12:15:50,489 INFO o.a.j.t.JMeterThread: Thread started: Stress step 4 (+25 users @ 180s, total 100) 4-14
+2026-11-30 12:15:50,905 INFO o.a.j.t.JMeterThread: Thread started: Stress step 4 (+25 users @ 180s, total 100) 4-15
+2026-11-30 12:15:51,323 INFO o.a.j.t.JMeterThread: Thread started: Stress step 4 (+25 users @ 180s, total 100) 4-16
+2026-11-30 12:15:51,739 INFO o.a.j.t.JMeterThread: Thread started: Stress step 4 (+25 users @ 180s, total 100) 4-17
+2026-11-30 12:15:52,156 INFO o.a.j.t.JMeterThread: Thread started: Stress step 4 (+25 users @ 180s, total 100) 4-18
+2026-11-30 12:15:52,573 INFO o.a.j.t.JMeterThread: Thread started: Stress step 4 (+25 users @ 180s, total 100) 4-19
+2026-11-30 12:15:52,988 INFO o.a.j.t.JMeterThread: Thread started: Stress step 4 (+25 users @ 180s, total 100) 4-20
+2026-11-30 12:15:53,403 INFO o.a.j.t.JMeterThread: Thread started: Stress step 4 (+25 users @ 180s, total 100) 4-21
+2026-11-30 12:15:53,819 INFO o.a.j.t.JMeterThread: Thread started: Stress step 4 (+25 users @ 180s, total 100) 4-22
+2026-11-30 12:15:54,234 INFO o.a.j.t.JMeterThread: Thread started: Stress step 4 (+25 users @ 180s, total 100) 4-23
+2026-11-30 12:15:54,649 INFO o.a.j.t.JMeterThread: Thread started: Stress step 4 (+25 users @ 180s, total 100) 4-24
+2026-11-30 12:15:55,060 INFO o.a.j.t.JMeterThread: Thread started: Stress step 4 (+25 users @ 180s, total 100) 4-25
+2026-11-30 12:16:00,003 INFO o.a.j.r.Summariser: summary +   9767 in 00:00:30 =  325.6/s Avg:    55 Min:    36 Max:   477 Err:     0 (0.00%) Active: 100 Started: 100 Finished: 0
+2026-11-30 12:16:00,004 INFO o.a.j.r.Summariser: summary =  38570 in 00:03:15 =  197.8/s Avg:    57 Min:    36 Max:  1016 Err:     0 (0.00%)
+2026-11-30 12:16:30,002 INFO o.a.j.r.Summariser: summary +  11166 in 00:00:30 =  372.2/s Avg:    67 Min:    36 Max:   329 Err:     0 (0.00%) Active: 100 Started: 100 Finished: 0
+2026-11-30 12:16:30,002 INFO o.a.j.r.Summariser: summary =  49736 in 00:03:45 =  221.1/s Avg:    59 Min:    36 Max:  1016 Err:     0 (0.00%)
+2026-11-30 12:16:45,058 INFO o.a.j.t.JMeterThread: Thread started: Stress step 5 (+25 users @ 240s, total 125) 5-1
+2026-11-30 12:16:45,478 INFO o.a.j.t.JMeterThread: Thread started: Stress step 5 (+25 users @ 240s, total 125) 5-2
+2026-11-30 12:16:45,895 INFO o.a.j.t.JMeterThread: Thread started: Stress step 5 (+25 users @ 240s, total 125) 5-3
+2026-11-30 12:16:46,312 INFO o.a.j.t.JMeterThread: Thread started: Stress step 5 (+25 users @ 240s, total 125) 5-4
+2026-11-30 12:16:46,730 INFO o.a.j.t.JMeterThread: Thread started: Stress step 5 (+25 users @ 240s, total 125) 5-5
+2026-11-30 12:16:47,147 INFO o.a.j.t.JMeterThread: Thread started: Stress step 5 (+25 users @ 240s, total 125) 5-6
+2026-11-30 12:16:47,567 INFO o.a.j.t.JMeterThread: Thread started: Stress step 5 (+25 users @ 240s, total 125) 5-7
+2026-11-30 12:16:47,982 INFO o.a.j.t.JMeterThread: Thread started: Stress step 5 (+25 users @ 240s, total 125) 5-8
+2026-11-30 12:16:48,399 INFO o.a.j.t.JMeterThread: Thread started: Stress step 5 (+25 users @ 240s, total 125) 5-9
+2026-11-30 12:16:48,816 INFO o.a.j.t.JMeterThread: Thread started: Stress step 5 (+25 users @ 240s, total 125) 5-10
+2026-11-30 12:16:49,232 INFO o.a.j.t.JMeterThread: Thread started: Stress step 5 (+25 users @ 240s, total 125) 5-11
+2026-11-30 12:16:49,649 INFO o.a.j.t.JMeterThread: Thread started: Stress step 5 (+25 users @ 240s, total 125) 5-12
+2026-11-30 12:16:50,067 INFO o.a.j.t.JMeterThread: Thread started: Stress step 5 (+25 users @ 240s, total 125) 5-13
+2026-11-30 12:16:50,485 INFO o.a.j.t.JMeterThread: Thread started: Stress step 5 (+25 users @ 240s, total 125) 5-14
+2026-11-30 12:16:50,706 WARN o.a.j.v.J.Exit criteria - stop when error rate > 5% (last 500 samples): EXIT CRITERIA MET: error rate 5.2% over the last 500 samples with 114 active threads - stopping test
+2026-11-30 12:16:50,733 INFO o.a.j.t.JMeterThread: Stopping: Stress step 1 (+25 users @ 0s, total 25) 1-9
+2026-11-30 12:16:50,733 INFO o.a.j.t.JMeterThread: Stopping: Stress step 1 (+25 users @ 0s, total 25) 1-1
+2026-11-30 12:16:50,733 INFO o.a.j.t.JMeterThread: Stopping: Stress step 1 (+25 users @ 0s, total 25) 1-12
+2026-11-30 12:16:50,733 INFO o.a.j.t.JMeterThread: Stopping: Stress step 1 (+25 users @ 0s, total 25) 1-15
+2026-11-30 12:16:50,733 INFO o.a.j.t.JMeterThread: Stopping: Stress step 1 (+25 users @ 0s, total 25) 1-5
+2026-11-30 12:16:50,734 INFO o.a.j.t.JMeterThread: Stopping: Stress step 1 (+25 users @ 0s, total 25) 1-7
+2026-11-30 12:16:50,734 INFO o.a.j.t.JMeterThread: Stopping: Stress step 1 (+25 users @ 0s, total 25) 1-17
+2026-11-30 12:16:50,734 INFO o.a.j.t.JMeterThread: Stopping: Stress step 1 (+25 users @ 0s, total 25) 1-4
+2026-11-30 12:16:50,734 INFO o.a.j.t.JMeterThread: Stopping: Stress step 1 (+25 users @ 0s, total 25) 1-10
+2026-11-30 12:16:50,734 INFO o.a.j.t.JMeterThread: Stopping: Stress step 1 (+25 users @ 0s, total 25) 1-14
+2026-11-30 12:16:50,734 INFO o.a.j.t.JMeterThread: Stopping: Stress step 1 (+25 users @ 0s, total 25) 1-22
+2026-11-30 12:16:50,734 INFO o.a.j.t.JMeterThread: Stopping: Stress step 1 (+25 users @ 0s, total 25) 1-20
+2026-11-30 12:16:50,734 INFO o.a.j.t.JMeterThread: Stopping: Stress step 1 (+25 users @ 0s, total 25) 1-2
+2026-11-30 12:16:50,734 INFO o.a.j.t.JMeterThread: Stopping: Stress step 1 (+25 users @ 0s, total 25) 1-3
+2026-11-30 12:16:50,734 INFO o.a.j.t.JMeterThread: Stopping: Stress step 1 (+25 users @ 0s, total 25) 1-8
+2026-11-30 12:16:50,734 INFO o.a.j.t.JMeterThread: Stopping: Stress step 1 (+25 users @ 0s, total 25) 1-19
+2026-11-30 12:16:50,734 INFO o.a.j.t.JMeterThread: Stopping: Stress step 1 (+25 users @ 0s, total 25) 1-13
+2026-11-30 12:16:50,734 INFO o.a.j.t.JMeterThread: Stopping: Stress step 1 (+25 users @ 0s, total 25) 1-16
+2026-11-30 12:16:50,734 INFO o.a.j.t.JMeterThread: Stopping: Stress step 1 (+25 users @ 0s, total 25) 1-18
+2026-11-30 12:16:50,734 INFO o.a.j.t.JMeterThread: Stopping: Stress step 1 (+25 users @ 0s, total 25) 1-6
+2026-11-30 12:16:50,734 INFO o.a.j.t.JMeterThread: Stopping: Stress step 1 (+25 users @ 0s, total 25) 1-24
+2026-11-30 12:16:50,734 INFO o.a.j.t.JMeterThread: Stopping: Stress step 1 (+25 users @ 0s, total 25) 1-11
+2026-11-30 12:16:50,734 INFO o.a.j.t.JMeterThread: Stopping: Stress step 1 (+25 users @ 0s, total 25) 1-25
+2026-11-30 12:16:50,734 INFO o.a.j.t.JMeterThread: Stopping: Stress step 1 (+25 users @ 0s, total 25) 1-23
+2026-11-30 12:16:50,734 INFO o.a.j.t.JMeterThread: Stopping: Stress step 1 (+25 users @ 0s, total 25) 1-21
+2026-11-30 12:16:50,734 INFO o.a.j.t.JMeterThread: Stopping: Stress step 2 (+25 users @ 60s, total 50) 2-17
+2026-11-30 12:16:50,734 INFO o.a.j.t.JMeterThread: Stopping: Stress step 2 (+25 users @ 60s, total 50) 2-23
+2026-11-30 12:16:50,735 INFO o.a.j.t.JMeterThread: Stopping: Stress step 2 (+25 users @ 60s, total 50) 2-7
+2026-11-30 12:16:50,735 INFO o.a.j.t.JMeterThread: Stopping: Stress step 2 (+25 users @ 60s, total 50) 2-24
+2026-11-30 12:16:50,735 INFO o.a.j.t.JMeterThread: Stopping: Stress step 2 (+25 users @ 60s, total 50) 2-3
+2026-11-30 12:16:50,735 INFO o.a.j.t.JMeterThread: Stopping: Stress step 2 (+25 users @ 60s, total 50) 2-1
+2026-11-30 12:16:50,735 INFO o.a.j.t.JMeterThread: Stopping: Stress step 2 (+25 users @ 60s, total 50) 2-16
+2026-11-30 12:16:50,735 INFO o.a.j.t.JMeterThread: Stopping: Stress step 2 (+25 users @ 60s, total 50) 2-14
+2026-11-30 12:16:50,735 INFO o.a.j.t.JMeterThread: Stopping: Stress step 2 (+25 users @ 60s, total 50) 2-11
+2026-11-30 12:16:50,735 INFO o.a.j.t.JMeterThread: Stopping: Stress step 2 (+25 users @ 60s, total 50) 2-10
+2026-11-30 12:16:50,735 INFO o.a.j.t.JMeterThread: Stopping: Stress step 2 (+25 users @ 60s, total 50) 2-12
+2026-11-30 12:16:50,735 INFO o.a.j.t.JMeterThread: Stopping: Stress step 2 (+25 users @ 60s, total 50) 2-8
+2026-11-30 12:16:50,735 INFO o.a.j.t.JMeterThread: Stopping: Stress step 2 (+25 users @ 60s, total 50) 2-25
+2026-11-30 12:16:50,735 INFO o.a.j.t.JMeterThread: Stopping: Stress step 2 (+25 users @ 60s, total 50) 2-19
+2026-11-30 12:16:50,735 INFO o.a.j.t.JMeterThread: Stopping: Stress step 2 (+25 users @ 60s, total 50) 2-22
+2026-11-30 12:16:50,735 INFO o.a.j.t.JMeterThread: Stopping: Stress step 2 (+25 users @ 60s, total 50) 2-5
+2026-11-30 12:16:50,735 INFO o.a.j.t.JMeterThread: Stopping: Stress step 2 (+25 users @ 60s, total 50) 2-21
+2026-11-30 12:16:50,735 INFO o.a.j.t.JMeterThread: Stopping: Stress step 2 (+25 users @ 60s, total 50) 2-9
+2026-11-30 12:16:50,735 INFO o.a.j.t.JMeterThread: Stopping: Stress step 2 (+25 users @ 60s, total 50) 2-18
+2026-11-30 12:16:50,735 INFO o.a.j.t.JMeterThread: Stopping: Stress step 2 (+25 users @ 60s, total 50) 2-2
+2026-11-30 12:16:50,735 INFO o.a.j.t.JMeterThread: Stopping: Stress step 2 (+25 users @ 60s, total 50) 2-4
+2026-11-30 12:16:50,735 INFO o.a.j.t.JMeterThread: Stopping: Stress step 2 (+25 users @ 60s, total 50) 2-15
+2026-11-30 12:16:50,735 INFO o.a.j.t.JMeterThread: Stopping: Stress step 2 (+25 users @ 60s, total 50) 2-20
+2026-11-30 12:16:50,735 INFO o.a.j.t.JMeterThread: Stopping: Stress step 2 (+25 users @ 60s, total 50) 2-13
+2026-11-30 12:16:50,736 INFO o.a.j.t.JMeterThread: Stopping: Stress step 2 (+25 users @ 60s, total 50) 2-6
+2026-11-30 12:16:50,736 INFO o.a.j.t.JMeterThread: Stopping: Stress step 3 (+25 users @ 120s, total 75) 3-18
+2026-11-30 12:16:50,736 INFO o.a.j.t.JMeterThread: Stopping: Stress step 3 (+25 users @ 120s, total 75) 3-3
+2026-11-30 12:16:50,736 INFO o.a.j.t.JMeterThread: Stopping: Stress step 3 (+25 users @ 120s, total 75) 3-1
+2026-11-30 12:16:50,736 INFO o.a.j.t.JMeterThread: Stopping: Stress step 3 (+25 users @ 120s, total 75) 3-14
+2026-11-30 12:16:50,736 INFO o.a.j.t.JMeterThread: Stopping: Stress step 3 (+25 users @ 120s, total 75) 3-17
+2026-11-30 12:16:50,736 INFO o.a.j.t.JMeterThread: Stopping: Stress step 3 (+25 users @ 120s, total 75) 3-22
+2026-11-30 12:16:50,736 INFO o.a.j.t.JMeterThread: Stopping: Stress step 3 (+25 users @ 120s, total 75) 3-20
+2026-11-30 12:16:50,736 INFO o.a.j.t.JMeterThread: Stopping: Stress step 3 (+25 users @ 120s, total 75) 3-23
+2026-11-30 12:16:50,736 INFO o.a.j.t.JMeterThread: Stopping: Stress step 3 (+25 users @ 120s, total 75) 3-4
+2026-11-30 12:16:50,736 INFO o.a.j.t.JMeterThread: Stopping: Stress step 3 (+25 users @ 120s, total 75) 3-24
+2026-11-30 12:16:50,736 INFO o.a.j.t.JMeterThread: Stopping: Stress step 3 (+25 users @ 120s, total 75) 3-5
+2026-11-30 12:16:50,736 INFO o.a.j.t.JMeterThread: Stopping: Stress step 3 (+25 users @ 120s, total 75) 3-7
+2026-11-30 12:16:50,736 INFO o.a.j.t.JMeterThread: Stopping: Stress step 3 (+25 users @ 120s, total 75) 3-11
+2026-11-30 12:16:50,736 INFO o.a.j.t.JMeterThread: Stopping: Stress step 3 (+25 users @ 120s, total 75) 3-21
+2026-11-30 12:16:50,736 INFO o.a.j.t.JMeterThread: Stopping: Stress step 3 (+25 users @ 120s, total 75) 3-15
+2026-11-30 12:16:50,736 INFO o.a.j.t.JMeterThread: Stopping: Stress step 3 (+25 users @ 120s, total 75) 3-19
+2026-11-30 12:16:50,736 INFO o.a.j.t.JMeterThread: Stopping: Stress step 3 (+25 users @ 120s, total 75) 3-10
+2026-11-30 12:16:50,736 INFO o.a.j.t.JMeterThread: Stopping: Stress step 3 (+25 users @ 120s, total 75) 3-16
+2026-11-30 12:16:50,736 INFO o.a.j.t.JMeterThread: Stopping: Stress step 3 (+25 users @ 120s, total 75) 3-2
+2026-11-30 12:16:50,736 INFO o.a.j.t.JMeterThread: Stopping: Stress step 3 (+25 users @ 120s, total 75) 3-8
+2026-11-30 12:16:50,736 INFO o.a.j.t.JMeterThread: Stopping: Stress step 3 (+25 users @ 120s, total 75) 3-12
+2026-11-30 12:16:50,736 INFO o.a.j.t.JMeterThread: Stopping: Stress step 3 (+25 users @ 120s, total 75) 3-9
+2026-11-30 12:16:50,736 INFO o.a.j.t.JMeterThread: Stopping: Stress step 3 (+25 users @ 120s, total 75) 3-13
+2026-11-30 12:16:50,736 INFO o.a.j.t.JMeterThread: Stopping: Stress step 3 (+25 users @ 120s, total 75) 3-6
+2026-11-30 12:16:50,736 INFO o.a.j.t.JMeterThread: Stopping: Stress step 3 (+25 users @ 120s, total 75) 3-25
+2026-11-30 12:16:50,737 INFO o.a.j.t.JMeterThread: Stopping: Stress step 4 (+25 users @ 180s, total 100) 4-6
+2026-11-30 12:16:50,737 INFO o.a.j.t.JMeterThread: Stopping: Stress step 4 (+25 users @ 180s, total 100) 4-1
+2026-11-30 12:16:50,737 INFO o.a.j.t.JMeterThread: Stopping: Stress step 4 (+25 users @ 180s, total 100) 4-21
+2026-11-30 12:16:50,737 INFO o.a.j.t.JMeterThread: Stopping: Stress step 4 (+25 users @ 180s, total 100) 4-7
+2026-11-30 12:16:50,737 INFO o.a.j.t.JMeterThread: Stopping: Stress step 4 (+25 users @ 180s, total 100) 4-22
+2026-11-30 12:16:50,737 INFO o.a.j.t.JMeterThread: Stopping: Stress step 4 (+25 users @ 180s, total 100) 4-25
+2026-11-30 12:16:50,737 INFO o.a.j.t.JMeterThread: Stopping: Stress step 4 (+25 users @ 180s, total 100) 4-3
+2026-11-30 12:16:50,737 INFO o.a.j.t.JMeterThread: Stopping: Stress step 4 (+25 users @ 180s, total 100) 4-16
+2026-11-30 12:16:50,737 INFO o.a.j.t.JMeterThread: Stopping: Stress step 4 (+25 users @ 180s, total 100) 4-24
+2026-11-30 12:16:50,737 INFO o.a.j.t.JMeterThread: Stopping: Stress step 4 (+25 users @ 180s, total 100) 4-13
+2026-11-30 12:16:50,737 INFO o.a.j.t.JMeterThread: Stopping: Stress step 4 (+25 users @ 180s, total 100) 4-14
+2026-11-30 12:16:50,737 INFO o.a.j.t.JMeterThread: Stopping: Stress step 4 (+25 users @ 180s, total 100) 4-11
+2026-11-30 12:16:50,737 INFO o.a.j.t.JMeterThread: Stopping: Stress step 4 (+25 users @ 180s, total 100) 4-17
+2026-11-30 12:16:50,737 INFO o.a.j.t.JMeterThread: Stopping: Stress step 4 (+25 users @ 180s, total 100) 4-20
+2026-11-30 12:16:50,737 INFO o.a.j.t.JMeterThread: Stopping: Stress step 4 (+25 users @ 180s, total 100) 4-8
+2026-11-30 12:16:50,737 INFO o.a.j.t.JMeterThread: Stopping: Stress step 4 (+25 users @ 180s, total 100) 4-23
+2026-11-30 12:16:50,737 INFO o.a.j.t.JMeterThread: Stopping: Stress step 4 (+25 users @ 180s, total 100) 4-9
+2026-11-30 12:16:50,737 INFO o.a.j.t.JMeterThread: Stopping: Stress step 4 (+25 users @ 180s, total 100) 4-18
+2026-11-30 12:16:50,737 INFO o.a.j.t.JMeterThread: Stopping: Stress step 4 (+25 users @ 180s, total 100) 4-19
+2026-11-30 12:16:50,737 INFO o.a.j.t.JMeterThread: Stopping: Stress step 4 (+25 users @ 180s, total 100) 4-5
+2026-11-30 12:16:50,737 INFO o.a.j.t.JMeterThread: Stopping: Stress step 4 (+25 users @ 180s, total 100) 4-4
+2026-11-30 12:16:50,737 INFO o.a.j.t.JMeterThread: Stopping: Stress step 4 (+25 users @ 180s, total 100) 4-10
+2026-11-30 12:16:50,737 INFO o.a.j.t.JMeterThread: Stopping: Stress step 4 (+25 users @ 180s, total 100) 4-15
+2026-11-30 12:16:50,737 INFO o.a.j.t.JMeterThread: Stopping: Stress step 4 (+25 users @ 180s, total 100) 4-12
+2026-11-30 12:16:50,737 INFO o.a.j.t.JMeterThread: Stopping: Stress step 4 (+25 users @ 180s, total 100) 4-2
+2026-11-30 12:16:50,737 INFO o.a.j.t.JMeterThread: Stopping: Stress step 5 (+25 users @ 240s, total 125) 5-2
+2026-11-30 12:16:50,738 INFO o.a.j.t.JMeterThread: Stopping: Stress step 5 (+25 users @ 240s, total 125) 5-4
+2026-11-30 12:16:50,738 INFO o.a.j.t.JMeterThread: Stopping: Stress step 5 (+25 users @ 240s, total 125) 5-1
+2026-11-30 12:16:50,738 INFO o.a.j.t.JMeterThread: Stopping: Stress step 5 (+25 users @ 240s, total 125) 5-12
+2026-11-30 12:16:50,738 INFO o.a.j.t.JMeterThread: Stopping: Stress step 5 (+25 users @ 240s, total 125) 5-14
+2026-11-30 12:16:50,738 INFO o.a.j.t.JMeterThread: Stopping: Stress step 5 (+25 users @ 240s, total 125) 5-10
+2026-11-30 12:16:50,738 INFO o.a.j.t.JMeterThread: Stopping: Stress step 5 (+25 users @ 240s, total 125) 5-11
+2026-11-30 12:16:50,738 INFO o.a.j.t.JMeterThread: Stopping: Stress step 5 (+25 users @ 240s, total 125) 5-7
+2026-11-30 12:16:50,738 INFO o.a.j.t.JMeterThread: Stopping: Stress step 5 (+25 users @ 240s, total 125) 5-5
+2026-11-30 12:16:50,738 INFO o.a.j.t.JMeterThread: Stopping: Stress step 5 (+25 users @ 240s, total 125) 5-9
+2026-11-30 12:16:50,738 INFO o.a.j.t.JMeterThread: Stopping: Stress step 5 (+25 users @ 240s, total 125) 5-13
+2026-11-30 12:16:50,738 INFO o.a.j.t.JMeterThread: Stopping: Stress step 5 (+25 users @ 240s, total 125) 5-3
+2026-11-30 12:16:50,738 INFO o.a.j.t.JMeterThread: Stopping: Stress step 5 (+25 users @ 240s, total 125) 5-8
+2026-11-30 12:16:50,738 INFO o.a.j.t.JMeterThread: Stopping: Stress step 5 (+25 users @ 240s, total 125) 5-6
+2026-11-30 12:16:50,738 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 3 (+25 users @ 120s, total 75) 3-20
+2026-11-30 12:16:50,739 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 1 (+25 users @ 0s, total 25) 1-12
+2026-11-30 12:16:50,739 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 3 (+25 users @ 120s, total 75) 3-16
+2026-11-30 12:16:50,739 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 2 (+25 users @ 60s, total 50) 2-18
+2026-11-30 12:16:50,744 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 5 (+25 users @ 240s, total 125) 5-5
+2026-11-30 12:16:50,744 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 3 (+25 users @ 120s, total 75) 3-2
+2026-11-30 12:16:50,744 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 1 (+25 users @ 0s, total 25) 1-4
+2026-11-30 12:16:50,745 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 2 (+25 users @ 60s, total 50) 2-4
+2026-11-30 12:16:50,745 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 4 (+25 users @ 180s, total 100) 4-1
+2026-11-30 12:16:50,745 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 3 (+25 users @ 120s, total 75) 3-10
+2026-11-30 12:16:50,745 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 1 (+25 users @ 0s, total 25) 1-5
+2026-11-30 12:16:50,745 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 4 (+25 users @ 180s, total 100) 4-10
+2026-11-30 12:16:50,746 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 1 (+25 users @ 0s, total 25) 1-16
+2026-11-30 12:16:50,746 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 4 (+25 users @ 180s, total 100) 4-2
+2026-11-30 12:16:50,747 INFO o.a.j.t.JMeterThread: Thread started: Stress step 5 (+25 users @ 240s, total 125) 5-15
+2026-11-30 12:16:50,751 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 3 (+25 users @ 120s, total 75) 3-6
+2026-11-30 12:16:50,751 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 2 (+25 users @ 60s, total 50) 2-6
+2026-11-30 12:16:50,752 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 1 (+25 users @ 0s, total 25) 1-3
+2026-11-30 12:16:50,752 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 1 (+25 users @ 0s, total 25) 1-9
+2026-11-30 12:16:50,752 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 2 (+25 users @ 60s, total 50) 2-5
+2026-11-30 12:16:50,752 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 1 (+25 users @ 0s, total 25) 1-24
+2026-11-30 12:16:50,753 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 5 (+25 users @ 240s, total 125) 5-3
+2026-11-30 12:16:50,754 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 5 (+25 users @ 240s, total 125) 5-2
+2026-11-30 12:16:50,754 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 5 (+25 users @ 240s, total 125) 5-13
+2026-11-30 12:16:50,755 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 3 (+25 users @ 120s, total 75) 3-18
+2026-11-30 12:16:50,755 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 2 (+25 users @ 60s, total 50) 2-14
+2026-11-30 12:16:50,755 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 4 (+25 users @ 180s, total 100) 4-20
+2026-11-30 12:16:50,756 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 3 (+25 users @ 120s, total 75) 3-17
+2026-11-30 12:16:50,759 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 3 (+25 users @ 120s, total 75) 3-1
+2026-11-30 12:16:50,760 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 3 (+25 users @ 120s, total 75) 3-12
+2026-11-30 12:16:50,760 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 4 (+25 users @ 180s, total 100) 4-22
+2026-11-30 12:16:50,760 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 1 (+25 users @ 0s, total 25) 1-1
+2026-11-30 12:16:50,766 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 5 (+25 users @ 240s, total 125) 5-6
+2026-11-30 12:16:50,766 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 1 (+25 users @ 0s, total 25) 1-25
+2026-11-30 12:16:50,767 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 4 (+25 users @ 180s, total 100) 4-12
+2026-11-30 12:16:50,769 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 2 (+25 users @ 60s, total 50) 2-20
+2026-11-30 12:16:50,771 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 1 (+25 users @ 0s, total 25) 1-13
+2026-11-30 12:16:50,772 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 5 (+25 users @ 240s, total 125) 5-8
+2026-11-30 12:16:50,775 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 3 (+25 users @ 120s, total 75) 3-5
+2026-11-30 12:16:50,775 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 1 (+25 users @ 0s, total 25) 1-8
+2026-11-30 12:16:50,775 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 3 (+25 users @ 120s, total 75) 3-11
+2026-11-30 12:16:50,776 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 1 (+25 users @ 0s, total 25) 1-14
+2026-11-30 12:16:50,777 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 5 (+25 users @ 240s, total 125) 5-11
+2026-11-30 12:16:50,782 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 1 (+25 users @ 0s, total 25) 1-15
+2026-11-30 12:16:50,785 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 3 (+25 users @ 120s, total 75) 3-9
+2026-11-30 12:16:50,787 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 4 (+25 users @ 180s, total 100) 4-11
+2026-11-30 12:16:50,788 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 3 (+25 users @ 120s, total 75) 3-15
+2026-11-30 12:16:50,795 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 2 (+25 users @ 60s, total 50) 2-2
+2026-11-30 12:16:50,796 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 4 (+25 users @ 180s, total 100) 4-17
+2026-11-30 12:16:50,799 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 1 (+25 users @ 0s, total 25) 1-20
+2026-11-30 12:16:50,799 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 4 (+25 users @ 180s, total 100) 4-6
+2026-11-30 12:16:50,799 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 2 (+25 users @ 60s, total 50) 2-3
+2026-11-30 12:16:50,800 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 2 (+25 users @ 60s, total 50) 2-11
+2026-11-30 12:16:50,803 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 5 (+25 users @ 240s, total 125) 5-4
+2026-11-30 12:16:50,805 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 2 (+25 users @ 60s, total 50) 2-1
+2026-11-30 12:16:50,815 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 4 (+25 users @ 180s, total 100) 4-18
+2026-11-30 12:16:50,816 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 1 (+25 users @ 0s, total 25) 1-17
+2026-11-30 12:16:50,819 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 1 (+25 users @ 0s, total 25) 1-10
+2026-11-30 12:16:50,821 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 2 (+25 users @ 60s, total 50) 2-16
+2026-11-30 12:16:50,821 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 4 (+25 users @ 180s, total 100) 4-5
+2026-11-30 12:16:50,822 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 2 (+25 users @ 60s, total 50) 2-10
+2026-11-30 12:16:50,822 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 2 (+25 users @ 60s, total 50) 2-23
+2026-11-30 12:16:50,825 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 3 (+25 users @ 120s, total 75) 3-8
+2026-11-30 12:16:50,827 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 2 (+25 users @ 60s, total 50) 2-8
+2026-11-30 12:16:50,827 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 2 (+25 users @ 60s, total 50) 2-24
+2026-11-30 12:16:50,827 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 1 (+25 users @ 0s, total 25) 1-23
+2026-11-30 12:16:50,827 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 3 (+25 users @ 120s, total 75) 3-4
+2026-11-30 12:16:50,828 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 2 (+25 users @ 60s, total 50) 2-21
+2026-11-30 12:16:50,828 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 1 (+25 users @ 0s, total 25) 1-6
+2026-11-30 12:16:50,834 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 4 (+25 users @ 180s, total 100) 4-9
+2026-11-30 12:16:50,838 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 1 (+25 users @ 0s, total 25) 1-18
+2026-11-30 12:16:50,839 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 3 (+25 users @ 120s, total 75) 3-25
+2026-11-30 12:16:50,842 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 2 (+25 users @ 60s, total 50) 2-17
+2026-11-30 12:16:50,844 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 3 (+25 users @ 120s, total 75) 3-23
+2026-11-30 12:16:50,845 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 5 (+25 users @ 240s, total 125) 5-10
+2026-11-30 12:16:50,848 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 2 (+25 users @ 60s, total 50) 2-15
+2026-11-30 12:16:50,851 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 3 (+25 users @ 120s, total 75) 3-14
+2026-11-30 12:16:50,852 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 3 (+25 users @ 120s, total 75) 3-7
+2026-11-30 12:16:50,854 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 4 (+25 users @ 180s, total 100) 4-14
+2026-11-30 12:16:50,854 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 2 (+25 users @ 60s, total 50) 2-25
+2026-11-30 12:16:50,857 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 4 (+25 users @ 180s, total 100) 4-4
+2026-11-30 12:16:50,860 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 5 (+25 users @ 240s, total 125) 5-9
+2026-11-30 12:16:50,862 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 1 (+25 users @ 0s, total 25) 1-22
+2026-11-30 12:16:50,871 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 2 (+25 users @ 60s, total 50) 2-22
+2026-11-30 12:16:50,878 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 4 (+25 users @ 180s, total 100) 4-19
+2026-11-30 12:16:50,880 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 4 (+25 users @ 180s, total 100) 4-15
+2026-11-30 12:16:50,898 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 1 (+25 users @ 0s, total 25) 1-2
+2026-11-30 12:16:50,901 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 2 (+25 users @ 60s, total 50) 2-12
+2026-11-30 12:16:50,904 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 2 (+25 users @ 60s, total 50) 2-9
+2026-11-30 12:16:50,904 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 3 (+25 users @ 120s, total 75) 3-22
+2026-11-30 12:16:50,906 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 5 (+25 users @ 240s, total 125) 5-7
+2026-11-30 12:16:50,912 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 4 (+25 users @ 180s, total 100) 4-23
+2026-11-30 12:16:50,917 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 3 (+25 users @ 120s, total 75) 3-21
+2026-11-30 12:16:50,918 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 5 (+25 users @ 240s, total 125) 5-14
+2026-11-30 12:16:50,923 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 5 (+25 users @ 240s, total 125) 5-12
+2026-11-30 12:16:50,926 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 4 (+25 users @ 180s, total 100) 4-21
+2026-11-30 12:16:50,932 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 4 (+25 users @ 180s, total 100) 4-13
+2026-11-30 12:16:50,937 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 1 (+25 users @ 0s, total 25) 1-21
+2026-11-30 12:16:50,940 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 3 (+25 users @ 120s, total 75) 3-13
+2026-11-30 12:16:50,941 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 2 (+25 users @ 60s, total 50) 2-13
+2026-11-30 12:16:50,942 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 5 (+25 users @ 240s, total 125) 5-1
+2026-11-30 12:16:50,946 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 3 (+25 users @ 120s, total 75) 3-24
+2026-11-30 12:16:50,955 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 3 (+25 users @ 120s, total 75) 3-3
+2026-11-30 12:16:50,958 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 1 (+25 users @ 0s, total 25) 1-19
+2026-11-30 12:16:50,960 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 4 (+25 users @ 180s, total 100) 4-24
+2026-11-30 12:16:50,965 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 4 (+25 users @ 180s, total 100) 4-25
+2026-11-30 12:16:50,977 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 1 (+25 users @ 0s, total 25) 1-11
+2026-11-30 12:16:50,984 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 4 (+25 users @ 180s, total 100) 4-3
+2026-11-30 12:16:50,991 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 1 (+25 users @ 0s, total 25) 1-7
+2026-11-30 12:16:50,996 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 2 (+25 users @ 60s, total 50) 2-7
+2026-11-30 12:16:50,997 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 4 (+25 users @ 180s, total 100) 4-16
+2026-11-30 12:16:51,021 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 2 (+25 users @ 60s, total 50) 2-19
+2026-11-30 12:16:51,049 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 4 (+25 users @ 180s, total 100) 4-8
+2026-11-30 12:16:51,922 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 3 (+25 users @ 120s, total 75) 3-19
+2026-11-30 12:16:55,150 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 4 (+25 users @ 180s, total 100) 4-7
+2026-11-30 12:17:00,047 INFO o.a.j.r.Summariser: summary +   7925 in 00:00:30 =  263.8/s Avg:    68 Min:    36 Max:  6640 Err:    37 (0.47%) Active: 1 Started: 115 Finished: 114
+2026-11-30 12:17:00,048 INFO o.a.j.r.Summariser: summary =  57661 in 00:04:15 =  226.1/s Avg:    60 Min:    36 Max:  6640 Err:    37 (0.06%)
+2026-11-30 12:17:30,109 INFO o.a.j.r.Summariser: summary +    114 in 00:00:30 =    3.8/s Avg:    61 Min:    44 Max:   140 Err:     0 (0.00%) Active: 1 Started: 115 Finished: 114
+2026-11-30 12:17:30,110 INFO o.a.j.r.Summariser: summary =  57775 in 00:04:45 =  202.7/s Avg:    60 Min:    36 Max:  6640 Err:    37 (0.06%)
+2026-11-30 12:18:00,053 INFO o.a.j.r.Summariser: summary +    111 in 00:00:30 =    3.7/s Avg:    65 Min:    44 Max:   160 Err:     0 (0.00%) Active: 1 Started: 115 Finished: 114
+2026-11-30 12:18:00,053 INFO o.a.j.r.Summariser: summary =  57886 in 00:05:15 =  183.7/s Avg:    60 Min:    36 Max:  6640 Err:    37 (0.06%)
+2026-11-30 12:18:30,045 INFO o.a.j.r.Summariser: summary +    111 in 00:00:30 =    3.7/s Avg:    63 Min:    44 Max:   161 Err:     0 (0.00%) Active: 1 Started: 115 Finished: 114
+2026-11-30 12:18:30,045 INFO o.a.j.r.Summariser: summary =  57997 in 00:05:45 =  168.1/s Avg:    60 Min:    36 Max:  6640 Err:    37 (0.06%)
+2026-11-30 12:19:00,147 INFO o.a.j.r.Summariser: summary +    114 in 00:00:30 =    3.8/s Avg:    62 Min:    39 Max:   183 Err:     0 (0.00%) Active: 1 Started: 115 Finished: 114
+2026-11-30 12:19:00,147 INFO o.a.j.r.Summariser: summary =  58111 in 00:06:15 =  154.9/s Avg:    60 Min:    36 Max:  6640 Err:    37 (0.06%)
+2026-11-30 12:19:30,025 INFO o.a.j.r.Summariser: summary +    117 in 00:00:30 =    3.9/s Avg:    57 Min:    39 Max:   194 Err:     0 (0.00%) Active: 1 Started: 115 Finished: 114
+2026-11-30 12:19:30,025 INFO o.a.j.r.Summariser: summary =  58228 in 00:06:45 =  143.8/s Avg:    60 Min:    36 Max:  6640 Err:    37 (0.06%)
+2026-11-30 12:19:44,844 INFO o.a.j.t.JMeterThread: Thread finished: Stress step 5 (+25 users @ 240s, total 125) 5-15
+2026-11-30 12:19:44,845 INFO o.a.j.e.StandardJMeterEngine: Notifying test listeners of end of test
+2026-11-30 12:19:44,845 INFO o.a.j.s.FileServer: Close: data/posts.csv
+2026-11-30 12:19:44,849 INFO o.a.j.r.Summariser: summary +     54 in 00:00:15 =    3.6/s Avg:    59 Min:    39 Max:   147 Err:     0 (0.00%) Active: 0 Started: 115 Finished: 115
+2026-11-30 12:19:44,849 INFO o.a.j.r.Summariser: summary =  58282 in 00:07:00 =  138.8/s Avg:    60 Min:    36 Max:  6640 Err:    37 (0.06%)
+2026-11-30 12:19:44,849 INFO o.a.j.JMeter: Generating Dashboard
+2026-11-30 12:19:44,850 INFO o.a.j.r.d.ReportGenerator: Flushing result collector before report Generation
+2026-11-30 12:19:44,862 INFO o.a.j.r.p.NormalizerSampleConsumer: Using format, 'ms', to parse timeStamp field
+2026-11-30 12:19:45,904 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.AggregateConsumer#stopProducing(): beginDate produced 0 samples
+2026-11-30 12:19:45,904 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.AggregateConsumer#stopProducing(): endDate produced 0 samples
+2026-11-30 12:19:45,906 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.ApdexSummaryConsumer#stopProducing(): apdexSummary produced 0 samples
+2026-11-30 12:19:45,906 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.RequestsSummaryConsumer#stopProducing(): requestsSummary produced 0 samples
+2026-11-30 12:19:45,920 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.StatisticsSummaryConsumer#stopProducing(): statisticsSummary produced 0 samples
+2026-11-30 12:19:45,923 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.Top5ErrorsBySamplerConsumer#stopProducing(): top5ErrorsBySampler produced 0 samples
+2026-11-30 12:19:45,923 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.ErrorsSummaryConsumer#stopProducing(): errorsSummary produced 0 samples
+2026-11-30 12:19:45,923 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.HitsPerSecondGraphConsumer#stopProducing(): hitsPerSecond produced 0 samples
+2026-11-30 12:19:46,390 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.LatencyVSRequestGraphConsumer#stopProducing(): latencyVsRequest produced 0 samples
+2026-11-30 12:19:46,394 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.SyntheticResponseTimeDistributionGraphConsumer#stopProducing(): syntheticResponseTimeDistribution produced 0 samples
+2026-11-30 12:19:46,394 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.BytesThroughputGraphConsumer#stopProducing(): bytesThroughputOverTime produced 0 samples
+2026-11-30 12:19:46,394 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.CodesPerSecondGraphConsumer#stopProducing(): codesPerSecond produced 0 samples
+2026-11-30 12:19:46,755 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeVSRequestGraphConsumer#stopProducing(): responseTimeVsRequest produced 0 samples
+2026-11-30 12:19:46,759 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): startIntervalControlerFilter produced 407974 samples
+2026-11-30 12:19:46,759 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TotalTPSGraphConsumer#stopProducing(): totalTPS produced 0 samples
+2026-11-30 12:19:46,760 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ActiveThreadsGraphConsumer#stopProducing(): activeThreadsOverTime produced 0 samples
+2026-11-30 12:19:46,760 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TimeVSThreadGraphConsumer#stopProducing(): timeVsThreads produced 0 samples
+2026-11-30 12:19:46,760 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeDistributionGraphConsumer#stopProducing(): responseTimeDistribution produced 0 samples
+2026-11-30 12:19:46,760 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TransactionsPerSecondGraphConsumer#stopProducing(): transactionsPerSecond produced 0 samples
+2026-11-30 12:19:46,760 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimePercentilesGraphConsumer#stopProducing(): responseTimePercentiles produced 0 samples
+2026-11-30 12:19:46,768 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimePercentilesOverTimeGraphConsumer#stopProducing(): responseTimePercentilesOverTime produced 0 samples
+2026-11-30 12:19:46,771 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeOverTimeGraphConsumer#stopProducing(): responseTimesOverTime produced 0 samples
+2026-11-30 12:19:46,771 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ConnectTimeOverTimeGraphConsumer#stopProducing(): connectTimeOverTime produced 0 samples
+2026-11-30 12:19:46,771 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.LatencyOverTimeGraphConsumer#stopProducing(): latenciesOverTime produced 0 samples
+2026-11-30 12:19:46,771 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): nameFilter produced 874230 samples
+2026-11-30 12:19:46,771 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): dateRangeFilter produced 174846 samples
+2026-11-30 12:19:46,771 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.NormalizerSampleConsumer#stopProducing(): normalizer produced 58282 samples
+2026-11-30 12:19:46,772 INFO o.a.j.r.p.CsvFileSampleSource: produce(): 58282 samples produced in 1s 886 ms on channel 0
+2026-11-30 12:19:46,772 INFO o.a.j.r.d.ReportGenerator: Exporting data using exporter:'json' of className:'org.apache.jmeter.report.dashboard.JsonExporter'
+2026-11-30 12:19:46,839 INFO o.a.j.r.d.JsonExporter: Found data for consumer statisticsSummary in context
+2026-11-30 12:19:46,839 INFO o.a.j.r.d.JsonExporter: Creating statistics for overall
+2026-11-30 12:19:46,841 INFO o.a.j.r.d.JsonExporter: Creating statistics for other transactions
+2026-11-30 12:19:46,841 INFO o.a.j.r.d.JsonExporter: Checking output folder
+2026-11-30 12:19:46,841 INFO o.a.j.r.d.JsonExporter: Writing statistics JSON to C:\Users\juanpa\Documents\Pruebas\Tarea9\repo\students\juanpagutierrez\homework-9\results\stress_test_report\statistics.json
+2026-11-30 12:19:46,883 INFO o.a.j.r.d.ReportGenerator: Exporting data using exporter:'html' of className:'org.apache.jmeter.report.dashboard.HtmlTemplateExporter'
+2026-11-30 12:19:46,885 INFO o.a.j.r.d.HtmlTemplateExporter: Will generate dashboard in folder: C:\Users\juanpa\Documents\Pruebas\Tarea9\repo\students\juanpagutierrez\homework-9\results\stress_test_report
+2026-11-30 12:19:47,029 INFO o.a.j.r.d.HtmlTemplateExporter: Report will be generated in: C:\Users\juanpa\Documents\Pruebas\Tarea9\repo\students\juanpagutierrez\homework-9\results\stress_test_report, creating folder structure
+2026-11-30 12:19:47,031 INFO o.a.j.r.d.TemplateVisitor: Copying folder from 'C:\Users\juanpa\AppData\Local\Temp\claude\8e3ba6ff129e7b4f\6aef8b90-76e3-4757-b843-f33843258a37\scratchpad\jm\apache-jmeter-5.6.3\bin\report-template' to 'C:\Users\juanpa\Documents\Pruebas\Tarea9\repo\students\juanpagutierrez\homework-9\results\stress_test_report', got message: C:\Users\juanpa\Documents\Pruebas\Tarea9\repo\students\juanpagutierrez\homework-9\results\stress_test_report, found non empty folder with following content [C:\Users\juanpa\Documents\Pruebas\Tarea9\repo\students\juanpagutierrez\homework-9\results\stress_test_report\statistics.json], will be ignored
+2026-11-30 12:19:47,316 INFO o.a.j.JMeter: Dashboard generated

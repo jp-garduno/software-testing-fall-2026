@@ -1,0 +1,15 @@
+WARN StatusConsoleListener The use of package scanning to locate plugins is deprecated and will be removed in a future release
+WARN StatusConsoleListener The use of package scanning to locate plugins is deprecated and will be removed in a future release
+WARN StatusConsoleListener The use of package scanning to locate plugins is deprecated and will be removed in a future release
+WARN StatusConsoleListener The use of package scanning to locate plugins is deprecated and will be removed in a future release
+Creating summariser <summary>
+Created the tree successfully using C:\Users\david\MYSHIT\homework-9\students\davidvaldezm\homework-9\jmeter\stress_test.jmx
+Starting standalone test @ 2026 Nov 30 12:51:22 CST (1796064682987)
+Waiting for possible Shutdown/StopTestNow/HeapDump/ThreadDump message on port 4445
+summary +     65 in 00:00:07 =    9.9/s Avg:    23 Min:    13 Max:    97 Err:     0 (0.00%) Active: 8 Started: 8 Finished: 0
+summary +    685 in 00:00:30 =   22.8/s Avg:    19 Min:    11 Max:    63 Err:     0 (0.00%) Active: 16 Started: 16 Finished: 0
+summary =    750 in 00:00:37 =   20.5/s Avg:    19 Min:    11 Max:    97 Err:     0 (0.00%)
+summary +   1449 in 00:00:27 =   54.3/s Avg:    78 Min:     9 Max:  1587 Err:    57 (3.93%) Active: 0 Started: 128 Finished: 128
+summary =   2199 in 00:01:03 =   34.8/s Avg:    58 Min:     9 Max:  1587 Err:    57 (2.59%)
+Tidying up ...    @ 2026 Nov 30 12:52:26 CST (1796064746690)
+... end of run

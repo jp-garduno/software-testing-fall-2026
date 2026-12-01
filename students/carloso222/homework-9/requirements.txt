@@ -1,0 +1,5 @@
+# scripts/analyze_results.py: charts in screenshots/ (the tables need only the standard library)
+matplotlib>=3.8
+# scripts/capture_report_screenshots.py: screenshots of the HTML dashboards
+# (also in the repository's requirements.txt; run `playwright install chromium` once)
+playwright>=1.41
