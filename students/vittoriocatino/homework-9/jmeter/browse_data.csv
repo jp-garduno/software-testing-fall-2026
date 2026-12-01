@@ -1,0 +1,121 @@
+caso,busqueda,cantidad
+CAT-001,Cuaderno,2
+CAT-002,Cuaderno rojo,3
+CAT-003,Cuaderno verde,4
+CAT-004,Cuaderno negro,1
+CAT-005,Cuaderno gris,2
+CAT-006,Cuaderno blanco,3
+CAT-007,Cuaderno mediano,4
+CAT-008,Cuaderno escolar,1
+CAT-009,Cuaderno profesional,2
+CAT-010,Cuaderno compacto,3
+CAT-011,Cuaderno reciclado,4
+CAT-012,Cuaderno metalico,1
+CAT-013,Pluma,2
+CAT-014,Pluma rojo,3
+CAT-015,Pluma verde,4
+CAT-016,Pluma negro,1
+CAT-017,Pluma gris,2
+CAT-018,Pluma blanco,3
+CAT-019,Pluma mediano,4
+CAT-020,Pluma escolar,1
+CAT-021,Pluma profesional,2
+CAT-022,Pluma compacto,3
+CAT-023,Pluma reciclado,4
+CAT-024,Pluma metalico,1
+CAT-025,Calculadora,2
+CAT-026,Calculadora rojo,3
+CAT-027,Calculadora verde,4
+CAT-028,Calculadora negro,1
+CAT-029,Calculadora gris,2
+CAT-030,Calculadora blanco,3
+CAT-031,Calculadora mediano,4
+CAT-032,Calculadora escolar,1
+CAT-033,Calculadora profesional,2
+CAT-034,Calculadora compacto,3
+CAT-035,Calculadora reciclado,4
+CAT-036,Calculadora metalico,1
+CAT-037,Mochila,2
+CAT-038,Mochila rojo,3
+CAT-039,Mochila verde,4
+CAT-040,Mochila negro,1
+CAT-041,Mochila gris,2
+CAT-042,Mochila blanco,3
+CAT-043,Mochila mediano,4
+CAT-044,Mochila escolar,1
+CAT-045,Mochila profesional,2
+CAT-046,Mochila compacto,3
+CAT-047,Mochila reciclado,4
+CAT-048,Mochila metalico,1
+CAT-049,Acuarela,2
+CAT-050,Acuarela rojo,3
+CAT-051,Acuarela verde,4
+CAT-052,Acuarela negro,1
+CAT-053,Acuarela gris,2
+CAT-054,Acuarela blanco,3
+CAT-055,Acuarela mediano,4
+CAT-056,Acuarela escolar,1
+CAT-057,Acuarela profesional,2
+CAT-058,Acuarela compacto,3
+CAT-059,Acuarela reciclado,4
+CAT-060,Acuarela metalico,1
+CAT-061,Marcador,2
+CAT-062,Marcador rojo,3
+CAT-063,Marcador verde,4
+CAT-064,Marcador negro,1
+CAT-065,Marcador gris,2
+CAT-066,Marcador blanco,3
+CAT-067,Marcador mediano,4
+CAT-068,Marcador escolar,1
+CAT-069,Marcador profesional,2
+CAT-070,Marcador compacto,3
+CAT-071,Marcador reciclado,4
+CAT-072,Marcador metalico,1
+CAT-073,Pincel,2
+CAT-074,Pincel rojo,3
+CAT-075,Pincel verde,4
+CAT-076,Pincel negro,1
+CAT-077,Pincel gris,2
+CAT-078,Pincel blanco,3
+CAT-079,Pincel mediano,4
+CAT-080,Pincel escolar,1
+CAT-081,Pincel profesional,2
+CAT-082,Pincel compacto,3
+CAT-083,Pincel reciclado,4
+CAT-084,Pincel metalico,1
+CAT-085,Regla,2
+CAT-086,Regla rojo,3
+CAT-087,Regla verde,4
+CAT-088,Regla negro,1
+CAT-089,Regla gris,2
+CAT-090,Regla blanco,3
+CAT-091,Regla mediano,4
+CAT-092,Regla escolar,1
+CAT-093,Regla profesional,2
+CAT-094,Regla compacto,3
+CAT-095,Regla reciclado,4
+CAT-096,Regla metalico,1
+CAT-097,Carpeta,2
+CAT-098,Carpeta rojo,3
+CAT-099,Carpeta verde,4
+CAT-100,Carpeta negro,1
+CAT-101,Carpeta gris,2
+CAT-102,Carpeta blanco,3
+CAT-103,Carpeta mediano,4
+CAT-104,Carpeta escolar,1
+CAT-105,Carpeta profesional,2
+CAT-106,Carpeta compacto,3
+CAT-107,Carpeta reciclado,4
+CAT-108,Carpeta metalico,1
+CAT-109,Libreta,2
+CAT-110,Libreta rojo,3
+CAT-111,Libreta verde,4
+CAT-112,Libreta negro,1
+CAT-113,Libreta gris,2
+CAT-114,Libreta blanco,3
+CAT-115,Libreta mediano,4
+CAT-116,Libreta escolar,1
+CAT-117,Libreta profesional,2
+CAT-118,Libreta compacto,3
+CAT-119,Libreta reciclado,4
+CAT-120,Libreta metalico,1

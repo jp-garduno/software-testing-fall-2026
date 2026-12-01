@@ -1,0 +1,886 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1796076199086,352,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-3,text,true,,1171,210,7,7,https://jsonplaceholder.typicode.com/posts/5,352,0,278
+1796076199104,334,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-1,text,true,,1220,210,7,7,https://jsonplaceholder.typicode.com/posts/2,334,0,260
+1796076199411,190,GET /posts,200,OK,Carga base (10 usuarios) 1-2,text,true,,28462,208,7,7,https://jsonplaceholder.typicode.com/posts,185,0,118
+1796076200594,222,POST /posts,201,Created,Carga base (10 usuarios) 1-4,text,true,,1220,394,9,9,https://jsonplaceholder.typicode.com/posts,222,0,121
+1796076201017,66,GET /posts/{id}/comments (correlacionado),200,OK,Carga base (10 usuarios) 1-2,text,true,,2456,220,10,10,https://jsonplaceholder.typicode.com/posts/65/comments,65,0,0
+1796076196879,256,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-2,,true,,30918,428,10,10,null,250,3951,118
+1796076201032,192,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-6,text,true,,1203,210,10,10,https://jsonplaceholder.typicode.com/posts/8,192,0,125
+1796076201260,193,GET /posts,200,OK,Carga base (10 usuarios) 1-5,text,true,,28470,208,10,10,https://jsonplaceholder.typicode.com/posts,188,0,118
+1796076201549,66,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-1,text,true,,1454,210,10,10,https://jsonplaceholder.typicode.com/users/1,66,0,0
+1796076196392,400,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-1,,true,,2674,420,10,10,null,400,4823,260
+1796076201821,191,GET /posts,200,OK,Carga base (10 usuarios) 1-7,text,true,,28466,208,10,10,https://jsonplaceholder.typicode.com/posts,186,0,121
+1796076202243,195,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-8,text,true,,1291,211,10,10,https://jsonplaceholder.typicode.com/posts/13,195,0,123
+1796076202451,61,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-3,text,true,,1452,210,10,10,https://jsonplaceholder.typicode.com/users/1,61,0,0
+1796076197376,413,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-3,,true,,2623,420,10,10,null,413,4724,278
+1796076202715,72,GET /posts/{id}/comments,200,OK,Carga base (10 usuarios) 1-1,text,true,,2578,220,10,10,https://jsonplaceholder.typicode.com/posts/18/comments,71,0,0
+1796076202789,68,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-6,text,true,,1462,210,10,10,https://jsonplaceholder.typicode.com/users/1,68,0,0
+1796076198876,260,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-6,,true,,2665,420,10,10,null,260,3722,125
+1796076202811,68,GET /posts/{id}/comments (correlacionado),200,OK,Carga base (10 usuarios) 1-5,text,true,,2663,220,10,10,https://jsonplaceholder.typicode.com/posts/17/comments,67,0,0
+1796076198376,261,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-5,,true,,31133,428,10,10,null,255,4243,118
+1796076202790,99,PUT /posts/{id},200,OK,Carga base (10 usuarios) 1-4,text,true,,1090,416,10,10,https://jsonplaceholder.typicode.com/posts/6,99,0,0
+1796076203150,191,GET /posts,200,OK,Carga base (10 usuarios) 1-9,text,true,,28462,208,10,10,https://jsonplaceholder.typicode.com/posts,187,0,121
+1796076203317,69,GET /posts/{id}/comments,200,OK,Carga base (10 usuarios) 1-2,text,true,,2502,219,10,10,https://jsonplaceholder.typicode.com/posts/3/comments,68,0,0
+1796076203665,188,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-10,text,true,,1253,211,10,10,https://jsonplaceholder.typicode.com/posts/16,188,0,120
+1796076204029,61,GET /posts/{id}/comments (correlacionado),200,OK,Carga base (10 usuarios) 1-7,text,true,,2442,220,10,10,https://jsonplaceholder.typicode.com/posts/35/comments,61,0,0
+1796076199378,252,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-7,,true,,30908,428,10,10,null,247,4461,121
+1796076204326,70,GET /posts/{id}/comments,200,OK,Carga base (10 usuarios) 1-6,text,true,,2412,219,10,10,https://jsonplaceholder.typicode.com/posts/8/comments,69,0,0
+1796076204464,62,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-8,text,true,,1454,210,10,10,https://jsonplaceholder.typicode.com/users/2,62,0,0
+1796076199878,257,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-8,,true,,2745,421,10,10,null,257,4392,123
+1796076204523,74,GET /posts,200,OK,Carga base (10 usuarios) 1-5,text,true,,28464,208,10,10,https://jsonplaceholder.typicode.com/posts,68,0,0
+1796076204606,65,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-1,text,true,,1170,211,10,10,https://jsonplaceholder.typicode.com/posts/22,65,0,0
+1796076204744,71,GET /posts,200,OK,Carga base (10 usuarios) 1-3,text,true,,28466,208,10,10,https://jsonplaceholder.typicode.com/posts,65,0,0
+1796076204776,62,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-4,text,true,,1171,211,10,10,https://jsonplaceholder.typicode.com/posts/25,62,0,0
+1796076204882,66,GET /posts/{id}/comments (correlacionado),200,OK,Carga base (10 usuarios) 1-9,text,true,,2497,220,10,10,https://jsonplaceholder.typicode.com/posts/57/comments,66,0,0
+1796076200376,257,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-9,,true,,30959,428,10,10,null,253,4316,121
+1796076205450,100,POST /posts,201,Created,Carga base (10 usuarios) 1-2,text,true,,1212,388,10,10,https://jsonplaceholder.typicode.com/posts,100,0,0
+1796076205851,67,GET /posts/{id}/comments (correlacionado),200,OK,Carga base (10 usuarios) 1-3,text,true,,2674,220,10,10,https://jsonplaceholder.typicode.com/posts/75/comments,66,0,0
+1796076202513,138,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-3,,true,,31140,428,10,10,null,131,3267,0
+1796076205894,61,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-7,text,true,,1203,211,10,10,https://jsonplaceholder.typicode.com/posts/11,61,0,0
+1796076206200,77,GET /posts,200,OK,Carga base (10 usuarios) 1-6,text,true,,28470,208,10,10,https://jsonplaceholder.typicode.com/posts,71,0,0
+1796076206299,68,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-9,text,true,,1191,211,10,10,https://jsonplaceholder.typicode.com/posts/28,68,0,0
+1796076206395,69,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-10,text,true,,1462,210,10,10,https://jsonplaceholder.typicode.com/users/2,69,0,0
+1796076200874,257,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-10,,true,,2715,421,10,10,null,257,5334,120
+1796076206530,71,GET /posts/{id}/comments,200,OK,Carga base (10 usuarios) 1-8,text,true,,2510,220,10,10,https://jsonplaceholder.typicode.com/posts/13/comments,71,0,0
+1796076207123,64,GET /posts/{id}/comments (correlacionado),200,OK,Carga base (10 usuarios) 1-5,text,true,,2446,220,10,10,https://jsonplaceholder.typicode.com/posts/37/comments,64,0,0
+1796076202880,138,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-5,,true,,30910,428,10,10,null,132,4169,0
+1796076207314,62,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-7,text,true,,1456,210,10,10,https://jsonplaceholder.typicode.com/users/2,62,0,0
+1796076204091,123,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-7,,true,,2659,421,10,10,null,123,3162,0
+1796076207386,66,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-9,text,true,,1469,210,10,10,https://jsonplaceholder.typicode.com/users/3,65,0,0
+1796076204949,134,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-9,,true,,2660,421,10,10,null,133,2369,0
+1796076207533,66,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-1,text,true,,1471,210,10,10,https://jsonplaceholder.typicode.com/users/3,66,0,0
+1796076202788,131,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-1,,true,,2641,421,10,10,null,131,4679,0
+1796076207617,69,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-4,text,true,,1475,210,10,10,https://jsonplaceholder.typicode.com/users/3,69,0,0
+1796076202890,131,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-4,,true,,2646,421,10,10,null,131,4665,0
+1796076207669,100,PUT /posts/{id},200,OK,Carga base (10 usuarios) 1-2,text,true,,1097,412,10,10,https://jsonplaceholder.typicode.com/posts/26,100,0,0
+1796076207731,69,GET /posts/{id}/comments (correlacionado),200,OK,Carga base (10 usuarios) 1-6,text,true,,2549,220,10,10,https://jsonplaceholder.typicode.com/posts/16/comments,69,0,0
+1796076204397,146,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-6,,true,,31019,428,10,10,null,140,3257,0
+1796076207835,61,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-3,text,true,,1187,211,10,10,https://jsonplaceholder.typicode.com/posts/19,61,0,0
+1796076208256,103,POST /posts,201,Created,Carga base (10 usuarios) 1-10,text,true,,1204,382,10,10,https://jsonplaceholder.typicode.com/posts,103,0,0
+1796076208763,66,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-4,text,true,,1251,211,10,10,https://jsonplaceholder.typicode.com/posts/36,66,0,0
+1796076208992,67,GET /posts/{id}/comments,200,OK,Carga base (10 usuarios) 1-5,text,true,,2577,220,10,10,https://jsonplaceholder.typicode.com/posts/23/comments,67,0,0
+1796076209276,70,GET /posts,200,OK,Carga base (10 usuarios) 1-8,text,true,,28462,208,10,10,https://jsonplaceholder.typicode.com/posts,63,0,0
+1796076209309,68,GET /posts/{id}/comments,200,OK,Carga base (10 usuarios) 1-2,text,true,,2592,220,10,10,https://jsonplaceholder.typicode.com/posts/38/comments,67,0,0
+1796076209398,69,GET /posts,200,OK,Carga base (10 usuarios) 1-1,text,true,,28458,208,10,10,https://jsonplaceholder.typicode.com/posts,62,0,0
+1796076209853,63,GET /posts/{id}/comments,200,OK,Carga base (10 usuarios) 1-9,text,true,,2561,220,10,10,https://jsonplaceholder.typicode.com/posts/28/comments,62,0,0
+1796076209878,65,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-7,text,true,,1166,211,10,10,https://jsonplaceholder.typicode.com/posts/33,65,0,0
+1796076210203,63,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-5,text,true,,1264,211,10,10,https://jsonplaceholder.typicode.com/posts/42,63,0,0
+1796076210415,62,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-3,text,true,,1456,210,10,10,https://jsonplaceholder.typicode.com/users/2,62,0,0
+1796076205918,123,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-3,,true,,2643,421,10,10,null,123,4436,0
+1796076210438,68,GET /posts,200,OK,Carga base (10 usuarios) 1-6,text,true,,28460,208,10,10,https://jsonplaceholder.typicode.com/posts,62,0,0
+1796076211135,63,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-4,text,true,,1471,210,10,10,https://jsonplaceholder.typicode.com/users/4,62,0,0
+1796076207687,129,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-4,,true,,2722,421,10,10,null,128,3382,0
+1796076211359,105,PUT /posts/{id},200,OK,Carga base (10 usuarios) 1-10,text,true,,1087,406,10,10,https://jsonplaceholder.typicode.com/posts/16,104,0,0
+1796076211459,62,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-7,text,true,,1467,210,10,10,https://jsonplaceholder.typicode.com/users/4,61,0,0
+1796076207378,127,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-7,,true,,2633,421,10,10,null,126,4016,0
+1796076211464,72,GET /posts,200,OK,Carga base (10 usuarios) 1-2,text,true,,28468,208,10,10,https://jsonplaceholder.typicode.com/posts,65,0,0
+1796076211621,75,GET /posts/{id}/comments (correlacionado),200,OK,Carga base (10 usuarios) 1-1,text,true,,2430,220,10,10,https://jsonplaceholder.typicode.com/posts/85/comments,75,0,0
+1796076207600,144,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-1,,true,,30888,428,10,10,null,137,3952,0
+1796076212040,68,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-9,text,true,,1179,211,10,10,https://jsonplaceholder.typicode.com/posts/45,68,0,0
+1796076212097,78,GET /posts/{id}/comments (correlacionado),200,OK,Carga base (10 usuarios) 1-8,text,true,,2573,220,10,10,https://jsonplaceholder.typicode.com/posts/67/comments,77,0,0
+1796076206601,148,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-8,,true,,31035,428,10,10,null,140,5427,0
+1796076212786,70,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-1,text,true,,1212,211,10,10,https://jsonplaceholder.typicode.com/posts/48,70,0,0
+1796076212901,66,GET /posts/{id}/comments (correlacionado),200,OK,Carga base (10 usuarios) 1-2,text,true,,2432,220,10,10,https://jsonplaceholder.typicode.com/posts/85/comments,66,0,0
+1796076209377,138,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-2,,true,,30900,428,10,10,null,131,3453,0
+1796076213098,66,GET /posts,200,OK,Carga base (10 usuarios) 1-10,text,true,,28466,208,10,10,https://jsonplaceholder.typicode.com/posts,60,0,0
+1796076213127,105,POST /posts,201,Created,Carga base (10 usuarios) 1-3,text,true,,1196,380,10,10,https://jsonplaceholder.typicode.com/posts,105,0,0
+1796076213215,71,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-5,text,true,,1457,210,10,10,https://jsonplaceholder.typicode.com/users/5,71,0,0
+1796076209060,134,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-5,,true,,2721,421,10,10,null,134,4093,0
+1796076213244,72,GET /posts/{id}/comments (correlacionado),200,OK,Carga base (10 usuarios) 1-6,text,true,,2598,220,10,10,https://jsonplaceholder.typicode.com/posts/38/comments,72,0,0
+1796076207802,140,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-6,,true,,31058,428,10,10,null,134,5374,0
+1796076213404,97,POST /posts,201,Created,Carga base (10 usuarios) 1-4,text,true,,1223,397,10,10,https://jsonplaceholder.typicode.com/posts,97,0,0
+1796076213820,71,GET /posts/{id}/comments,200,OK,Carga base (10 usuarios) 1-7,text,true,,2540,220,10,10,https://jsonplaceholder.typicode.com/posts/33/comments,71,0,0
+1796076214076,71,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-1,text,true,,1467,210,10,10,https://jsonplaceholder.typicode.com/users/5,70,0,0
+1796076211696,141,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-1,,true,,2679,421,10,10,null,140,2311,0
+1796076214107,66,GET /posts/{id}/comments,200,OK,Carga base (10 usuarios) 1-2,text,true,,2470,220,10,10,https://jsonplaceholder.typicode.com/posts/43/comments,65,0,0
+1796076214454,73,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-6,text,true,,1235,211,10,10,https://jsonplaceholder.typicode.com/posts/39,73,0,0
+1796076214491,62,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-9,text,true,,1455,210,10,10,https://jsonplaceholder.typicode.com/users/5,62,0,0
+1796076209916,130,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-9,,true,,2634,421,10,10,null,130,4508,0
+1796076214895,65,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-8,text,true,,1218,211,10,10,https://jsonplaceholder.typicode.com/posts/31,64,0,0
+1796076214997,98,PUT /posts/{id},200,OK,Carga base (10 usuarios) 1-4,text,true,,1098,421,10,10,https://jsonplaceholder.typicode.com/posts/36,98,0,0
+1796076215758,65,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-6,text,true,,1469,210,10,10,https://jsonplaceholder.typicode.com/users/4,64,0,0
+1796076213317,138,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-6,,true,,2704,421,10,10,null,137,2369,0
+1796076215914,67,GET /posts/{id}/comments (correlacionado),200,OK,Carga base (10 usuarios) 1-10,text,true,,2530,220,10,10,https://jsonplaceholder.typicode.com/posts/40/comments,67,0,0
+1796076211464,133,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-10,,true,,30996,428,10,10,null,127,4384,0
+1796076216020,63,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-8,text,true,,1467,210,10,10,https://jsonplaceholder.typicode.com/users/4,62,0,0
+1796076212176,128,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-8,,true,,2685,421,10,10,null,126,3779,0
+1796076216039,103,PUT /posts/{id},200,OK,Carga base (10 usuarios) 1-3,text,true,,1087,404,10,10,https://jsonplaceholder.typicode.com/posts/46,103,0,0
+1796076216085,69,GET /posts,200,OK,Carga base (10 usuarios) 1-5,text,true,,28468,208,10,10,https://jsonplaceholder.typicode.com/posts,63,0,0
+1796076216156,68,GET /posts/{id}/comments,200,OK,Carga base (10 usuarios) 1-1,text,true,,2671,220,10,10,https://jsonplaceholder.typicode.com/posts/48/comments,68,0,0
+1796076216193,72,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-7,text,true,,1195,211,10,10,https://jsonplaceholder.typicode.com/posts/53,72,0,0
+1796076216418,70,GET /posts,200,OK,Carga base (10 usuarios) 1-2,text,true,,28472,208,10,10,https://jsonplaceholder.typicode.com/posts,64,0,0
+1796076217432,61,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-9,text,true,,1186,211,10,10,https://jsonplaceholder.typicode.com/posts/56,61,0,0
+1796076217490,75,GET /posts,200,OK,Carga base (10 usuarios) 1-6,text,true,,28462,208,10,10,https://jsonplaceholder.typicode.com/posts,69,0,0
+1796076217657,62,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-7,text,true,,1489,210,10,10,https://jsonplaceholder.typicode.com/users/6,62,0,0
+1796076213892,134,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-7,,true,,2684,421,10,10,null,134,3693,0
+1796076217816,61,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-3,text,true,,1207,211,10,10,https://jsonplaceholder.typicode.com/posts/65,61,0,0
+1796076217955,62,GET /posts/{id}/comments,200,OK,Carga base (10 usuarios) 1-4,text,true,,2539,220,10,10,https://jsonplaceholder.typicode.com/posts/58/comments,62,0,0
+1796076217997,78,GET /posts,200,OK,Carga base (10 usuarios) 1-8,text,true,,28464,208,10,10,https://jsonplaceholder.typicode.com/posts,72,0,0
+1796076218127,104,POST /posts,201,Created,Carga base (10 usuarios) 1-1,text,true,,1207,375,10,10,https://jsonplaceholder.typicode.com/posts,103,0,0
+1796076218728,70,GET /posts/{id}/comments (correlacionado),200,OK,Carga base (10 usuarios) 1-5,text,true,,2551,220,10,10,https://jsonplaceholder.typicode.com/posts/46/comments,70,0,0
+1796076213287,139,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-5,,true,,31019,428,10,10,null,133,5373,0
+1796076218935,71,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-10,text,true,,1194,211,10,10,https://jsonplaceholder.typicode.com/posts/62,70,0,0
+1796076219049,68,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-9,text,true,,1483,210,10,10,https://jsonplaceholder.typicode.com/users/6,68,0,0
+1796076214554,129,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-9,,true,,2669,421,10,10,null,129,4435,0
+1796076219179,64,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-3,text,true,,1443,210,10,10,https://jsonplaceholder.typicode.com/users/7,63,0,0
+1796076216143,125,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-3,,true,,2650,421,10,10,null,124,2975,0
+1796076219239,65,GET /posts/{id}/comments,200,OK,Carga base (10 usuarios) 1-7,text,true,,2514,220,10,10,https://jsonplaceholder.typicode.com/posts/53/comments,65,0,0
+1796076219275,68,GET /posts/{id}/comments (correlacionado),200,OK,Carga base (10 usuarios) 1-2,text,true,,2440,220,10,10,https://jsonplaceholder.typicode.com/posts/12/comments,68,0,0
+1796076214173,138,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-2,,true,,30912,428,10,10,null,132,5033,0
+1796076219546,116,PUT /posts/{id},200,OK,Carga base (10 usuarios) 1-1,text,true,,1074,399,10,10,https://jsonplaceholder.typicode.com/posts/66,116,0,0
+1796076219893,71,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-5,text,true,,1176,211,10,10,https://jsonplaceholder.typicode.com/posts/51,70,0,0
+1796076219964,70,GET /posts/{id}/comments (correlacionado),200,OK,Carga base (10 usuarios) 1-8,text,true,,2511,220,10,10,https://jsonplaceholder.typicode.com/posts/21/comments,70,0,0
+1796076216083,148,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-8,,true,,30975,428,10,10,null,142,3804,0
+1796076220011,70,GET /posts/{id}/comments (correlacionado),200,OK,Carga base (10 usuarios) 1-6,text,true,,2517,220,10,10,https://jsonplaceholder.typicode.com/posts/94/comments,70,0,0
+1796076215824,145,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-6,,true,,30979,428,10,10,null,139,4113,0
+1796076220047,67,GET /posts,200,OK,Carga base (10 usuarios) 1-4,text,true,,28458,208,10,10,https://jsonplaceholder.typicode.com/posts,61,0,0
+1796076220587,66,GET /posts,200,OK,Carga base (10 usuarios) 1-7,text,true,,28468,208,10,10,https://jsonplaceholder.typicode.com/posts,59,0,0
+1796076220642,103,POST /posts,201,Created,Carga base (10 usuarios) 1-9,text,true,,1204,384,10,10,https://jsonplaceholder.typicode.com/posts,103,0,0
+1796076220959,76,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-10,text,true,,1441,210,10,10,https://jsonplaceholder.typicode.com/users/7,76,0,0
+1796076215982,147,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-10,,true,,2635,421,10,10,null,146,4906,0
+1796076221067,65,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-3,text,true,,1180,211,10,10,https://jsonplaceholder.typicode.com/posts/68,65,0,0
+1796076221548,67,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-2,text,true,,1231,211,10,10,https://jsonplaceholder.typicode.com/posts/73,66,0,0
+1796076221857,63,GET /posts/{id}/comments (correlacionado),200,OK,Carga base (10 usuarios) 1-4,text,true,,2490,220,10,10,https://jsonplaceholder.typicode.com/posts/71/comments,63,0,0
+1796076218018,130,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-4,,true,,30948,428,10,10,null,124,3773,0
+1796076221932,73,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-6,text,true,,1253,211,10,10,https://jsonplaceholder.typicode.com/posts/59,72,0,0
+1796076222279,59,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-10,text,true,,1152,211,10,10,https://jsonplaceholder.typicode.com/posts/76,59,0,0
+1796076222500,73,GET /posts,200,OK,Carga base (10 usuarios) 1-1,text,true,,28462,208,10,10,https://jsonplaceholder.typicode.com/posts,67,0,0
+1796076222567,67,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-3,text,true,,1445,210,10,10,https://jsonplaceholder.typicode.com/users/7,67,0,0
+1796076219243,132,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-3,,true,,2625,421,10,10,null,132,3261,0
+1796076222700,71,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-2,text,true,,1464,210,10,10,https://jsonplaceholder.typicode.com/users/8,71,0,0
+1796076219344,138,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-2,,true,,2695,421,10,10,null,137,3290,0
+1796076222751,110,PUT /posts/{id},200,OK,Carga base (10 usuarios) 1-9,text,true,,1089,408,10,10,https://jsonplaceholder.typicode.com/posts/56,109,0,0
+1796076222869,65,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-5,text,true,,1485,210,10,10,https://jsonplaceholder.typicode.com/users/6,65,0,0
+1796076218799,136,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-5,,true,,2661,421,10,10,null,135,4001,0
+1796076222871,70,GET /posts/{id}/comments,200,OK,Carga base (10 usuarios) 1-8,text,true,,2533,220,10,10,https://jsonplaceholder.typicode.com/posts/63/comments,70,0,0
+1796076223444,62,GET /posts/{id}/comments (correlacionado),200,OK,Carga base (10 usuarios) 1-7,text,true,,2342,220,10,10,https://jsonplaceholder.typicode.com/posts/34/comments,62,0,0
+1796076219305,128,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-7,,true,,30810,428,10,10,null,121,4075,0
+1796076223577,68,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-6,text,true,,1479,210,10,10,https://jsonplaceholder.typicode.com/users/6,68,0,0
+1796076220082,141,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-6,,true,,2732,421,10,10,null,140,3423,0
+1796076223863,62,GET /posts/{id}/comments,200,OK,Carga base (10 usuarios) 1-4,text,true,,2481,220,10,10,https://jsonplaceholder.typicode.com/posts/78/comments,62,0,0
+1796076223962,69,GET /posts,200,OK,Carga base (10 usuarios) 1-8,text,true,,28458,208,10,10,https://jsonplaceholder.typicode.com/posts,63,0,0
+1796076224229,66,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-10,text,true,,1464,210,10,10,https://jsonplaceholder.typicode.com/users/8,66,0,0
+1796076221036,125,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-10,,true,,2616,421,10,10,null,125,3136,0
+1796076224522,64,GET /posts/{id}/comments,200,OK,Carga base (10 usuarios) 1-3,text,true,,2612,220,10,10,https://jsonplaceholder.typicode.com/posts/68/comments,64,0,0
+1796076224689,69,GET /posts/{id}/comments (correlacionado),200,OK,Carga base (10 usuarios) 1-1,text,true,,2538,220,10,10,https://jsonplaceholder.typicode.com/posts/33/comments,69,0,0
+1796076219662,142,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-1,,true,,31000,428,10,10,null,136,4956,0
+1796076224937,69,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-6,text,true,,1234,211,10,10,https://jsonplaceholder.typicode.com/posts/85,69,0,0
+1796076225260,64,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-5,text,true,,1225,211,10,10,https://jsonplaceholder.typicode.com/posts/82,64,0,0
+1796076225533,68,GET /posts/{id}/comments (correlacionado),200,OK,Carga base (10 usuarios) 1-8,text,true,,2539,220,10,10,https://jsonplaceholder.typicode.com/posts/19/comments,68,0,0
+1796076222941,137,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-8,,true,,30997,428,10,10,null,131,2523,0
+1796076225568,71,GET /posts,200,OK,Carga base (10 usuarios) 1-9,text,true,,28456,208,10,10,https://jsonplaceholder.typicode.com/posts,65,0,0
+1796076225600,65,GET /posts/{id}/comments,200,OK,Carga base (10 usuarios) 1-2,text,true,,2491,220,10,10,https://jsonplaceholder.typicode.com/posts/73/comments,65,0,0
+1796076226226,100,POST /posts,201,Created,Carga base (10 usuarios) 1-4,text,true,,1201,385,10,10,https://jsonplaceholder.typicode.com/posts,100,0,0
+1796076226338,65,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-7,text,true,,1176,211,10,45,https://jsonplaceholder.typicode.com/posts/71,65,0,0
+1796076226594,73,GET /posts,200,OK,Carga base (10 usuarios) 1-3,text,true,,28470,208,10,45,https://jsonplaceholder.typicode.com/posts,66,0,0
+1796076226631,65,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-5,text,true,,1472,210,10,45,https://jsonplaceholder.typicode.com/users/9,65,0,0
+1796076222935,130,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-5,,true,,2697,421,10,45,null,129,3631,0
+1796076226767,65,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-6,text,true,,1466,210,10,45,https://jsonplaceholder.typicode.com/users/9,65,0,0
+1796076223645,134,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-6,,true,,2700,421,10,45,null,134,3052,0
+1796076226786,65,GET /posts/{id}/comments,200,OK,Carga base (10 usuarios) 1-8,text,true,,2510,220,10,45,https://jsonplaceholder.typicode.com/posts/83/comments,65,0,0
+1796076226871,69,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-1,text,true,,1139,211,10,45,https://jsonplaceholder.typicode.com/posts/88,68,0,0
+1796076227296,92,POST /posts,201,Created,Carga base (10 usuarios) 1-10,text,true,,1198,376,10,45,https://jsonplaceholder.typicode.com/posts,92,0,0
+1796076227522,65,GET /posts/{id}/comments (correlacionado),200,OK,Carga base (10 usuarios) 1-9,text,true,,2506,220,10,45,https://jsonplaceholder.typicode.com/posts/13/comments,64,0,0
+1796076222861,136,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-9,,true,,30962,428,10,45,null,129,4589,0
+1796076227532,183,GET /posts,200,OK,Pico (35 usuarios) 2-21,text,true,,28460,208,35,45,https://jsonplaceholder.typicode.com/posts,179,0,118
+1796076227603,217,POST /posts,201,Created,Pico (35 usuarios) 2-15,text,true,,1215,395,35,45,https://jsonplaceholder.typicode.com/posts,217,0,120
+1796076227784,71,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-5,text,true,,1216,211,10,45,https://jsonplaceholder.typicode.com/posts/31,71,0,0
+1796076227690,185,GET /posts/{id},200,OK,Pico (35 usuarios) 2-24,text,true,,1203,210,35,45,https://jsonplaceholder.typicode.com/posts/8,185,0,116
+1796076227872,59,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-7,text,true,,1472,210,10,45,https://jsonplaceholder.typicode.com/users/8,59,0,0
+1796076223507,124,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-7,,true,,2648,421,10,45,null,124,4299,0
+1796076227767,184,GET /posts,200,OK,Pico (35 usuarios) 2-16,text,true,,28466,208,35,45,https://jsonplaceholder.typicode.com/posts,180,0,117
+1796076227781,182,GET /posts/{id}/comments,200,OK,Pico (35 usuarios) 2-11,text,true,,2350,219,35,45,https://jsonplaceholder.typicode.com/posts/9/comments,182,0,118
+1796076227787,218,POST /posts,201,Created,Pico (35 usuarios) 2-4,text,true,,1210,392,35,45,https://jsonplaceholder.typicode.com/posts,218,0,120
+1796076227888,189,GET /posts,200,OK,Pico (35 usuarios) 2-19,text,true,,28462,208,35,45,https://jsonplaceholder.typicode.com/posts,185,0,117
+1796076227961,177,GET /posts/{id},200,OK,Pico (35 usuarios) 2-13,text,true,,1287,211,35,45,https://jsonplaceholder.typicode.com/posts/13,176,0,116
+1796076228074,65,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-1,text,true,,1472,210,10,45,https://jsonplaceholder.typicode.com/users/9,65,0,0
+1796076224759,134,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-1,,true,,2611,421,10,45,null,133,3245,0
+1796076227998,180,GET /posts/{id},200,OK,Pico (35 usuarios) 2-23,text,true,,1210,210,35,45,https://jsonplaceholder.typicode.com/posts/4,180,0,115
+1796076228039,182,GET /posts/{id},200,OK,Pico (35 usuarios) 2-2,text,true,,1202,211,35,45,https://jsonplaceholder.typicode.com/posts/93,182,0,118
+1796076228083,184,GET /posts/{id},200,OK,Pico (35 usuarios) 2-31,text,true,,1185,211,35,45,https://jsonplaceholder.typicode.com/posts/19,184,0,113
+1796076228136,183,GET /posts,200,OK,Pico (35 usuarios) 2-3,text,true,,28464,208,35,45,https://jsonplaceholder.typicode.com/posts,180,0,120
+1796076228144,192,GET /posts,200,OK,Pico (35 usuarios) 2-29,text,true,,28466,208,35,45,https://jsonplaceholder.typicode.com/posts,187,0,120
+1796076228167,178,GET /posts/{id}/comments,200,OK,Pico (35 usuarios) 2-22,text,true,,2518,220,35,45,https://jsonplaceholder.typicode.com/posts/10/comments,178,0,117
+1796076228199,200,GET /posts/{id}/comments,200,OK,Pico (35 usuarios) 2-35,text,true,,2476,220,35,45,https://jsonplaceholder.typicode.com/posts/29/comments,200,0,120
+1796076228213,210,POST /posts,201,Created,Pico (35 usuarios) 2-28,text,true,,1193,373,35,45,https://jsonplaceholder.typicode.com/posts,210,0,114
+1796076228282,185,GET /posts/{id},200,OK,Pico (35 usuarios) 2-33,text,true,,1187,211,35,45,https://jsonplaceholder.typicode.com/posts/24,185,0,118
+1796076228310,190,GET /posts,200,OK,Pico (35 usuarios) 2-8,text,true,,28462,208,35,45,https://jsonplaceholder.typicode.com/posts,185,0,116
+1796076228334,176,GET /posts,200,OK,Pico (35 usuarios) 2-12,text,true,,28464,208,35,45,https://jsonplaceholder.typicode.com/posts,172,0,111
+1796076228484,68,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-8,text,true,,1244,211,10,45,https://jsonplaceholder.typicode.com/posts/34,68,0,0
+1796076228418,172,GET /posts/{id},200,OK,Pico (35 usuarios) 2-25,text,true,,1281,211,35,45,https://jsonplaceholder.typicode.com/posts/13,172,0,115
+1796076228476,175,GET /posts/{id},200,OK,Pico (35 usuarios) 2-6,text,true,,1168,211,35,45,https://jsonplaceholder.typicode.com/posts/99,175,0,113
+1796076228473,181,GET /posts,200,OK,Pico (35 usuarios) 2-32,text,true,,28470,208,35,45,https://jsonplaceholder.typicode.com/posts,177,0,116
+1796076228495,177,GET /posts/{id},200,OK,Pico (35 usuarios) 2-1,text,true,,1193,211,35,45,https://jsonplaceholder.typicode.com/posts/96,177,0,116
+1796076228633,67,GET /posts,200,OK,Carga base (10 usuarios) 1-2,text,true,,28468,208,10,45,https://jsonplaceholder.typicode.com/posts,61,0,0
+1796076228606,186,GET /posts/{id},200,OK,Pico (35 usuarios) 2-14,text,true,,1257,211,35,45,https://jsonplaceholder.typicode.com/posts/16,186,0,126
+1796076228710,100,PUT /posts/{id},200,OK,Carga base (10 usuarios) 1-10,text,true,,1079,400,10,45,https://jsonplaceholder.typicode.com/posts/76,100,0,0
+1796076228748,186,GET /posts,200,OK,Pico (35 usuarios) 2-7,text,true,,28468,208,35,45,https://jsonplaceholder.typicode.com/posts,181,0,119
+1796076228888,62,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-9,text,true,,1219,211,10,45,https://jsonplaceholder.typicode.com/posts/79,62,0,0
+1796076228971,102,PUT /posts/{id},200,OK,Carga base (10 usuarios) 1-4,text,true,,1088,409,10,45,https://jsonplaceholder.typicode.com/posts/86,102,0,0
+1796076228909,181,GET /posts,200,OK,Pico (35 usuarios) 2-20,text,true,,28466,208,35,45,https://jsonplaceholder.typicode.com/posts,176,0,114
+1796076228951,183,GET /posts/{id},200,OK,Pico (35 usuarios) 2-9,text,true,,1218,210,35,45,https://jsonplaceholder.typicode.com/posts/4,183,0,117
+1796076229067,69,GET /posts/{id}/comments (correlacionado),200,OK,Carga base (10 usuarios) 1-3,text,true,,2508,220,10,45,https://jsonplaceholder.typicode.com/posts/83/comments,69,0,0
+1796076224587,142,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-3,,true,,30978,428,10,45,null,135,4406,0
+1796076228980,180,GET /posts,200,OK,Pico (35 usuarios) 2-17,text,true,,28466,208,35,45,https://jsonplaceholder.typicode.com/posts,175,0,114
+1796076229045,182,GET /posts/{id},200,OK,Pico (35 usuarios) 2-34,text,true,,1234,211,35,45,https://jsonplaceholder.typicode.com/posts/27,182,0,120
+1796076229185,182,GET /posts,200,OK,Pico (35 usuarios) 2-27,text,true,,28466,208,35,45,https://jsonplaceholder.typicode.com/posts,176,0,115
+1796076229194,178,GET /posts,200,OK,Pico (35 usuarios) 2-5,text,true,,28470,208,35,45,https://jsonplaceholder.typicode.com/posts,173,0,114
+1796076229232,196,GET /posts,200,OK,Pico (35 usuarios) 2-30,text,true,,28460,208,35,45,https://jsonplaceholder.typicode.com/posts,192,0,121
+1796076229288,186,GET /posts/{id},200,OK,Pico (35 usuarios) 2-26,text,true,,1261,211,35,45,https://jsonplaceholder.typicode.com/posts/16,186,0,120
+1796076229386,176,GET /posts/{id},200,OK,Pico (35 usuarios) 2-18,text,true,,1197,211,35,45,https://jsonplaceholder.typicode.com/posts/19,176,0,115
+1796076229392,178,GET /posts/{id},200,OK,Pico (35 usuarios) 2-10,text,true,,1170,210,35,45,https://jsonplaceholder.typicode.com/posts/7,178,0,116
+1796076229561,73,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-5,text,true,,1471,210,10,45,https://jsonplaceholder.typicode.com/users/4,73,0,0
+1796076226697,144,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-5,,true,,2687,421,10,45,null,144,2794,0
+1796076229665,67,GET /posts/{id}/comments,200,OK,Carga base (10 usuarios) 1-7,text,true,,2341,220,10,45,https://jsonplaceholder.typicode.com/posts/36/comments,67,0,0
+1796076229723,75,GET /posts,200,OK,Carga base (10 usuarios) 1-6,text,true,,28460,208,10,45,https://jsonplaceholder.typicode.com/posts,69,0,0
+1796076230057,75,GET /posts,200,OK,Carga base (10 usuarios) 1-10,text,true,,28470,208,10,45,https://jsonplaceholder.typicode.com/posts,69,0,0
+1796076230147,62,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-9,text,true,,1464,210,10,45,https://jsonplaceholder.typicode.com/users/8,62,0,0
+1796076227587,124,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-9,,true,,2683,421,10,45,null,124,2498,0
+1796076230610,64,GET /users/{id} (correlacionado),200,OK,Pico (35 usuarios) 2-10,text,true,,1454,210,35,45,https://jsonplaceholder.typicode.com/users/1,64,0,0
+1796076226377,242,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-10,,true,,2624,420,35,45,null,242,4055,116
+1796076230686,69,GET /users/{id} (correlacionado),200,OK,Pico (35 usuarios) 2-1,text,true,,1455,211,35,45,https://jsonplaceholder.typicode.com/users/10,69,0,0
+1796076226373,246,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-1,,true,,2648,422,35,45,null,246,4136,116
+1796076230698,64,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-8,text,true,,1463,210,10,45,https://jsonplaceholder.typicode.com/users/4,64,0,0
+1796076226851,132,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-8,,true,,2707,421,10,45,null,132,3780,0
+1796076230753,65,GET /posts/{id}/comments (correlacionado),200,OK,Pico (35 usuarios) 2-29,text,true,,2444,220,35,45,https://jsonplaceholder.typicode.com/posts/42/comments,65,0,0
+1796076226392,257,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-29,,true,,30910,428,35,45,null,252,4168,120
+1796076230794,64,GET /users/{id} (correlacionado),200,OK,Pico (35 usuarios) 2-13,text,true,,1454,210,35,45,https://jsonplaceholder.typicode.com/users/2,64,0,0
+1796076226381,241,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-13,,true,,2741,421,35,45,null,240,4235,116
+1796076230805,60,GET /users/{id} (correlacionado),200,OK,Pico (35 usuarios) 2-34,text,true,,1475,210,35,45,https://jsonplaceholder.typicode.com/users/3,60,0,0
+1796076226394,242,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-34,,true,,2709,421,35,45,null,242,4228,120
+1796076230806,71,GET /posts/{id}/comments (correlacionado),200,OK,Carga base (10 usuarios) 1-2,text,true,,2644,220,10,45,https://jsonplaceholder.typicode.com/posts/88/comments,71,0,0
+1796076225666,138,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-2,,true,,31112,428,10,45,null,132,5073,0
+1796076230844,66,GET /posts/{id}/comments (correlacionado),200,OK,Pico (35 usuarios) 2-20,text,true,,2453,220,35,45,https://jsonplaceholder.typicode.com/posts/97/comments,66,0,0
+1796076226388,247,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-20,,true,,30919,428,35,45,null,242,4275,114
+1796076230856,67,GET /posts/{id}/comments (correlacionado),200,OK,Pico (35 usuarios) 2-8,text,true,,2667,220,35,45,https://jsonplaceholder.typicode.com/posts/56/comments,67,0,0
+1796076226376,257,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-8,,true,,31129,428,35,45,null,252,4290,116
+1796076230896,60,GET /users/{id} (correlacionado),200,OK,Pico (35 usuarios) 2-24,text,true,,1452,210,35,45,https://jsonplaceholder.typicode.com/users/1,60,0,0
+1796076226388,245,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-24,,true,,2655,420,35,45,null,245,4322,116
+1796076230887,71,GET /posts,200,OK,Pico (35 usuarios) 2-11,text,true,,28464,208,35,45,https://jsonplaceholder.typicode.com/posts,65,0,0
+1796076231013,67,GET /posts/{id}/comments (correlacionado),200,OK,Carga base (10 usuarios) 1-6,text,true,,2452,219,10,45,https://jsonplaceholder.typicode.com/posts/1/comments,67,0,0
+1796076226833,142,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-6,,true,,30912,427,10,45,null,136,4106,0
+1796076231076,67,GET /posts/{id}/comments,200,OK,Carga base (10 usuarios) 1-1,text,true,,2638,220,10,45,https://jsonplaceholder.typicode.com/posts/88/comments,67,0,0
+1796076231095,67,GET /posts,200,OK,Carga base (10 usuarios) 1-3,text,true,,28472,208,10,45,https://jsonplaceholder.typicode.com/posts,61,0,0
+1796076231159,60,GET /users/{id} (correlacionado),200,OK,Pico (35 usuarios) 2-23,text,true,,1452,210,35,45,https://jsonplaceholder.typicode.com/users/1,60,0,0
+1796076226388,240,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-23,,true,,2662,420,35,45,null,240,4590,115
+1796076231160,168,PUT /posts/{id},200,OK,Pico (35 usuarios) 2-4,text,true,,1093,416,35,45,https://jsonplaceholder.typicode.com/posts/97,168,0,0
+1796076231264,64,GET /posts/{id}/comments (correlacionado),200,OK,Pico (35 usuarios) 2-30,text,true,,2663,220,35,45,https://jsonplaceholder.typicode.com/posts/56/comments,64,0,0
+1796076226393,260,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-30,,true,,31123,428,35,45,null,256,4675,121
+1796076231338,60,GET /users/{id} (correlacionado),200,OK,Pico (35 usuarios) 2-2,text,true,,1451,211,35,45,https://jsonplaceholder.typicode.com/users/10,60,0,0
+1796076226373,242,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-2,,true,,2653,422,35,45,null,242,4783,118
+1796076231351,64,GET /posts/{id}/comments (correlacionado),200,OK,Pico (35 usuarios) 2-12,text,true,,2491,220,35,45,https://jsonplaceholder.typicode.com/posts/57/comments,63,0,0
+1796076226380,240,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-12,,true,,30955,428,35,45,null,235,4794,111
+1796076231405,66,GET /posts/{id}/comments (correlacionado),200,OK,Pico (35 usuarios) 2-27,text,true,,2560,220,35,45,https://jsonplaceholder.typicode.com/posts/64/comments,66,0,0
+1796076226390,248,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-27,,true,,31026,428,35,45,null,242,4833,115
+1796076231412,64,GET /users/{id} (correlacionado),200,OK,Pico (35 usuarios) 2-18,text,true,,1458,210,35,45,https://jsonplaceholder.typicode.com/users/2,64,0,0
+1796076226383,240,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-18,,true,,2655,421,35,45,null,240,4852,115
+1796076231415,61,GET /users/{id} (correlacionado),200,OK,Pico (35 usuarios) 2-25,text,true,,1464,210,35,45,https://jsonplaceholder.typicode.com/users/2,61,0,0
+1796076226389,233,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-25,,true,,2745,421,35,45,null,233,4853,115
+1796076231484,70,GET /posts/{id}/comments,200,OK,Carga base (10 usuarios) 1-5,text,true,,2526,220,10,45,https://jsonplaceholder.typicode.com/posts/31/comments,70,0,0
+1796076231604,68,GET /posts,200,OK,Pico (35 usuarios) 2-35,text,true,,28466,208,35,45,https://jsonplaceholder.typicode.com/posts,62,0,0
+1796076231627,63,GET /users/{id} (correlacionado),200,OK,Pico (35 usuarios) 2-9,text,true,,1452,210,35,45,https://jsonplaceholder.typicode.com/users/1,63,0,0
+1796076226376,246,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-9,,true,,2670,420,35,45,null,246,5068,117
+1796076231685,166,PUT /posts/{id},200,OK,Pico (35 usuarios) 2-28,text,true,,1076,397,35,45,https://jsonplaceholder.typicode.com/posts/17,166,0,0
+1796076231821,62,GET /posts/{id}/comments (correlacionado),200,OK,Pico (35 usuarios) 2-5,text,true,,2505,220,35,45,https://jsonplaceholder.typicode.com/posts/98/comments,62,0,0
+1796076226375,240,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-5,,true,,30975,428,35,45,null,235,5268,114
+1796076231873,69,GET /posts/{id}/comments (correlacionado),200,OK,Pico (35 usuarios) 2-21,text,true,,2640,220,35,45,https://jsonplaceholder.typicode.com/posts/88/comments,69,0,0
+1796076226388,252,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-21,,true,,31100,428,35,45,null,248,5302,118
+1796076231956,62,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-7,text,true,,1212,211,10,45,https://jsonplaceholder.typicode.com/posts/48,62,0,0
+1796076231977,60,GET /users/{id} (correlacionado),200,OK,Pico (35 usuarios) 2-14,text,true,,1454,210,35,45,https://jsonplaceholder.typicode.com/users/2,60,0,0
+1796076226382,246,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-14,,true,,2711,421,35,45,null,246,5409,126
+1796076232019,64,GET /users/{id} (correlacionado),200,OK,Pico (35 usuarios) 2-33,text,true,,1473,210,35,45,https://jsonplaceholder.typicode.com/users/3,64,0,0
+1796076226394,249,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-33,,true,,2660,421,35,45,null,249,5439,118
+1796076232071,60,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-4,text,true,,1173,211,10,45,https://jsonplaceholder.typicode.com/posts/45,59,0,0
+1796076232142,64,GET /posts/{id}/comments (correlacionado),200,OK,Pico (35 usuarios) 2-19,text,true,,2336,220,35,45,https://jsonplaceholder.typicode.com/posts/34/comments,64,0,0
+1796076226388,253,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-19,,true,,30798,428,35,45,null,249,5565,117
+1796076232165,104,PUT /posts/{id},200,OK,Pico (35 usuarios) 2-15,text,true,,1096,419,35,45,https://jsonplaceholder.typicode.com/posts/17,104,0,0
+1796076232270,62,GET /posts/{id}/comments (correlacionado),200,OK,Pico (35 usuarios) 2-7,text,true,,2557,220,35,45,https://jsonplaceholder.typicode.com/posts/28/comments,62,0,0
+1796076226375,248,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-7,,true,,31025,428,35,45,null,243,5709,119
+1796076232270,68,GET /users/{id} (correlacionado),200,OK,Pico (35 usuarios) 2-6,text,true,,1451,211,35,45,https://jsonplaceholder.typicode.com/users/10,67,0,0
+1796076226375,243,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-6,,true,,2619,422,35,45,null,242,5719,113
+1796076232278,66,GET /posts/{id}/comments (correlacionado),200,OK,Pico (35 usuarios) 2-17,text,true,,2569,220,35,45,https://jsonplaceholder.typicode.com/posts/23/comments,66,0,0
+1796076226383,246,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-17,,true,,31035,428,35,45,null,241,5715,114
+1796076232324,65,GET /posts/{id},200,OK,Pico (35 usuarios) 2-22,text,true,,1195,211,35,45,https://jsonplaceholder.typicode.com/posts/40,65,0,0
+1796076232359,64,GET /posts/{id}/comments (correlacionado),200,OK,Pico (35 usuarios) 2-16,text,true,,2484,220,35,45,https://jsonplaceholder.typicode.com/posts/71/comments,64,0,0
+1796076226382,248,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-16,,true,,30950,428,35,45,null,244,5793,117
+1796076232380,63,GET /posts/{id}/comments (correlacionado),200,OK,Pico (35 usuarios) 2-3,text,true,,2663,220,35,45,https://jsonplaceholder.typicode.com/posts/56/comments,63,0,0
+1796076232379,64,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-1,text,true,,1247,211,10,45,https://jsonplaceholder.typicode.com/posts/59,64,0,0
+1796076226373,246,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-3,,true,,31127,428,35,45,null,243,5824,120
+1796076232420,69,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-2,text,true,,1174,211,10,45,https://jsonplaceholder.typicode.com/posts/91,69,0,0
+1796076232438,65,GET /posts/{id}/comments (correlacionado),200,OK,Pico (35 usuarios) 2-32,text,true,,2506,220,35,45,https://jsonplaceholder.typicode.com/posts/13/comments,65,0,0
+1796076226394,246,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-32,,true,,30976,428,35,45,null,242,5863,116
+1796076232521,66,GET /users/{id} (correlacionado),200,OK,Pico (35 usuarios) 2-31,text,true,,1454,210,35,45,https://jsonplaceholder.typicode.com/users/2,66,0,0
+1796076226393,250,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-31,,true,,2639,421,35,45,null,250,5944,113
+1796076232557,67,GET /posts,200,OK,Carga base (10 usuarios) 1-6,text,true,,28464,208,10,45,https://jsonplaceholder.typicode.com/posts,61,0,0
+1796076232564,65,GET /users/{id} (correlacionado),200,OK,Pico (35 usuarios) 2-26,text,true,,1458,210,35,45,https://jsonplaceholder.typicode.com/users/2,65,0,0
+1796076226390,251,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-26,,true,,2719,421,35,45,null,251,5988,120
+1796076232696,101,POST /posts,201,Created,Carga base (10 usuarios) 1-9,text,true,,1208,384,10,45,https://jsonplaceholder.typicode.com/posts,101,0,0
+1796076233086,74,GET /posts/{id}/comments (correlacionado),200,OK,Carga base (10 usuarios) 1-10,text,true,,2628,220,10,45,https://jsonplaceholder.typicode.com/posts/52/comments,74,0,0
+1796076228810,149,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-10,,true,,31098,428,10,45,null,143,4201,0
+1796076233087,108,POST /posts,201,Created,Carga base (10 usuarios) 1-8,text,true,,1217,393,10,45,https://jsonplaceholder.typicode.com/posts,108,0,0
+1796076233131,65,GET /posts/{id}/comments (correlacionado),200,OK,Carga base (10 usuarios) 1-3,text,true,,2628,220,10,45,https://jsonplaceholder.typicode.com/posts/81/comments,64,0,0
+1796076229137,132,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-3,,true,,31100,428,10,45,null,125,3927,0
+1796076233351,63,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-4,text,true,,1447,210,10,45,https://jsonplaceholder.typicode.com/users/5,63,0,0
+1796076229073,123,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-4,,true,,2620,421,10,45,null,122,4218,0
+1796076233741,65,GET /posts/{id}/comments,200,OK,Pico (35 usuarios) 2-28,text,true,,2504,220,35,45,https://jsonplaceholder.typicode.com/posts/69/comments,65,0,0
+1796076233772,71,GET /posts,200,OK,Carga base (10 usuarios) 1-5,text,true,,28462,208,10,45,https://jsonplaceholder.typicode.com/posts,65,0,0
+1796076233836,64,GET /posts,200,OK,Pico (35 usuarios) 2-15,text,true,,28462,208,35,45,https://jsonplaceholder.typicode.com/posts,58,0,0
+1796076233867,62,GET /posts/{id}/comments (correlacionado),200,OK,Pico (35 usuarios) 2-35,text,true,,2432,219,35,45,https://jsonplaceholder.typicode.com/posts/6/comments,62,0,0
+1796076228399,130,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-35,,true,,30898,427,35,45,null,124,5401,0
+1796076233836,97,POST /posts,201,Created,Pico (35 usuarios) 2-10,text,true,,1217,393,35,45,https://jsonplaceholder.typicode.com/posts,97,0,0
+1796076234163,68,GET /posts/{id}/comments,200,OK,Pico (35 usuarios) 2-31,text,true,,2543,220,35,45,https://jsonplaceholder.typicode.com/posts/19/comments,68,0,0
+1796076234194,63,GET /posts/{id},200,OK,Pico (35 usuarios) 2-25,text,true,,1173,211,35,45,https://jsonplaceholder.typicode.com/posts/64,63,0,0
+1796076234287,65,GET /posts/{id}/comments,200,OK,Pico (35 usuarios) 2-16,text,true,,2605,220,35,45,https://jsonplaceholder.typicode.com/posts/14/comments,65,0,0
+1796076234350,66,GET /posts/{id}/comments (correlacionado),200,OK,Pico (35 usuarios) 2-11,text,true,,2635,220,35,45,https://jsonplaceholder.typicode.com/posts/26/comments,66,0,0
+1796076227964,137,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-11,,true,,31099,428,35,45,null,131,6316,0
+1796076234380,63,GET /posts/{id}/comments,200,OK,Pico (35 usuarios) 2-9,text,true,,2544,219,35,45,https://jsonplaceholder.typicode.com/posts/4/comments,63,0,0
+1796076234427,67,GET /users/{id} (correlacionado),200,OK,Pico (35 usuarios) 2-22,text,true,,1467,210,35,45,https://jsonplaceholder.typicode.com/users/4,67,0,0
+1796076234426,68,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-2,text,true,,1459,211,10,45,https://jsonplaceholder.typicode.com/users/10,68,0,0
+1796076230878,137,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-2,,true,,2633,422,10,45,null,137,3479,0
+1796076228346,132,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-22,,true,,2662,421,35,45,null,132,6016,0
+1796076234584,99,POST /posts,201,Created,Pico (35 usuarios) 2-34,text,true,,1208,386,35,45,https://jsonplaceholder.typicode.com/posts,99,0,0
+1796076234675,101,POST /posts,201,Created,Pico (35 usuarios) 2-29,text,true,,1207,387,35,45,https://jsonplaceholder.typicode.com/posts,101,0,0
+1796076234785,62,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-7,text,true,,1447,210,10,45,https://jsonplaceholder.typicode.com/users/5,62,0,0
+1796076229734,124,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-7,,true,,2659,421,10,45,null,124,4990,0
+1796076234786,70,GET /posts,200,OK,Pico (35 usuarios) 2-5,text,true,,28474,208,35,45,https://jsonplaceholder.typicode.com/posts,60,0,0
+1796076234848,64,GET /posts/{id},200,OK,Pico (35 usuarios) 2-17,text,true,,1148,211,35,45,https://jsonplaceholder.typicode.com/posts/76,64,0,0
+1796076234878,64,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-10,text,true,,1248,211,10,45,https://jsonplaceholder.typicode.com/posts/42,64,0,0
+1796076234878,67,GET /posts/{id},200,OK,Pico (35 usuarios) 2-12,text,true,,1163,211,35,45,https://jsonplaceholder.typicode.com/posts/10,67,0,0
+1796076234895,72,GET /posts,200,OK,Pico (35 usuarios) 2-2,text,true,,28464,208,35,45,https://jsonplaceholder.typicode.com/posts,65,0,0
+1796076234943,63,GET /posts/{id},200,OK,Pico (35 usuarios) 2-20,text,true,,1184,211,35,45,https://jsonplaceholder.typicode.com/posts/54,63,0,0
+1796076234944,62,GET /posts/{id}/comments,200,OK,Pico (35 usuarios) 2-27,text,true,,2605,220,35,45,https://jsonplaceholder.typicode.com/posts/14/comments,62,0,0
+1796076234911,99,POST /posts,201,Created,Pico (35 usuarios) 2-32,text,true,,1211,391,35,45,https://jsonplaceholder.typicode.com/posts,99,0,0
+1796076234989,64,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-4,text,true,,1227,211,10,45,https://jsonplaceholder.typicode.com/posts/80,64,0,0
+1796076234927,168,PUT /posts/{id},200,OK,Carga base (10 usuarios) 1-9,text,true,,1087,408,10,45,https://jsonplaceholder.typicode.com/posts/49,168,0,0
+1796076235052,62,GET /posts/{id},200,OK,Pico (35 usuarios) 2-7,text,true,,1226,210,35,45,https://jsonplaceholder.typicode.com/posts/2,62,0,0
+1796076235131,64,GET /posts/{id},200,OK,Pico (35 usuarios) 2-4,text,true,,1220,211,35,45,https://jsonplaceholder.typicode.com/posts/61,64,0,0
+1796076235163,68,GET /posts,200,OK,Pico (35 usuarios) 2-13,text,true,,28462,208,35,45,https://jsonplaceholder.typicode.com/posts,62,0,0
+1796076235163,74,GET /posts/{id},200,OK,Pico (35 usuarios) 2-30,text,true,,1174,211,35,45,https://jsonplaceholder.typicode.com/posts/22,74,0,0
+1796076235193,100,POST /posts,201,Created,Pico (35 usuarios) 2-24,text,true,,1212,388,35,45,https://jsonplaceholder.typicode.com/posts,100,0,0
+1796076235240,71,GET /posts/{id},200,OK,Pico (35 usuarios) 2-1,text,true,,1180,211,35,45,https://jsonplaceholder.typicode.com/posts/51,71,0,0
+1796076235256,66,GET /posts/{id}/comments (correlacionado),200,OK,Carga base (10 usuarios) 1-6,text,true,,2667,220,10,45,https://jsonplaceholder.typicode.com/posts/48/comments,66,0,0
+1796076231081,133,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-6,,true,,31131,428,10,45,null,127,4108,0
+1796076235271,62,GET /posts/{id},200,OK,Pico (35 usuarios) 2-14,text,true,,1233,211,35,45,https://jsonplaceholder.typicode.com/posts/73,62,0,0
+1796076235302,75,GET /posts/{id}/comments,200,OK,Pico (35 usuarios) 2-6,text,true,,2554,220,35,45,https://jsonplaceholder.typicode.com/posts/99/comments,75,0,0
+1796076235302,75,GET /posts,200,OK,Pico (35 usuarios) 2-8,text,true,,28466,208,35,45,https://jsonplaceholder.typicode.com/posts,68,0,0
+1796076235380,62,GET /posts/{id}/comments,200,OK,Pico (35 usuarios) 2-3,text,true,,2513,220,35,45,https://jsonplaceholder.typicode.com/posts/94/comments,62,0,0
+1796076235380,65,GET /posts,200,OK,Pico (35 usuarios) 2-26,text,true,,28464,208,35,45,https://jsonplaceholder.typicode.com/posts,59,0,0
+1796076235396,66,GET /posts/{id}/comments,200,OK,Carga base (10 usuarios) 1-3,text,true,,2551,220,10,45,https://jsonplaceholder.typicode.com/posts/46/comments,65,0,0
+1796076235397,70,GET /posts/{id},200,OK,Pico (35 usuarios) 2-19,text,true,,1235,210,35,45,https://jsonplaceholder.typicode.com/posts/6,70,0,0
+1796076235411,64,GET /posts/{id}/comments,200,OK,Pico (35 usuarios) 2-18,text,true,,2539,220,35,45,https://jsonplaceholder.typicode.com/posts/19/comments,64,0,0
+1796076235427,59,GET /posts/{id}/comments,200,OK,Pico (35 usuarios) 2-23,text,true,,2550,219,35,45,https://jsonplaceholder.typicode.com/posts/4/comments,59,0,0
+1796076235427,63,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-1,text,true,,1489,210,10,45,https://jsonplaceholder.typicode.com/users/6,63,0,0
+1796076231143,127,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-1,,true,,2736,421,10,45,null,127,4221,0
+1796076235568,66,GET /posts/{id}/comments,200,OK,Pico (35 usuarios) 2-33,text,true,,2470,220,35,45,https://jsonplaceholder.typicode.com/posts/24/comments,66,0,0
+1796076235631,62,GET /posts/{id},200,OK,Pico (35 usuarios) 2-21,text,true,,1222,210,35,45,https://jsonplaceholder.typicode.com/posts/2,62,0,0
+1796076235584,164,PUT /posts/{id},200,OK,Carga base (10 usuarios) 1-8,text,true,,1098,417,10,45,https://jsonplaceholder.typicode.com/posts/34,164,0,0
+1796076235867,68,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-7,text,true,,1167,211,10,45,https://jsonplaceholder.typicode.com/posts/92,68,0,0
+1796076235947,67,GET /posts/{id}/comments (correlacionado),200,OK,Carga base (10 usuarios) 1-5,text,true,,2705,220,10,45,https://jsonplaceholder.typicode.com/posts/77/comments,67,0,0
+1796076231554,138,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-5,,true,,31167,428,10,45,null,132,4323,0
+1796076236089,62,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-10,text,true,,1449,210,10,45,https://jsonplaceholder.typicode.com/users/5,62,0,0
+1796076233160,126,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-10,,true,,2697,421,10,45,null,126,2865,0
+1796076236447,66,GET /posts,200,OK,Carga base (10 usuarios) 1-2,text,true,,28466,208,10,45,https://jsonplaceholder.typicode.com/posts,59,0,0
+1796076236462,68,GET /posts,200,OK,Carga base (10 usuarios) 1-6,text,true,,28460,208,10,45,https://jsonplaceholder.typicode.com/posts,65,0,0
+1796076236649,64,GET /posts/{id}/comments,200,OK,Carga base (10 usuarios) 1-1,text,true,,2455,220,10,45,https://jsonplaceholder.typicode.com/posts/59/comments,64,0,0
+1796076236712,68,GET /posts/{id}/comments (correlacionado),200,OK,Pico (35 usuarios) 2-5,text,true,,2665,220,35,45,https://jsonplaceholder.typicode.com/posts/56/comments,68,0,0
+1796076231884,138,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-5,,true,,31139,428,35,45,null,128,4760,0
+1796076236712,70,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-3,text,true,,1220,210,10,45,https://jsonplaceholder.typicode.com/posts/4,70,0,0
+1796076236807,67,GET /posts/{id}/comments (correlacionado),200,OK,Pico (35 usuarios) 2-2,text,true,,2569,220,35,45,https://jsonplaceholder.typicode.com/posts/47/comments,66,0,0
+1796076231399,139,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-2,,true,,31033,428,35,45,null,131,5337,0
+1796076236807,71,GET /users/{id} (correlacionado),200,OK,Pico (35 usuarios) 2-1,text,true,,1485,210,35,45,https://jsonplaceholder.typicode.com/users/6,71,0,0
+1796076230756,142,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-1,,true,,2665,421,35,45,null,142,5981,0
+1796076236854,68,GET /users/{id} (correlacionado),200,OK,Pico (35 usuarios) 2-4,text,true,,1451,210,35,45,https://jsonplaceholder.typicode.com/users/7,68,0,0
+1796076231328,132,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-4,,true,,2671,421,35,45,null,132,5463,0
+1796076237027,67,GET /posts,200,OK,Carga base (10 usuarios) 1-8,text,true,,28466,208,10,45,https://jsonplaceholder.typicode.com/posts,61,0,0
+1796076237073,61,GET /posts/{id},200,OK,Pico (35 usuarios) 2-16,text,true,,1197,211,35,45,https://jsonplaceholder.typicode.com/posts/86,61,0,0
+1796076237119,65,GET /users/{id} (correlacionado),200,OK,Pico (35 usuarios) 2-12,text,true,,1450,210,35,45,https://jsonplaceholder.typicode.com/users/1,64,0,0
+1796076231415,132,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-12,,true,,2613,421,35,45,null,131,5638,0
+1796076237151,64,GET /users/{id} (correlacionado),200,OK,Pico (35 usuarios) 2-30,text,true,,1469,210,35,45,https://jsonplaceholder.typicode.com/users/3,64,0,0
+1796076231329,138,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-30,,true,,2643,421,35,45,null,138,5749,0
+1796076237292,59,GET /posts/{id},200,OK,Pico (35 usuarios) 2-3,text,true,,1239,210,35,45,https://jsonplaceholder.typicode.com/posts/1,59,0,0
+1796076237244,177,PUT /posts/{id},200,OK,Pico (35 usuarios) 2-32,text,true,,1100,415,35,45,https://jsonplaceholder.typicode.com/posts/77,177,0,0
+1796076237370,64,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-10,text,true,,1205,211,10,45,https://jsonplaceholder.typicode.com/posts/11,64,0,0
+1796076237402,66,GET /posts/{id}/comments (correlacionado),200,OK,Pico (35 usuarios) 2-15,text,true,,2547,220,35,45,https://jsonplaceholder.typicode.com/posts/19/comments,66,0,0
+1796076232270,130,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-15,,true,,31009,428,35,45,null,124,5069,0
+1796076237465,65,GET /posts,200,OK,Pico (35 usuarios) 2-9,text,true,,28468,208,35,45,https://jsonplaceholder.typicode.com/posts,59,0,0
+1796076237495,66,GET /posts/{id},200,OK,Pico (35 usuarios) 2-22,text,true,,1168,211,35,45,https://jsonplaceholder.typicode.com/posts/91,66,0,0
+1796076237495,70,GET /posts,200,OK,Pico (35 usuarios) 2-31,text,true,,28464,208,35,45,https://jsonplaceholder.typicode.com/posts,63,0,0
+1796076237514,74,GET /posts/{id},200,OK,Pico (35 usuarios) 2-28,text,true,,1248,211,35,45,https://jsonplaceholder.typicode.com/posts/81,74,0,0
+1796076237534,69,GET /users/{id} (correlacionado),200,OK,Pico (35 usuarios) 2-20,text,true,,1489,210,35,45,https://jsonplaceholder.typicode.com/users/6,69,0,0
+1796076230911,132,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-20,,true,,2673,421,35,45,null,132,6562,0
+1796076237574,67,GET /posts/{id}/comments (correlacionado),200,OK,Pico (35 usuarios) 2-8,text,true,,2557,220,35,45,https://jsonplaceholder.typicode.com/posts/46/comments,67,0,0
+1796076230924,142,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-8,,true,,31023,428,35,45,null,135,6576,0
+1796076237534,167,PUT /posts/{id},200,OK,Pico (35 usuarios) 2-10,text,true,,1091,415,35,45,https://jsonplaceholder.typicode.com/posts/7,167,0,0
+1796076237683,162,PUT /posts/{id},200,OK,Pico (35 usuarios) 2-24,text,true,,1086,410,35,45,https://jsonplaceholder.typicode.com/posts/8,162,0,0
+1796076237855,64,GET /users/{id} (correlacionado),200,OK,Pico (35 usuarios) 2-17,text,true,,1466,210,35,45,https://jsonplaceholder.typicode.com/users/8,64,0,0
+1796076232345,128,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-17,,true,,2614,421,35,45,null,128,5447,0
+1796076237823,100,PUT /posts/{id},200,OK,Pico (35 usuarios) 2-34,text,true,,1085,410,35,45,https://jsonplaceholder.typicode.com/posts/27,100,0,0
+1796076237870,63,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-5,text,true,,1210,211,10,45,https://jsonplaceholder.typicode.com/posts/67,63,0,0
+1796076237902,62,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-3,text,true,,1460,210,10,45,https://jsonplaceholder.typicode.com/users/1,62,0,0
+1796076235462,132,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-3,,true,,2680,420,10,45,null,132,2372,0
+1796076237902,72,GET /posts,200,OK,Pico (35 usuarios) 2-18,text,true,,28464,208,35,45,https://jsonplaceholder.typicode.com/posts,66,0,0
+1796076237980,63,GET /posts/{id}/comments,200,OK,Pico (35 usuarios) 2-27,text,true,,2505,220,35,45,https://jsonplaceholder.typicode.com/posts/94/comments,63,0,0
+1796076237980,65,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-4,text,true,,1464,210,10,45,https://jsonplaceholder.typicode.com/users/8,65,0,0
+1796076233415,129,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-4,,true,,2691,421,10,45,null,129,4503,0
+1796076238011,61,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-7,text,true,,1459,211,10,45,https://jsonplaceholder.typicode.com/users/10,61,0,0
+1796076234848,129,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-7,,true,,2626,422,10,45,null,129,3096,0
+1796076238059,64,GET /users/{id} (correlacionado),200,OK,Pico (35 usuarios) 2-21,text,true,,1454,210,35,45,https://jsonplaceholder.typicode.com/users/1,64,0,0
+1796076231943,126,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-21,,true,,2676,420,35,45,null,126,6055,0
+1796076238058,65,GET /users/{id} (correlacionado),200,OK,Pico (35 usuarios) 2-14,text,true,,1464,210,35,45,https://jsonplaceholder.typicode.com/users/8,65,0,0
+1796076232038,127,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-14,,true,,2697,421,35,45,null,127,5959,0
+1796076238058,67,GET /posts/{id}/comments,200,OK,Carga base (10 usuarios) 1-9,text,true,,2495,220,10,45,https://jsonplaceholder.typicode.com/posts/96/comments,65,0,0
+1796076238183,63,GET /posts/{id}/comments (correlacionado),200,OK,Carga base (10 usuarios) 1-8,text,true,,2550,219,10,45,https://jsonplaceholder.typicode.com/posts/4/comments,62,0,0
+1796076235748,130,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-8,,true,,31016,427,10,45,null,123,2369,0
+1796076238090,164,PUT /posts/{id},200,OK,Pico (35 usuarios) 2-29,text,true,,1086,411,35,45,https://jsonplaceholder.typicode.com/posts/52,164,0,0
+1796076238230,63,GET /users/{id} (correlacionado),200,OK,Pico (35 usuarios) 2-7,text,true,,1458,210,35,45,https://jsonplaceholder.typicode.com/users/1,63,0,0
+1796076232333,125,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-7,,true,,2684,420,35,45,null,125,5836,0
+1796076238246,65,GET /posts/{id}/comments (correlacionado),200,OK,Pico (35 usuarios) 2-13,text,true,,2522,220,35,45,https://jsonplaceholder.typicode.com/posts/31/comments,65,0,0
+1796076230858,133,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-13,,true,,30984,428,35,45,null,127,7322,0
+1796076238278,73,GET /posts/{id}/comments,200,OK,Pico (35 usuarios) 2-35,text,true,,2376,220,35,45,https://jsonplaceholder.typicode.com/posts/41/comments,73,0,0
+1796076238309,64,GET /users/{id} (correlacionado),200,OK,Pico (35 usuarios) 2-19,text,true,,1456,210,35,45,https://jsonplaceholder.typicode.com/users/1,64,0,0
+1796076232207,134,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-19,,true,,2691,420,35,45,null,134,6033,0
+1796076238418,60,GET /users/{id} (correlacionado),200,OK,Pico (35 usuarios) 2-25,text,true,,1443,210,35,45,https://jsonplaceholder.typicode.com/users/7,60,0,0
+1796076231477,123,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-25,,true,,2616,421,35,45,null,123,6879,0
+1796076238433,61,GET /posts/{id}/comments (correlacionado),200,OK,Carga base (10 usuarios) 1-2,text,true,,2530,220,10,45,https://jsonplaceholder.typicode.com/posts/40/comments,61,0,0
+1796076234494,127,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-2,,true,,30996,428,10,45,null,120,3875,0
+1796076238433,93,POST /posts,201,Created,Carga base (10 usuarios) 1-1,text,true,,1198,382,10,45,https://jsonplaceholder.typicode.com/posts,93,0,0
+1796076238528,66,GET /posts/{id},200,OK,Pico (35 usuarios) 2-23,text,true,,1170,210,35,45,https://jsonplaceholder.typicode.com/posts/7,66,0,0
+1796076238542,66,GET /posts/{id},200,OK,Pico (35 usuarios) 2-11,text,true,,1215,211,35,45,https://jsonplaceholder.typicode.com/posts/37,66,0,0
+1796076238557,98,POST /posts,201,Created,Pico (35 usuarios) 2-33,text,true,,1204,384,35,45,https://jsonplaceholder.typicode.com/posts,98,0,0
+1796076238618,72,GET /posts/{id}/comments (correlacionado),200,OK,Pico (35 usuarios) 2-26,text,true,,2626,220,35,45,https://jsonplaceholder.typicode.com/posts/72/comments,71,0,0
+1796076232630,137,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-26,,true,,31090,428,35,45,null,130,5924,0
+1796076238634,68,GET /posts,200,OK,Pico (35 usuarios) 2-6,text,true,,28460,208,35,45,https://jsonplaceholder.typicode.com/posts,63,0,0
+1796076238773,73,GET /posts/{id}/comments (correlacionado),200,OK,Carga base (10 usuarios) 1-6,text,true,,2455,220,10,45,https://jsonplaceholder.typicode.com/posts/59/comments,73,0,0
+1796076235322,141,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-6,,true,,30915,428,10,45,null,138,3385,0
+1796076239293,77,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-5,text,true,,1449,210,10,45,https://jsonplaceholder.typicode.com/users/7,77,0,0
+1796076236015,140,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-5,,true,,2659,421,10,45,null,140,3216,0
+1796076239384,60,GET /posts/{id}/comments,200,OK,Carga base (10 usuarios) 1-4,text,true,,2443,220,10,45,https://jsonplaceholder.typicode.com/posts/80/comments,60,0,0
+1796076239384,105,POST /posts,201,Created,Carga base (10 usuarios) 1-7,text,true,,1201,381,10,45,https://jsonplaceholder.typicode.com/posts,105,0,0
+1796076239662,61,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-10,text,true,,1454,210,10,45,https://jsonplaceholder.typicode.com/users/2,61,0,0
+1796076236151,125,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-10,,true,,2659,421,10,45,null,125,3448,0
+1796076239693,65,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-9,text,true,,1174,211,10,45,https://jsonplaceholder.typicode.com/posts/14,65,0,0
+1796076239770,64,GET /posts/{id}/comments,200,OK,Pico (35 usuarios) 2-4,text,true,,2616,220,35,45,https://jsonplaceholder.typicode.com/posts/61/comments,64,0,0
+1796076239801,66,GET /posts/{id},200,OK,Pico (35 usuarios) 2-7,text,true,,1249,211,35,45,https://jsonplaceholder.typicode.com/posts/16,66,0,0
+1796076239914,72,GET /posts,200,OK,Carga base (10 usuarios) 1-3,text,true,,28466,208,10,45,https://jsonplaceholder.typicode.com/posts,66,0,0
+1796076239913,74,GET /posts,200,OK,Pico (35 usuarios) 2-29,text,true,,28462,208,35,45,https://jsonplaceholder.typicode.com/posts,67,0,0
+1796076240038,59,GET /posts/{id},200,OK,Pico (35 usuarios) 2-1,text,true,,1178,211,35,45,https://jsonplaceholder.typicode.com/posts/14,59,0,0
+1796076240070,76,GET /posts/{id}/comments (correlacionado),200,OK,Pico (35 usuarios) 2-31,text,true,,2505,220,35,45,https://jsonplaceholder.typicode.com/posts/96/comments,76,0,0
+1796076234232,146,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-31,,true,,30969,428,35,45,null,139,5769,0
+1796076240086,101,POST /posts,201,Created,Pico (35 usuarios) 2-14,text,true,,1197,385,35,45,https://jsonplaceholder.typicode.com/posts,101,0,0
+1796076240178,57,GET /posts/{id},200,OK,Pico (35 usuarios) 2-34,text,true,,1205,210,35,45,https://jsonplaceholder.typicode.com/posts/8,57,0,0
+1796076240178,62,GET /users/{id} (correlacionado),200,OK,Pico (35 usuarios) 2-3,text,true,,1462,210,35,45,https://jsonplaceholder.typicode.com/users/1,62,0,0
+1796076235443,121,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-3,,true,,2701,420,35,45,null,121,4678,0
+1796076240210,74,GET /posts,200,OK,Pico (35 usuarios) 2-19,text,true,,28466,208,35,45,https://jsonplaceholder.typicode.com/posts,67,0,0
+1796076240241,63,GET /posts/{id},200,OK,Pico (35 usuarios) 2-26,text,true,,1226,211,35,45,https://jsonplaceholder.typicode.com/posts/27,63,0,0
+1796076240257,67,GET /posts/{id}/comments,200,OK,Pico (35 usuarios) 2-24,text,true,,2544,219,35,45,https://jsonplaceholder.typicode.com/posts/4/comments,67,0,0
+1796076240178,169,PUT /posts/{id},200,OK,Carga base (10 usuarios) 1-1,text,true,,1083,406,10,45,https://jsonplaceholder.typicode.com/posts/12,169,0,0
+1796076240303,64,GET /users/{id} (correlacionado),200,OK,Pico (35 usuarios) 2-11,text,true,,1475,210,35,45,https://jsonplaceholder.typicode.com/users/4,64,0,0
+1796076234417,130,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-11,,true,,2690,421,35,45,null,130,5822,0
+1796076240334,66,GET /posts,200,OK,Pico (35 usuarios) 2-12,text,true,,28468,208,35,45,https://jsonplaceholder.typicode.com/posts,59,0,0
+1796076240349,68,GET /users/{id} (correlacionado),200,OK,Pico (35 usuarios) 2-22,text,true,,1451,211,35,45,https://jsonplaceholder.typicode.com/users/10,68,0,0
+1796076234494,134,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-22,,true,,2619,422,35,45,null,134,5791,0
+1796076240443,68,GET /posts/{id}/comments (correlacionado),200,OK,Pico (35 usuarios) 2-18,text,true,,2477,220,35,45,https://jsonplaceholder.typicode.com/posts/78/comments,68,0,0
+1796076235475,140,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-18,,true,,30941,428,35,45,null,134,4898,0
+1796076240506,71,GET /posts/{id}/comments,200,OK,Pico (35 usuarios) 2-15,text,true,,2520,220,35,45,https://jsonplaceholder.typicode.com/posts/74/comments,71,0,0
+1796076240522,68,GET /posts/{id}/comments,200,OK,Pico (35 usuarios) 2-20,text,true,,2552,220,35,45,https://jsonplaceholder.typicode.com/posts/54/comments,68,0,0
+1796076240537,63,GET /posts/{id}/comments (correlacionado),200,OK,Pico (35 usuarios) 2-9,text,true,,2655,220,35,45,https://jsonplaceholder.typicode.com/posts/45/comments,62,0,0
+1796076234444,128,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-9,,true,,31123,428,35,45,null,121,6029,0
+1796076240537,68,GET /posts,200,OK,Pico (35 usuarios) 2-13,text,true,,28464,208,35,45,https://jsonplaceholder.typicode.com/posts,62,0,0
+1796076240539,72,GET /posts/{id}/comments,200,OK,Carga base (10 usuarios) 1-8,text,true,,2352,219,10,45,https://jsonplaceholder.typicode.com/posts/9/comments,72,0,0
+1796076240569,66,GET /posts,200,OK,Carga base (10 usuarios) 1-2,text,true,,28478,208,10,45,https://jsonplaceholder.typicode.com/posts,62,0,0
+1796076240571,67,GET /users/{id} (correlacionado),200,OK,Pico (35 usuarios) 2-28,text,true,,1472,210,35,45,https://jsonplaceholder.typicode.com/users/9,67,0,0
+1796076233807,141,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-28,,true,,2720,421,35,45,null,141,6692,0
+1796076240570,73,GET /posts,200,OK,Pico (35 usuarios) 2-27,text,true,,28458,208,35,45,https://jsonplaceholder.typicode.com/posts,66,0,0
+1796076240587,64,GET /posts/{id},200,OK,Pico (35 usuarios) 2-5,text,true,,1155,211,35,45,https://jsonplaceholder.typicode.com/posts/70,64,0,0
+1796076240600,67,GET /posts/{id},200,OK,Pico (35 usuarios) 2-30,text,true,,1187,211,35,45,https://jsonplaceholder.typicode.com/posts/19,67,0,0
+1796076240599,71,GET /posts,200,OK,Pico (35 usuarios) 2-17,text,true,,28468,208,35,45,https://jsonplaceholder.typicode.com/posts,64,0,0
+1796076240661,58,GET /users/{id} (correlacionado),200,OK,Pico (35 usuarios) 2-23,text,true,,1458,210,35,45,https://jsonplaceholder.typicode.com/users/1,58,0,0
+1796076235486,124,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-23,,true,,2628,420,35,45,null,124,5110,0
+1796076240661,94,POST /posts,201,Created,Pico (35 usuarios) 2-25,text,true,,1204,382,35,45,https://jsonplaceholder.typicode.com/posts,94,0,0
+1796076240755,69,GET /posts,200,OK,Pico (35 usuarios) 2-32,text,true,,28466,208,35,45,https://jsonplaceholder.typicode.com/posts,63,0,0
+1796076240786,60,GET /posts/{id},200,OK,Pico (35 usuarios) 2-21,text,true,,1194,211,35,45,https://jsonplaceholder.typicode.com/posts/12,59,0,0
+1796076240864,65,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-5,text,true,,1190,211,10,45,https://jsonplaceholder.typicode.com/posts/29,65,0,0
+1796076240879,60,GET /posts/{id},200,OK,Pico (35 usuarios) 2-35,text,true,,1218,211,35,45,https://jsonplaceholder.typicode.com/posts/21,60,0,0
+1796076240895,60,GET /users/{id} (correlacionado),200,OK,Pico (35 usuarios) 2-16,text,true,,1468,210,35,45,https://jsonplaceholder.typicode.com/users/9,60,0,0
+1796076234353,121,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-16,,true,,2665,421,35,45,null,121,6483,0
+1796076241114,62,GET /posts/{id},200,OK,Pico (35 usuarios) 2-10,text,true,,1224,210,35,45,https://jsonplaceholder.typicode.com/posts/2,62,0,0
+1796076241240,68,GET /posts,200,OK,Pico (35 usuarios) 2-2,text,true,,28464,208,35,45,https://jsonplaceholder.typicode.com/posts,62,0,0
+1796076241288,101,PUT /posts/{id},200,OK,Pico (35 usuarios) 2-33,text,true,,1088,406,35,45,https://jsonplaceholder.typicode.com/posts/8,101,0,0
+1796076241364,62,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-9,text,true,,1458,210,10,45,https://jsonplaceholder.typicode.com/users/2,62,0,0
+1796076238125,127,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-9,,true,,2632,421,10,45,null,127,3174,0
+1796076241396,63,GET /posts/{id}/comments (correlacionado),200,OK,Carga base (10 usuarios) 1-3,text,true,,2352,219,10,45,https://jsonplaceholder.typicode.com/posts/9/comments,63,0,0
+1796076237965,135,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-3,,true,,30818,427,10,45,null,129,3360,0
+1796076241396,70,GET /posts/{id}/comments,200,OK,Carga base (10 usuarios) 1-1,text,true,,2532,220,10,45,https://jsonplaceholder.typicode.com/posts/40/comments,70,0,0
+1796076241317,169,PUT /posts/{id},200,OK,Carga base (10 usuarios) 1-7,text,true,,1078,405,10,45,https://jsonplaceholder.typicode.com/posts/92,169,0,0
+1796076241587,63,GET /posts/{id}/comments (correlacionado),200,OK,Pico (35 usuarios) 2-6,text,true,,2366,220,35,45,https://jsonplaceholder.typicode.com/posts/41/comments,63,0,0
+1796076235377,131,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-6,,true,,30826,428,35,45,null,126,6143,0
+1796076241680,67,GET /posts/{id},200,OK,Pico (35 usuarios) 2-8,text,true,,1152,211,35,45,https://jsonplaceholder.typicode.com/posts/57,67,0,0
+1796076241711,65,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-6,text,true,,1266,211,10,45,https://jsonplaceholder.typicode.com/posts/97,65,0,0
+1796076242397,96,GET /posts,200,OK,Carga base (10 usuarios) 1-8,text,true,,28468,208,10,45,https://jsonplaceholder.typicode.com/posts,90,0,0
+1796076242444,64,GET /posts,200,OK,Carga base (10 usuarios) 1-4,text,true,,28458,208,10,45,https://jsonplaceholder.typicode.com/posts,59,0,0
+1796076242444,67,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-5,text,true,,1473,210,10,45,https://jsonplaceholder.typicode.com/users/3,67,0,0
+1796076239370,132,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-5,,true,,2663,421,10,45,null,132,3009,0
+1796076242601,79,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-10,text,true,,1221,211,10,45,https://jsonplaceholder.typicode.com/posts/32,79,0,0
+1796076242838,79,GET /users/{id} (correlacionado),200,OK,Pico (35 usuarios) 2-26,text,true,,1469,210,35,45,https://jsonplaceholder.typicode.com/users/3,78,0,0
+1796076238690,142,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-26,,true,,2695,421,35,45,null,141,4084,0
+1796076242882,72,GET /posts/{id}/comments (correlacionado),200,OK,Pico (35 usuarios) 2-32,text,true,,2482,219,35,45,https://jsonplaceholder.typicode.com/posts/5/comments,72,0,0
+1796076237422,141,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-32,,true,,30948,427,35,45,null,135,5391,0
+1796076242912,72,GET /posts,200,OK,Carga base (10 usuarios) 1-1,text,true,,28466,208,10,45,https://jsonplaceholder.typicode.com/posts,66,0,0
+1796076242912,73,GET /posts/{id}/comments (correlacionado),200,OK,Pico (35 usuarios) 2-29,text,true,,2626,220,35,45,https://jsonplaceholder.typicode.com/posts/81/comments,73,0,0
+1796076238254,147,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-29,,true,,31088,428,35,45,null,140,4583,0
+1796076242927,63,GET /users/{id} (correlacionado),200,OK,Pico (35 usuarios) 2-8,text,true,,1481,210,35,45,https://jsonplaceholder.typicode.com/users/6,63,0,0
+1796076237641,130,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-8,,true,,2633,421,35,45,null,130,5218,0
+1796076242912,82,GET /posts/{id},200,OK,Pico (35 usuarios) 2-15,text,true,,1284,211,35,45,https://jsonplaceholder.typicode.com/posts/43,82,0,0
+1796076242974,65,GET /users/{id} (correlacionado),200,OK,Pico (35 usuarios) 2-34,text,true,,1450,210,35,45,https://jsonplaceholder.typicode.com/users/1,64,0,0
+1796076237924,122,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-34,,true,,2655,420,35,45,null,121,4992,0
+1796076242974,67,GET /users/{id} (correlacionado),200,OK,Pico (35 usuarios) 2-30,text,true,,1454,210,35,45,https://jsonplaceholder.typicode.com/users/2,66,0,0
+1796076237216,134,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-30,,true,,2641,421,35,45,null,133,5690,0
+1796076242989,70,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-6,text,true,,1453,211,10,45,https://jsonplaceholder.typicode.com/users/10,70,0,0
+1796076238847,135,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-6,,true,,2719,422,10,45,null,135,4076,0
+1796076243020,68,GET /posts/{id}/comments (correlacionado),200,OK,Pico (35 usuarios) 2-27,text,true,,2641,220,35,45,https://jsonplaceholder.typicode.com/posts/26/comments,67,0,0
+1796076238044,141,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-27,,true,,31099,428,35,45,null,133,4902,0
+1796076243020,69,GET /users/{id} (correlacionado),200,OK,Pico (35 usuarios) 2-5,text,true,,1451,210,35,45,https://jsonplaceholder.typicode.com/users/7,69,0,0
+1796076236781,133,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-5,,true,,2606,421,35,45,null,133,6174,0
+1796076243036,60,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-7,text,true,,1194,211,10,45,https://jsonplaceholder.typicode.com/posts/56,60,0,0
+1796076243051,65,GET /posts/{id}/comments,200,OK,Pico (35 usuarios) 2-4,text,true,,2346,220,35,45,https://jsonplaceholder.typicode.com/posts/34/comments,64,0,0
+1796076243161,67,GET /posts,200,OK,Pico (35 usuarios) 2-3,text,true,,28466,208,35,45,https://jsonplaceholder.typicode.com/posts,61,0,0
+1796076243254,64,GET /posts/{id}/comments (correlacionado),200,OK,Carga base (10 usuarios) 1-2,text,true,,2553,220,10,45,https://jsonplaceholder.typicode.com/posts/16/comments,64,0,0
+1796076238495,130,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-2,,true,,31031,428,10,45,null,126,4693,0
+1796076243316,67,GET /posts,200,OK,Pico (35 usuarios) 2-9,text,true,,28472,208,35,45,https://jsonplaceholder.typicode.com/posts,61,0,0
+1796076243409,66,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-3,text,true,,1199,211,10,45,https://jsonplaceholder.typicode.com/posts/53,66,0,0
+1796076243424,66,GET /posts/{id}/comments,200,OK,Pico (35 usuarios) 2-16,text,true,,2510,220,35,45,https://jsonplaceholder.typicode.com/posts/86/comments,66,0,0
+1796076243455,57,GET /users/{id} (correlacionado),200,OK,Pico (35 usuarios) 2-21,text,true,,1450,210,35,45,https://jsonplaceholder.typicode.com/users/2,57,0,0
+1796076238123,117,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-21,,true,,2644,421,35,45,null,116,5272,0
+1796076243456,58,GET /posts/{id}/comments,200,OK,Pico (35 usuarios) 2-18,text,true,,2486,219,35,45,https://jsonplaceholder.typicode.com/posts/5/comments,58,0,0
+1796076243549,70,GET /posts/{id},200,OK,Pico (35 usuarios) 2-24,text,true,,1255,211,35,45,https://jsonplaceholder.typicode.com/posts/38,70,0,0
+1796076243533,168,PUT /posts/{id},200,OK,Pico (35 usuarios) 2-14,text,true,,1090,409,35,45,https://jsonplaceholder.typicode.com/posts/13,168,0,0
+1796076243752,65,GET /posts/{id}/comments,200,OK,Carga base (10 usuarios) 1-9,text,true,,2605,220,10,45,https://jsonplaceholder.typicode.com/posts/14/comments,65,0,0
+1796076243783,64,GET /posts/{id}/comments (correlacionado),200,OK,Carga base (10 usuarios) 1-8,text,true,,2580,220,10,45,https://jsonplaceholder.typicode.com/posts/25/comments,64,0,0
+1796076240611,160,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-8,,true,,31048,428,10,45,null,154,3076,0
+1796076243814,66,GET /posts/{id}/comments (correlacionado),200,OK,Pico (35 usuarios) 2-17,text,true,,2537,220,35,45,https://jsonplaceholder.typicode.com/posts/11/comments,65,0,0
+1796076237919,137,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-17,,true,,31005,428,35,45,null,129,5823,0
+1796076243829,65,GET /posts/{id}/comments,200,OK,Pico (35 usuarios) 2-28,text,true,,2638,220,35,45,https://jsonplaceholder.typicode.com/posts/81/comments,65,0,0
+1796076243860,67,GET /posts,200,OK,Pico (35 usuarios) 2-33,text,true,,28466,208,35,45,https://jsonplaceholder.typicode.com/posts,61,0,0
+1796076243814,167,PUT /posts/{id},200,OK,Pico (35 usuarios) 2-25,text,true,,1081,406,35,45,https://jsonplaceholder.typicode.com/posts/64,167,0,0
+1796076243922,61,GET /posts/{id}/comments (correlacionado),200,OK,Pico (35 usuarios) 2-12,text,true,,2501,220,35,45,https://jsonplaceholder.typicode.com/posts/96/comments,61,0,0
+1796076237184,127,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-12,,true,,30969,428,35,45,null,120,6672,0
+1796076243922,62,GET /posts/{id}/comments (correlacionado),200,OK,Carga base (10 usuarios) 1-4,text,true,,2549,220,10,45,https://jsonplaceholder.typicode.com/posts/46/comments,62,0,0
+1796076239444,126,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-4,,true,,31007,428,10,45,null,121,4414,0
+1796076243968,63,GET /users/{id} (correlacionado),200,OK,Pico (35 usuarios) 2-1,text,true,,1456,210,35,45,https://jsonplaceholder.typicode.com/users/2,63,0,0
+1796076236878,122,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-1,,true,,2634,421,35,45,null,122,7030,0
+1796076243937,102,POST /posts,201,Created,Pico (35 usuarios) 2-20,text,true,,1213,395,35,45,https://jsonplaceholder.typicode.com/posts,102,0,0
+1796076244032,61,GET /users/{id} (correlacionado),200,OK,Pico (35 usuarios) 2-10,text,true,,1452,210,35,45,https://jsonplaceholder.typicode.com/users/1,61,0,0
+1796076237701,123,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-10,,true,,2676,420,35,45,null,123,6268,0
+1796076244141,64,GET /posts/{id},200,OK,Pico (35 usuarios) 2-23,text,true,,1217,211,35,45,https://jsonplaceholder.typicode.com/posts/47,64,0,0
+1796076244188,60,GET /posts/{id}/comments (correlacionado),200,OK,Pico (35 usuarios) 2-2,text,true,,2624,220,35,45,https://jsonplaceholder.typicode.com/posts/72/comments,60,0,0
+1796076236874,128,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-2,,true,,31088,428,35,45,null,122,7246,0
+1796076244204,68,GET /posts/{id},200,OK,Pico (35 usuarios) 2-6,text,true,,1157,211,35,45,https://jsonplaceholder.typicode.com/posts/98,68,0,0
+1796076244300,63,GET /users/{id} (correlacionado),200,OK,Pico (35 usuarios) 2-35,text,true,,1473,210,35,45,https://jsonplaceholder.typicode.com/users/3,63,0,0
+1796076238351,123,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-35,,true,,2691,421,35,45,null,123,5889,0
+1796076244346,76,GET /posts/{id}/comments,200,OK,Carga base (10 usuarios) 1-5,text,true,,2478,220,10,45,https://jsonplaceholder.typicode.com/posts/29/comments,76,0,0
+1796076244361,104,POST /posts,201,Created,Pico (35 usuarios) 2-22,text,true,,1210,394,35,45,https://jsonplaceholder.typicode.com/posts,104,0,0
+1796076244454,70,GET /posts/{id},200,OK,Pico (35 usuarios) 2-31,text,true,,1212,211,35,45,https://jsonplaceholder.typicode.com/posts/84,70,0,0
+1796076244503,71,GET /posts/{id}/comments (correlacionado),200,OK,Pico (35 usuarios) 2-19,text,true,,2548,220,35,45,https://jsonplaceholder.typicode.com/posts/54/comments,71,0,0
+1796076238373,145,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-19,,true,,31014,428,35,45,null,138,6055,0
+1796076244611,63,GET /users/{id} (correlacionado),200,OK,Pico (35 usuarios) 2-7,text,true,,1460,210,35,45,https://jsonplaceholder.typicode.com/users/2,63,0,0
+1796076238293,129,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-7,,true,,2709,421,35,45,null,129,6252,0
+1796076244671,72,GET /posts,200,OK,Pico (35 usuarios) 2-11,text,true,,28462,208,35,45,https://jsonplaceholder.typicode.com/posts,66,0,0
+1796076244702,70,GET /posts/{id}/comments (correlacionado),200,OK,Pico (35 usuarios) 2-13,text,true,,2686,220,35,45,https://jsonplaceholder.typicode.com/posts/75/comments,70,0,0
+1796076238312,138,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-13,,true,,31150,428,35,45,null,132,6321,0
+1796076240577,82,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-15,,true,,1284,211,35,45,null,82,4114,0
+1796076240241,67,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-3,,true,,28466,208,35,45,null,61,4465,0
+1796076240600,67,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-9,,true,,28472,208,35,45,null,61,4106,0
+1796076240324,70,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-24,,true,,1255,211,35,45,null,70,4380,0
+1796076241389,67,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-33,,true,,28466,208,35,45,null,61,3319,0
+1796076240719,64,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-23,,true,,1217,211,35,45,null,64,3992,0
+1796076241651,68,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-6,,true,,1157,211,35,45,null,68,3058,0
+1796076240146,70,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-31,,true,,1212,211,35,45,null,70,4562,0
+1796076240368,72,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-11,,true,,28462,208,35,45,null,66,4339,0
+1796076244906,80,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-8,text,true,,1158,211,10,19,https://jsonplaceholder.typicode.com/posts/46,80,0,0
+1796076245065,76,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-7,text,true,,1481,210,10,19,https://jsonplaceholder.typicode.com/users/6,76,0,0
+1796076241487,136,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-7,,true,,2675,421,10,19,null,136,3518,0
+1796076245393,75,GET /posts/{id}/comments (correlacionado),200,OK,Carga base (10 usuarios) 1-1,text,true,,2510,220,10,19,https://jsonplaceholder.typicode.com/posts/53/comments,75,0,0
+1796076241467,147,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-1,,true,,30976,428,10,19,null,141,3854,0
+1796076245455,100,POST /posts,201,Created,Carga base (10 usuarios) 1-6,text,true,,1204,382,10,19,https://jsonplaceholder.typicode.com/posts,100,0,0
+1796076245533,63,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-10,text,true,,1467,210,10,19,https://jsonplaceholder.typicode.com/users/4,63,0,0
+1796076239724,142,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-10,,true,,2688,421,10,19,null,142,5730,0
+1796076245580,65,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-2,text,true,,1202,211,10,19,https://jsonplaceholder.typicode.com/posts/26,65,0,0
+1796076245829,62,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-4,text,true,,1215,211,10,19,https://jsonplaceholder.typicode.com/posts/79,62,0,0
+1796076245908,61,GET /posts/{id},200,OK,Pico (35 usuarios) 2-13,text,true,,1191,211,9,19,https://jsonplaceholder.typicode.com/posts/19,61,0,0
+1796076245923,67,GET /posts,200,OK,Pico (35 usuarios) 2-16,text,true,,28458,208,9,19,https://jsonplaceholder.typicode.com/posts,60,0,0
+1796076245923,72,GET /posts,200,OK,Pico (35 usuarios) 2-14,text,true,,28464,208,9,19,https://jsonplaceholder.typicode.com/posts,65,0,0
+1796076245969,169,PUT /posts/{id},200,OK,Pico (35 usuarios) 2-22,text,true,,1095,418,9,19,https://jsonplaceholder.typicode.com/posts/91,169,0,0
+1796076246094,66,GET /posts,200,OK,Carga base (10 usuarios) 1-5,text,true,,28458,208,10,19,https://jsonplaceholder.typicode.com/posts,64,0,0
+1796076246156,63,GET /posts/{id},200,OK,Pico (35 usuarios) 2-12,text,true,,1190,211,9,19,https://jsonplaceholder.typicode.com/posts/17,63,0,0
+1796076246171,62,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-3,text,true,,1487,210,10,19,https://jsonplaceholder.typicode.com/users/6,62,0,0
+1796076241463,128,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-3,,true,,2686,421,10,19,null,128,4643,0
+1796076246222,66,GET /posts/{id},200,OK,Pico (35 usuarios) 2-4,text,true,,1182,211,9,19,https://jsonplaceholder.typicode.com/posts/68,66,0,0
+1796076246234,68,GET /posts/{id}/comments,200,OK,Pico (35 usuarios) 2-30,text,true,,2543,220,9,19,https://jsonplaceholder.typicode.com/posts/19/comments,67,0,0
+1796076246234,69,GET /posts,200,OK,Carga base (10 usuarios) 1-9,text,true,,28464,208,10,19,https://jsonplaceholder.typicode.com/posts,61,0,0
+1796076246315,60,GET /posts/{id}/comments,200,OK,Pico (35 usuarios) 2-35,text,true,,2513,220,9,19,https://jsonplaceholder.typicode.com/posts/21/comments,60,0,0
+1796076243116,66,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-4,,true,,1182,211,9,19,null,66,3195,0
+1796076244772,61,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-13,,true,,1191,211,9,19,null,61,1545,0
+1796076243490,67,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-16,,true,,28458,208,9,19,null,60,2822,0
+1796076243701,72,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-14,,true,,28464,208,9,19,null,65,2606,0
+1796076243984,63,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Pico (35 usuarios) 2-12,,true,,1190,211,9,19,null,63,2333,0
+1796076246313,99,POST /posts,201,Created,Pico (35 usuarios) 2-10,text,true,,1193,371,1,11,https://jsonplaceholder.typicode.com/posts,99,0,0
+1796076246688,108,PUT /posts/{id},200,OK,Carga base (10 usuarios) 1-6,text,true,,1083,406,10,10,https://jsonplaceholder.typicode.com/posts/64,108,0,0
+1796076247278,70,GET /posts/{id}/comments (correlacionado),200,OK,Carga base (10 usuarios) 1-5,text,true,,2446,220,10,10,https://jsonplaceholder.typicode.com/posts/42/comments,70,0,0
+1796076244423,136,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-5,,true,,30904,428,10,10,null,134,2789,0
+1796076247326,66,GET /posts,200,OK,Carga base (10 usuarios) 1-3,text,true,,28462,208,10,10,https://jsonplaceholder.typicode.com/posts,60,0,0
+1796076247560,64,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-8,text,true,,1451,210,10,10,https://jsonplaceholder.typicode.com/users/5,63,0,0
+1796076243848,144,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-8,,true,,2609,421,10,10,null,143,3632,0
+1796076247668,65,GET /posts/{id}/comments,200,OK,Carga base (10 usuarios) 1-1,text,true,,2544,220,10,10,https://jsonplaceholder.typicode.com/posts/54/comments,65,0,0
+1796076248027,64,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-7,text,true,,1216,210,10,10,https://jsonplaceholder.typicode.com/posts/4,64,0,0
+1796076248027,66,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-6,text,true,,1185,211,10,10,https://jsonplaceholder.typicode.com/posts/19,66,0,0
+1796076248011,100,POST /posts,201,Created,Carga base (10 usuarios) 1-10,text,true,,1210,382,10,10,https://jsonplaceholder.typicode.com/posts,100,0,0
+1796076248089,63,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-2,text,true,,1469,210,10,10,https://jsonplaceholder.typicode.com/users/3,63,0,0
+1796076243319,128,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-2,,true,,2671,421,10,10,null,128,4706,0
+1796076248465,63,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-5,text,true,,1216,211,10,10,https://jsonplaceholder.typicode.com/posts/84,62,0,0
+1796076248621,62,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-4,text,true,,1460,210,10,10,https://jsonplaceholder.typicode.com/users/8,62,0,0
+1796076243985,124,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-4,,true,,2675,421,10,10,null,124,4574,0
+1796076248777,67,GET /posts/{id}/comments (correlacionado),200,OK,Carga base (10 usuarios) 1-9,text,true,,2438,220,10,10,https://jsonplaceholder.typicode.com/posts/12/comments,67,0,0
+1796076243818,136,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-9,,true,,30902,428,10,10,null,128,4891,0
+1796076249684,64,GET /posts/{id}/comments (correlacionado),200,OK,Carga base (10 usuarios) 1-3,text,true,,2512,220,10,10,https://jsonplaceholder.typicode.com/posts/44/comments,64,0,0
+1796076246234,130,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-3,,true,,30974,428,10,10,null,124,3384,0
+1796076249699,74,GET /posts,200,OK,Carga base (10 usuarios) 1-1,text,true,,28468,208,10,10,https://jsonplaceholder.typicode.com/posts,68,0,0
+1796076250012,60,GET /posts/{id}/comments,200,OK,Carga base (10 usuarios) 1-8,text,true,,2446,219,10,10,https://jsonplaceholder.typicode.com/posts/1/comments,60,0,0
+1796076250090,67,GET /posts,200,OK,Carga base (10 usuarios) 1-9,text,true,,28468,208,10,10,https://jsonplaceholder.typicode.com/posts,61,0,0
+1796076250213,66,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-6,text,true,,1456,210,10,10,https://jsonplaceholder.typicode.com/users/2,66,0,0
+1796076246797,132,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-6,,true,,2641,421,10,10,null,132,3351,0
+1796076250244,64,GET /posts/{id}/comments,200,OK,Carga base (10 usuarios) 1-4,text,true,,2626,220,10,10,https://jsonplaceholder.typicode.com/posts/79/comments,64,0,0
+1796076250415,66,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-5,text,true,,1478,210,10,10,https://jsonplaceholder.typicode.com/users/9,66,0,0
+1796076247348,129,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-5,,true,,2694,421,10,10,null,128,3004,0
+1796076250524,59,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-7,text,true,,1456,210,10,10,https://jsonplaceholder.typicode.com/users/1,59,0,0
+1796076245141,123,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-7,,true,,2672,420,10,10,null,123,5319,0
+1796076250712,171,PUT /posts/{id},200,OK,Carga base (10 usuarios) 1-10,text,true,,1083,406,10,10,https://jsonplaceholder.typicode.com/posts/32,171,0,0
+1796076250896,61,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-2,text,true,,1181,210,10,10,https://jsonplaceholder.typicode.com/posts/5,61,0,0
+1796076251348,101,POST /posts,201,Created,Carga base (10 usuarios) 1-6,text,true,,1205,385,10,10,https://jsonplaceholder.typicode.com/posts,101,0,0
+1796076251569,64,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-5,text,true,,1211,211,10,10,https://jsonplaceholder.typicode.com/posts/11,64,0,0
+1796076251538,112,POST /posts,201,Created,Carga base (10 usuarios) 1-8,text,true,,1200,374,10,10,https://jsonplaceholder.typicode.com/posts,112,0,0
+1796076251616,72,GET /posts/{id}/comments (correlacionado),200,OK,Carga base (10 usuarios) 1-1,text,true,,2492,220,10,10,https://jsonplaceholder.typicode.com/posts/89/comments,72,0,0
+1796076247734,146,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-1,,true,,30960,428,10,10,null,140,3809,0
+1796076251679,67,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-3,text,true,,1203,210,10,10,https://jsonplaceholder.typicode.com/posts/8,67,0,0
+1796076251710,67,GET /posts/{id}/comments (correlacionado),200,OK,Carga base (10 usuarios) 1-9,text,true,,2432,220,10,10,https://jsonplaceholder.typicode.com/posts/70/comments,67,0,0
+1796076248845,134,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-9,,true,,30900,428,10,10,null,128,2800,0
+1796076252509,67,GET /posts,200,OK,Carga base (10 usuarios) 1-4,text,true,,28470,208,10,10,https://jsonplaceholder.typicode.com/posts,61,0,0
+1796076252896,68,GET /posts/{id}/comments,200,OK,Carga base (10 usuarios) 1-7,text,true,,2542,219,10,10,https://jsonplaceholder.typicode.com/posts/4/comments,68,0,0
+1796076252865,164,PUT /posts/{id},200,OK,Carga base (10 usuarios) 1-8,text,true,,1070,396,10,10,https://jsonplaceholder.typicode.com/posts/9,164,0,0
+1796076253158,59,GET /posts/{id}/comments,200,OK,Carga base (10 usuarios) 1-9,text,true,,2434,219,10,10,https://jsonplaceholder.typicode.com/posts/6/comments,59,0,0
+1796076253673,62,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-2,text,true,,1450,210,10,10,https://jsonplaceholder.typicode.com/users/1,62,0,0
+1796076248153,123,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-2,,true,,2631,420,10,10,null,123,5461,0
+1796076253890,71,GET /posts,200,OK,Carga base (10 usuarios) 1-10,text,true,,28468,208,10,10,https://jsonplaceholder.typicode.com/posts,64,0,0
+1796076253998,61,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-1,text,true,,1230,210,10,10,https://jsonplaceholder.typicode.com/posts/2,61,0,0
+1796076253936,172,PUT /posts/{id},200,OK,Carga base (10 usuarios) 1-6,text,true,,1084,409,10,10,https://jsonplaceholder.typicode.com/posts/19,171,0,0
+1796076254342,63,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-3,text,true,,1458,210,10,10,https://jsonplaceholder.typicode.com/users/1,63,0,0
+1796076249749,130,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-3,,true,,2661,420,10,10,null,130,4527,0
+1796076254544,66,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-5,text,true,,1458,210,10,10,https://jsonplaceholder.typicode.com/users/2,66,0,0
+1796076250481,130,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-5,,true,,2669,421,10,10,null,130,4001,0
+1796076254762,68,GET /posts,200,OK,Carga base (10 usuarios) 1-8,text,true,,28464,208,10,10,https://jsonplaceholder.typicode.com/posts,65,0,0
+1796076255165,81,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-7,text,true,,1259,211,10,10,https://jsonplaceholder.typicode.com/posts/16,80,0,0
+1796076255385,74,GET /posts/{id}/comments (correlacionado),200,OK,Carga base (10 usuarios) 1-10,text,true,,2624,220,10,10,https://jsonplaceholder.typicode.com/posts/79/comments,74,0,0
+1796076250883,145,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-10,,true,,31092,428,10,10,null,138,4432,0
+1796076255584,63,GET /posts/{id}/comments (correlacionado),200,OK,Carga base (10 usuarios) 1-4,text,true,,2624,220,10,10,https://jsonplaceholder.typicode.com/posts/72/comments,63,0,0
+1796076250309,130,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-4,,true,,31094,428,10,10,null,124,5210,0
+1796076255818,63,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-9,text,true,,1187,211,10,10,https://jsonplaceholder.typicode.com/posts/19,63,0,0
+1796076256018,70,GET /posts/{id}/comments (correlacionado),200,OK,Carga base (10 usuarios) 1-8,text,true,,2422,221,10,10,https://jsonplaceholder.typicode.com/posts/100/comments,69,0,0
+1796076253029,138,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-8,,true,,30886,429,10,10,null,134,2921,0
+1796076256050,59,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-3,text,true,,1177,211,10,10,https://jsonplaceholder.typicode.com/posts/25,59,0,0
+1796076256267,67,GET /posts/{id}/comments,200,OK,Carga base (10 usuarios) 1-2,text,true,,2507,220,10,10,https://jsonplaceholder.typicode.com/posts/21/comments,67,0,0
+1796076256471,71,GET /posts,200,OK,Carga base (10 usuarios) 1-6,text,true,,28466,208,10,10,https://jsonplaceholder.typicode.com/posts,68,0,0
+1796076256642,60,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-1,text,true,,1454,210,10,10,https://jsonplaceholder.typicode.com/users/1,60,0,0
+1796076251688,121,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-1,,true,,2684,420,10,10,null,121,4893,0
+1796076257234,60,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-9,text,true,,1456,210,10,10,https://jsonplaceholder.typicode.com/users/2,60,0,0
+1796076253217,123,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-9,,true,,2643,421,10,10,null,123,3953,0
+1796076257547,67,GET /posts/{id}/comments,200,OK,Carga base (10 usuarios) 1-5,text,true,,2529,220,10,10,https://jsonplaceholder.typicode.com/posts/11/comments,67,0,0
+1796076257886,63,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-7,text,true,,1452,210,10,10,https://jsonplaceholder.typicode.com/users/2,63,0,0
+1796076252965,144,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-7,,true,,2711,421,10,10,null,143,4839,0
+1796076257918,64,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-8,text,true,,1199,211,10,10,https://jsonplaceholder.typicode.com/posts/28,64,0,0
+1796076258077,73,GET /posts/{id}/comments (correlacionado),200,OK,Carga base (10 usuarios) 1-6,text,true,,2461,220,10,10,https://jsonplaceholder.typicode.com/posts/59/comments,72,0,0
+1796076254108,144,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-6,,true,,30927,428,10,10,null,140,3897,0
+1796076258153,68,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-10,text,true,,1174,211,10,10,https://jsonplaceholder.typicode.com/posts/14,68,0,0
+1796076258231,59,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-3,text,true,,1463,210,10,10,https://jsonplaceholder.typicode.com/users/3,59,0,0
+1796076254405,118,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-3,,true,,2640,421,10,10,null,118,3766,0
+1796076258215,96,POST /posts,201,Created,Carga base (10 usuarios) 1-2,text,true,,1217,387,10,10,https://jsonplaceholder.typicode.com/posts,96,0,0
+1796076258246,71,GET /posts,200,OK,Carga base (10 usuarios) 1-4,text,true,,28466,208,10,10,https://jsonplaceholder.typicode.com/posts,65,0,0
+1796076258698,70,GET /posts,200,OK,Carga base (10 usuarios) 1-1,text,true,,28466,208,10,10,https://jsonplaceholder.typicode.com/posts,67,0,0
+1796076258946,64,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-5,text,true,,1218,211,10,10,https://jsonplaceholder.typicode.com/posts/31,64,0,0
+1796076259336,169,PUT /posts/{id},200,OK,Carga base (10 usuarios) 1-2,text,true,,1092,411,10,10,https://jsonplaceholder.typicode.com/posts/29,169,0,0
+1796076259430,97,POST /posts,201,Created,Carga base (10 usuarios) 1-9,text,true,,1201,383,10,10,https://jsonplaceholder.typicode.com/posts,97,0,0
+1796076259588,62,GET /posts/{id}/comments,200,OK,Carga base (10 usuarios) 1-7,text,true,,2543,220,10,10,https://jsonplaceholder.typicode.com/posts/16/comments,62,0,0
+1796076260053,65,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-10,text,true,,1462,210,10,10,https://jsonplaceholder.typicode.com/users/2,65,0,0
+1796076255459,133,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-10,,true,,2636,421,10,10,null,133,4525,0
+1796076259976,187,GET /posts,200,OK,Carga base (10 usuarios) 1-3,text,true,,28460,208,10,10,https://jsonplaceholder.typicode.com/posts,184,0,123
+1796076260351,71,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-6,text,true,,1176,211,10,10,https://jsonplaceholder.typicode.com/posts/22,71,0,0
+1796076260505,72,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-8,text,true,,1477,210,10,10,https://jsonplaceholder.typicode.com/users/3,72,0,0
+1796076256088,136,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-8,,true,,2676,421,10,10,null,136,4352,0
+1796076260908,179,GET /posts/{id}/comments (correlacionado),200,OK,Carga base (10 usuarios) 1-4,text,true,,2468,220,10,10,https://jsonplaceholder.typicode.com/posts/65/comments,179,0,117
+1796076255648,250,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-4,,true,,30934,428,10,10,null,244,5189,117
+1796076261064,181,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-2,text,true,,1255,211,10,10,https://jsonplaceholder.typicode.com/posts/36,181,0,117
+1796076261281,62,GET /posts/{id}/comments (correlacionado),200,OK,Carga base (10 usuarios) 1-3,text,true,,2615,220,10,10,https://jsonplaceholder.typicode.com/posts/14/comments,62,0,0
+1796076258290,249,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-3,,true,,31075,428,10,10,null,246,2805,123
+1796076261342,180,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-5,text,true,,1465,210,10,10,https://jsonplaceholder.typicode.com/users/4,180,0,115
+1796076257614,244,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-5,,true,,2683,421,10,10,null,244,3665,115
+1796076261606,63,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-10,text,true,,1233,211,10,10,https://jsonplaceholder.typicode.com/posts/39,63,0,0
+1796076261606,74,GET /posts,200,OK,Carga base (10 usuarios) 1-7,text,true,,28470,208,10,10,https://jsonplaceholder.typicode.com/posts,67,0,0
+1796076261544,175,GET /posts/{id}/comments (correlacionado),200,OK,Carga base (10 usuarios) 1-1,text,true,,2508,220,10,10,https://jsonplaceholder.typicode.com/posts/86/comments,175,0,112
+1796076256703,245,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-1,,true,,30974,428,10,10,null,242,4772,112
+1796076261805,99,PUT /posts/{id},200,OK,Carga base (10 usuarios) 1-9,text,true,,1090,407,10,10,https://jsonplaceholder.typicode.com/posts/19,99,0,0
+1796076262258,183,GET /posts/{id}/comments,200,OK,Carga base (10 usuarios) 1-8,text,true,,2370,220,10,10,https://jsonplaceholder.typicode.com/posts/41/comments,182,0,118
+1796076262383,60,GET /posts/{id}/comments,200,OK,Carga base (10 usuarios) 1-4,text,true,,2637,220,10,10,https://jsonplaceholder.typicode.com/posts/26/comments,60,0,0
+1796076262880,61,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-3,text,true,,1240,211,10,10,https://jsonplaceholder.typicode.com/posts/34,61,0,0
+1796076263084,179,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-6,text,true,,1461,210,10,10,https://jsonplaceholder.typicode.com/users/3,178,0,114
+1796076258150,250,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-6,,true,,2637,421,10,10,null,249,4864,114
+1796076263585,178,GET /posts/{id}/comments (correlacionado),200,OK,Carga base (10 usuarios) 1-7,text,true,,2705,220,10,10,https://jsonplaceholder.typicode.com/posts/77/comments,177,0,115
+1796076259650,252,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-7,,true,,31175,428,10,10,null,244,3862,115
+1796076263693,69,GET /posts,200,OK,Carga base (10 usuarios) 1-1,text,true,,28470,208,10,10,https://jsonplaceholder.typicode.com/posts,64,0,0
+1796076263833,63,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-4,text,true,,1212,211,10,10,https://jsonplaceholder.typicode.com/posts/48,63,0,0
+1796076264036,65,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-3,text,true,,1471,210,10,10,https://jsonplaceholder.typicode.com/users/4,64,0,0
+1796076261344,126,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-3,,true,,2711,421,10,10,null,125,2632,0
+1796076264051,64,GET /posts/{id}/comments,200,OK,Carga base (10 usuarios) 1-5,text,true,,2524,220,10,10,https://jsonplaceholder.typicode.com/posts/31/comments,64,0,0
+1796076264161,72,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-2,text,true,,1477,210,10,10,https://jsonplaceholder.typicode.com/users/4,72,0,0
+1796076259505,253,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-2,,true,,2732,421,10,10,null,253,4476,117
+1796076264393,171,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-9,text,true,,1177,211,10,10,https://jsonplaceholder.typicode.com/posts/45,171,0,109
+1796076264566,175,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-10,text,true,,1465,210,10,10,https://jsonplaceholder.typicode.com/users/4,175,0,111
+1796076260118,238,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-10,,true,,2698,421,10,10,null,238,4386,111
+1796076264783,69,GET /posts,200,OK,Carga base (10 usuarios) 1-7,text,true,,28464,208,10,10,https://jsonplaceholder.typicode.com/posts,64,0,0
+1796076265406,62,GET /posts/{id}/comments,200,OK,Carga base (10 usuarios) 1-2,text,true,,2333,220,10,10,https://jsonplaceholder.typicode.com/posts/36/comments,61,0,0
+1796076265453,68,GET /posts,200,OK,Carga base (10 usuarios) 1-8,text,true,,28468,208,10,10,https://jsonplaceholder.typicode.com/posts,63,0,0
+1796076265968,103,POST /posts,201,Created,Carga base (10 usuarios) 1-6,text,true,,1204,384,10,10,https://jsonplaceholder.typicode.com/posts,103,0,0
+1796076266108,65,GET /posts/{id}/comments (correlacionado),200,OK,Carga base (10 usuarios) 1-1,text,true,,2632,220,10,10,https://jsonplaceholder.typicode.com/posts/52/comments,65,0,0
+1796076261720,134,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-1,,true,,31102,428,10,10,null,129,4320,0
+1796076266327,67,GET /posts,200,OK,Carga base (10 usuarios) 1-5,text,true,,28462,208,10,10,https://jsonplaceholder.typicode.com/posts,61,0,0
+1796076266343,66,GET /posts/{id}/comments (correlacionado),200,OK,Carga base (10 usuarios) 1-7,text,true,,2628,220,10,10,https://jsonplaceholder.typicode.com/posts/87/comments,65,0,0
+1796076263763,135,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-7,,true,,31092,428,10,10,null,129,2511,0
+1796076266374,60,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-9,text,true,,1457,210,10,10,https://jsonplaceholder.typicode.com/users/5,60,0,0
+1796076261904,231,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-9,,true,,2634,421,10,10,null,231,4299,109
+1796076266640,68,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-3,text,true,,1184,211,10,10,https://jsonplaceholder.typicode.com/posts/51,68,0,0
+1796076266734,59,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-4,text,true,,1447,210,10,10,https://jsonplaceholder.typicode.com/users/5,59,0,0
+1796076262444,122,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-4,,true,,2659,421,10,10,null,122,4227,0
+1796076266921,64,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-2,text,true,,1192,211,10,10,https://jsonplaceholder.typicode.com/posts/56,64,0,0
+1796076267076,102,POST /posts,201,Created,Carga base (10 usuarios) 1-10,text,true,,1197,379,10,10,https://jsonplaceholder.typicode.com/posts,102,0,0
+1796076267154,100,PUT /posts/{id},200,OK,Carga base (10 usuarios) 1-6,text,true,,1085,408,10,10,https://jsonplaceholder.typicode.com/posts/49,100,0,0
+1796076267606,73,GET /posts/{id}/comments (correlacionado),200,OK,Carga base (10 usuarios) 1-5,text,true,,2551,220,10,10,https://jsonplaceholder.typicode.com/posts/50/comments,73,0,0
+1796076264115,140,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-5,,true,,31013,428,10,10,null,134,3423,0
+1796076267684,58,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-1,text,true,,1248,211,10,10,https://jsonplaceholder.typicode.com/posts/42,58,0,0
+1796076267792,83,GET /posts/{id}/comments (correlacionado),200,OK,Carga base (10 usuarios) 1-8,text,true,,2673,220,10,10,https://jsonplaceholder.typicode.com/posts/56/comments,83,0,0
+1796076262441,151,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-8,,true,,31141,428,10,10,null,146,5282,0
+1796076268823,64,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-9,text,true,,1251,211,10,10,https://jsonplaceholder.typicode.com/posts/59,64,0,0
+1796076268996,169,PUT /posts/{id},200,OK,Carga base (10 usuarios) 1-10,text,true,,1080,403,10,10,https://jsonplaceholder.typicode.com/posts/39,169,0,0
+1796076269119,66,GET /posts,200,OK,Carga base (10 usuarios) 1-7,text,true,,28462,208,10,10,https://jsonplaceholder.typicode.com/posts,59,0,0
+1796076269149,62,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-3,text,true,,1487,210,10,10,https://jsonplaceholder.typicode.com/users/6,62,0,0
+1796076264101,130,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-3,,true,,2671,421,10,10,null,130,4980,0
+1796076269181,58,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-1,text,true,,1451,210,10,10,https://jsonplaceholder.typicode.com/users/5,58,0,0
+1796076266174,116,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-1,,true,,2699,421,10,10,null,116,2948,0
+1796076269150,66,GET /posts,200,OK,Carga base (10 usuarios) 1-6,text,true,,28470,208,10,10,https://jsonplaceholder.typicode.com/posts,60,0,0
+1796076269306,60,GET /posts/{id}/comments,200,OK,Carga base (10 usuarios) 1-4,text,true,,2606,220,10,10,https://jsonplaceholder.typicode.com/posts/61/comments,60,0,0
+1796076269447,64,GET /posts/{id}/comments,200,OK,Carga base (10 usuarios) 1-8,text,true,,2557,220,10,10,https://jsonplaceholder.typicode.com/posts/46/comments,64,0,0
+1796076269571,66,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-2,text,true,,1481,210,10,10,https://jsonplaceholder.typicode.com/users/6,66,0,0
+1796076265468,130,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-2,,true,,2673,421,10,10,null,130,4038,0
+1796076270507,63,GET /posts/{id}/comments (correlacionado),200,OK,Carga base (10 usuarios) 1-6,text,true,,2506,220,10,10,https://jsonplaceholder.typicode.com/posts/69/comments,62,0,0
+1796076267254,129,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-6,,true,,30976,428,10,10,null,122,3190,0
+1796076270554,63,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-5,text,true,,1180,211,10,10,https://jsonplaceholder.typicode.com/posts/54,63,0,0
+1796076270586,66,GET /posts,200,OK,Carga base (10 usuarios) 1-1,text,true,,28464,208,10,10,https://jsonplaceholder.typicode.com/posts,60,0,0
+1796076270834,61,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-4,text,true,,1178,211,10,10,https://jsonplaceholder.typicode.com/posts/68,61,0,0
+1796076271005,78,GET /posts/{id}/comments,200,OK,Carga base (10 usuarios) 1-2,text,true,,2673,220,10,10,https://jsonplaceholder.typicode.com/posts/56/comments,78,0,0
+1796076270990,100,POST /posts,201,Created,Carga base (10 usuarios) 1-8,text,true,,1215,393,10,10,https://jsonplaceholder.typicode.com/posts,100,0,0
+1796076271300,81,GET /posts/{id}/comments (correlacionado),200,OK,Carga base (10 usuarios) 1-7,text,true,,2457,220,10,10,https://jsonplaceholder.typicode.com/posts/97/comments,81,0,0
+1796076266409,147,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-7,,true,,30919,428,10,10,null,140,4825,0
+1796076271410,75,GET /posts/{id}/comments,200,OK,Carga base (10 usuarios) 1-3,text,true,,2536,220,10,10,https://jsonplaceholder.typicode.com/posts/51/comments,75,0,0
+1796076271427,65,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-9,text,true,,1487,210,10,10,https://jsonplaceholder.typicode.com/users/6,65,0,0
+1796076266435,129,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-9,,true,,2738,421,10,10,null,129,4927,0
+1796076271674,68,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-10,text,true,,1211,211,10,10,https://jsonplaceholder.typicode.com/posts/65,68,0,0
+1796076271689,65,GET /posts/{id}/comments (correlacionado),200,OK,Carga base (10 usuarios) 1-1,text,true,,2432,220,10,10,https://jsonplaceholder.typicode.com/posts/70/comments,65,0,0
+1796076269239,131,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-1,,true,,30896,428,10,10,null,125,2386,0
+1796076271767,65,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-6,text,true,,1192,211,10,10,https://jsonplaceholder.typicode.com/posts/62,65,0,0
+1796076271936,60,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-5,text,true,,1485,210,10,10,https://jsonplaceholder.typicode.com/users/6,60,0,0
+1796076267679,123,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-5,,true,,2665,421,10,10,null,123,4195,0
+1796076272201,104,PUT /posts/{id},200,OK,Carga base (10 usuarios) 1-8,text,true,,1098,417,10,10,https://jsonplaceholder.typicode.com/posts/69,104,0,0
+1796076272698,64,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-7,text,true,,1186,211,10,10,https://jsonplaceholder.typicode.com/posts/71,64,0,0
+1796076273025,64,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-10,text,true,,1449,210,10,10,https://jsonplaceholder.typicode.com/users/7,64,0,0
+1796076269165,132,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-10,,true,,2660,421,10,10,null,132,3793,0
+1796076273449,59,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-4,text,true,,1453,210,10,10,https://jsonplaceholder.typicode.com/users/7,59,0,0
+1796076269366,120,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-4,,true,,2631,421,10,10,null,120,4023,0
+1796076273637,99,POST /posts,201,Created,Carga base (10 usuarios) 1-9,text,true,,1206,390,10,10,https://jsonplaceholder.typicode.com/posts,99,0,0
+1796076273811,66,GET /posts,200,OK,Carga base (10 usuarios) 1-3,text,true,,28458,208,10,10,https://jsonplaceholder.typicode.com/posts,61,0,0
+1796076273950,67,GET /posts/{id}/comments,200,OK,Carga base (10 usuarios) 1-1,text,true,,2572,220,10,10,https://jsonplaceholder.typicode.com/posts/66/comments,67,0,0
+1796076274013,73,GET /posts,200,OK,Carga base (10 usuarios) 1-2,text,true,,28462,208,10,10,https://jsonplaceholder.typicode.com/posts,66,0,0
+1796076274122,63,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-6,text,true,,1445,210,10,10,https://jsonplaceholder.typicode.com/users/7,62,0,0
+1796076270573,128,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-6,,true,,2637,421,10,10,null,127,3486,0
+1796076274292,65,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-5,text,true,,1146,211,10,10,https://jsonplaceholder.typicode.com/posts/76,65,0,0
+1796076274448,70,GET /posts,200,OK,Carga base (10 usuarios) 1-8,text,true,,28468,208,10,10,https://jsonplaceholder.typicode.com/posts,64,0,0
+1796076274496,63,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-7,text,true,,1462,210,10,10,https://jsonplaceholder.typicode.com/users/8,63,0,0
+1796076271382,127,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-7,,true,,2648,421,10,10,null,127,3051,0
+1796076275198,61,GET /posts/{id}/comments,200,OK,Carga base (10 usuarios) 1-4,text,true,,2632,220,10,10,https://jsonplaceholder.typicode.com/posts/81/comments,61,0,0
+1796076275308,67,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-10,text,true,,1215,211,10,10,https://jsonplaceholder.typicode.com/posts/79,66,0,0
+1796076275544,63,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-6,text,true,,1226,211,10,10,https://jsonplaceholder.typicode.com/posts/85,63,0,0
+1796076275607,166,PUT /posts/{id},200,OK,Carga base (10 usuarios) 1-9,text,true,,1093,414,10,10,https://jsonplaceholder.typicode.com/posts/59,166,0,0
+1796076276310,62,GET /posts/{id}/comments (correlacionado),200,OK,Carga base (10 usuarios) 1-2,text,true,,2622,220,10,10,https://jsonplaceholder.typicode.com/posts/79/comments,61,0,0
+1796076271084,135,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-2,,true,,31084,428,10,10,null,127,5154,0
+1796076276309,63,GET /posts/{id}/comments (correlacionado),200,OK,Carga base (10 usuarios) 1-8,text,true,,2554,220,10,10,https://jsonplaceholder.typicode.com/posts/99/comments,63,0,0
+1796076272305,133,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-8,,true,,31022,428,10,10,null,127,3935,0
+1796076276371,62,GET /posts/{id}/comments,200,OK,Carga base (10 usuarios) 1-7,text,true,,2486,220,10,10,https://jsonplaceholder.typicode.com/posts/71/comments,62,0,0
+1796076276714,62,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-5,text,true,,1472,210,10,10,https://jsonplaceholder.typicode.com/users/8,62,0,0
+1796076271996,127,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-5,,true,,2618,421,10,10,null,127,4652,0
+1796076276744,65,GET /posts,200,OK,Carga base (10 usuarios) 1-1,text,true,,28460,208,10,10,https://jsonplaceholder.typicode.com/posts,59,0,0
+1796076276792,63,GET /posts/{id}/comments (correlacionado),200,OK,Carga base (10 usuarios) 1-3,text,true,,2473,220,10,10,https://jsonplaceholder.typicode.com/posts/32/comments,63,0,0
+1796076271484,129,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-3,,true,,30931,428,10,10,null,124,5241,0
+1796076277288,65,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-6,text,true,,1472,210,10,10,https://jsonplaceholder.typicode.com/users/9,65,0,0
+1796076274186,128,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-6,,true,,2698,421,10,10,null,128,3039,0
+1796076277912,70,GET /posts,200,OK,Carga base (10 usuarios) 1-4,text,true,,28462,208,10,10,https://jsonplaceholder.typicode.com/posts,64,0,0
+1796076278082,64,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-10,text,true,,1464,210,10,10,https://jsonplaceholder.typicode.com/users/8,64,0,0
+1796076273089,131,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-10,,true,,2679,421,10,10,null,130,4926,0
+1796076278255,65,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-9,text,true,,1143,211,10,10,https://jsonplaceholder.typicode.com/posts/88,65,0,0
+1796076278720,68,GET /posts,200,OK,Carga base (10 usuarios) 1-8,text,true,,28472,208,10,10,https://jsonplaceholder.typicode.com/posts,62,0,0
+1796076278736,101,POST /posts,201,Created,Carga base (10 usuarios) 1-2,text,true,,1206,390,10,10,https://jsonplaceholder.typicode.com/posts,101,0,0
+1796076278924,65,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-3,text,true,,1243,211,10,10,https://jsonplaceholder.typicode.com/posts/74,65,0,0
+1796076279221,66,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-7,text,true,,1174,211,10,10,https://jsonplaceholder.typicode.com/posts/91,66,0,0
+1796076279548,65,GET /posts/{id}/comments (correlacionado),200,OK,Carga base (10 usuarios) 1-1,text,true,,2457,220,10,10,https://jsonplaceholder.typicode.com/posts/97/comments,64,0,0
+1796076274017,130,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-1,,true,,30917,428,10,10,null,123,5466,0
+1796076279657,65,GET /posts/{id}/comments,200,OK,Carga base (10 usuarios) 1-5,text,true,,2483,220,10,10,https://jsonplaceholder.typicode.com/posts/76/comments,65,0,0
+1796076279921,61,GET /posts/{id}/comments (correlacionado),200,OK,Carga base (10 usuarios) 1-4,text,true,,2488,220,10,10,https://jsonplaceholder.typicode.com/posts/89/comments,61,0,0
+1796076275259,131,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-4,,true,,30950,428,10,10,null,125,4591,0
+1796076279952,102,POST /posts,201,Created,Carga base (10 usuarios) 1-10,text,true,,1199,379,10,10,https://jsonplaceholder.typicode.com/posts,102,0,0
+1796076280187,61,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-9,text,true,,1462,210,10,10,https://jsonplaceholder.typicode.com/users/9,61,0,0
+1796076275773,126,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-9,,true,,2605,421,10,10,null,126,4348,0
+1796076280218,69,GET /posts,200,OK,Carga base (10 usuarios) 1-6,text,true,,28464,208,10,10,https://jsonplaceholder.typicode.com/posts,64,0,0
+1796076280703,64,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-3,text,true,,1464,210,10,10,https://jsonplaceholder.typicode.com/users/8,64,0,0
+1796076276855,129,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-3,,true,,2707,421,10,10,null,129,3783,0
+1796076280998,61,GET /posts/{id}/comments (correlacionado),200,OK,Carga base (10 usuarios) 1-8,text,true,,2426,219,10,10,https://jsonplaceholder.typicode.com/posts/6/comments,61,0,0
+1796076276373,129,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-8,,true,,30898,427,10,10,null,123,4557,0
+1796076281498,61,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-5,text,true,,1189,211,10,10,https://jsonplaceholder.typicode.com/posts/96,61,0,0
+1796076281499,61,GET /posts/{id}/comments (correlacionado),200,OK,Carga base (10 usuarios) 1-6,text,true,,2667,220,10,10,https://jsonplaceholder.typicode.com/posts/56/comments,61,0,0
+1796076277354,130,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-6,,true,,31131,428,10,10,null,125,4077,0
+1796076281530,73,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-7,text,true,,1455,211,10,10,https://jsonplaceholder.typicode.com/users/10,73,0,0
+1796076276433,139,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-7,,true,,2629,422,10,10,null,139,5030,0
+1796076281545,63,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-1,text,true,,1229,211,10,10,https://jsonplaceholder.typicode.com/posts/82,63,0,0
+1796076281792,68,GET /posts,200,OK,Carga base (10 usuarios) 1-9,text,true,,28462,208,10,10,https://jsonplaceholder.typicode.com/posts,61,0,0
+1796076281715,162,PUT /posts/{id},200,OK,Carga base (10 usuarios) 1-2,text,true,,1091,414,10,10,https://jsonplaceholder.typicode.com/posts/89,162,0,0
+1796076282089,61,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-3,text,true,,1168,211,10,10,https://jsonplaceholder.typicode.com/posts/99,61,0,0
+1796076282260,167,PUT /posts/{id},200,OK,Carga base (10 usuarios) 1-10,text,true,,1084,403,10,10,https://jsonplaceholder.typicode.com/posts/79,167,0,0
+1796076282806,59,GET /posts/{id}/comments,200,OK,Carga base (10 usuarios) 1-4,text,true,,2504,220,10,10,https://jsonplaceholder.typicode.com/posts/86/comments,59,0,0
+1796076283118,65,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-6,text,true,,1209,211,10,10,https://jsonplaceholder.typicode.com/posts/94,65,0,0
+1796076283413,64,GET /posts/{id}/comments (correlacionado),200,OK,Carga base (10 usuarios) 1-9,text,true,,2531,220,10,10,https://jsonplaceholder.typicode.com/posts/11/comments,64,0,0
+1796076280249,132,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-9,,true,,30993,428,10,10,null,125,3096,0
+1796076283552,65,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-5,text,true,,1455,211,10,10,https://jsonplaceholder.typicode.com/users/10,65,0,0
+1796076279722,126,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-5,,true,,2644,422,10,10,null,126,3769,0
+1796076283678,73,GET /posts,200,OK,Carga base (10 usuarios) 1-2,text,true,,28464,208,10,10,https://jsonplaceholder.typicode.com/posts,68,0,0
+1796076283848,60,GET /posts/{id}/comments,200,OK,Carga base (10 usuarios) 1-7,text,true,,2516,220,10,10,https://jsonplaceholder.typicode.com/posts/91/comments,60,0,0
+1796076284004,61,GET /posts/{id}/comments,200,OK,Carga base (10 usuarios) 1-8,text,true,,2458,219,10,10,https://jsonplaceholder.typicode.com/posts/1/comments,61,0,0
+1796076284051,68,GET /posts,200,OK,Carga base (10 usuarios) 1-4,text,true,,28464,208,9,9,https://jsonplaceholder.typicode.com/posts,62,0,0
+1796076284144,61,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-1,text,true,,1472,210,9,9,https://jsonplaceholder.typicode.com/users/9,61,0,0
+1796076279614,124,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-1,,true,,2701,421,9,9,null,124,4467,0
+1796076284160,61,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-10,text,true,,1171,210,8,8,https://jsonplaceholder.typicode.com/posts/5,61,0,0
+1796076282428,61,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-10,,true,,1171,210,8,8,null,61,1733,0
+1796076284223,62,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-3,text,true,,1461,211,7,7,https://jsonplaceholder.typicode.com/users/10,62,0,0
+1796076280768,123,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-3,,true,,2629,422,7,7,null,123,3395,0
+1796076284515,63,GET /users/{id} (correlacionado),200,OK,Carga base (10 usuarios) 1-6,text,true,,1461,211,6,6,https://jsonplaceholder.typicode.com/users/10,63,0,0
+1796076281561,128,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-6,,true,,2670,422,6,6,null,128,2889,0
+1796076284780,60,GET /posts/{id}/comments,200,OK,Carga base (10 usuarios) 1-5,text,true,,2495,220,5,5,https://jsonplaceholder.typicode.com/posts/96/comments,60,0,0
+1796076285091,59,GET /posts/{id}/comments (correlacionado),200,OK,Carga base (10 usuarios) 1-2,text,true,,2477,219,4,4,https://jsonplaceholder.typicode.com/posts/2/comments,59,0,0
+1796076281877,132,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-2,,true,,30941,427,4,4,null,127,3141,0
+1796076285107,98,POST /posts,201,Created,Carga base (10 usuarios) 1-7,text,true,,1198,380,3,3,https://jsonplaceholder.typicode.com/posts,98,0,0
+1796076285185,60,GET /posts/{id},200,OK,Carga base (10 usuarios) 1-9,text,true,,1205,210,2,2,https://jsonplaceholder.typicode.com/posts/8,60,0,0
+1796076283477,60,TX - Leer post y perfil del autor,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-9,,true,,1205,210,2,2,null,60,1709,0
+1796076285577,60,GET /posts/{id}/comments (correlacionado),200,OK,Carga base (10 usuarios) 1-4,text,true,,2610,220,1,1,https://jsonplaceholder.typicode.com/posts/68/comments,60,0,0
+1796076282865,128,TX - Navegar listado y comentarios,200,"Number of samples in transaction : 2, number of failing samples : 0",Carga base (10 usuarios) 1-4,,true,,31074,428,1,1,null,122,2645,0

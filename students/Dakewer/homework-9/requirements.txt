@@ -1,0 +1,6 @@
+flask>=3.0
+gunicorn>=22.0; platform_system != "Windows"
+waitress>=3.0; platform_system == "Windows"
+psutil>=5.9
+pandas>=2.0
+matplotlib>=3.8

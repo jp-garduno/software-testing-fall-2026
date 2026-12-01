@@ -1,0 +1,6 @@
+
+scripts/
+results/smoke/
+results/analysis/
+results/logs/*.status
+monitoring/data/smoke/

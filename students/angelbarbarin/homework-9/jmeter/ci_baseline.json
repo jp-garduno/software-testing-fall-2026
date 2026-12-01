@@ -1,0 +1,18 @@
+{
+  "_comment": "p95 de referencia (ms) para la prueba corta de CI (20 usuarios, sin cola en el pool). Son ~1.5x la latencia máxima esperada de cada consulta. El gate falla si un endpoint supera su baseline en más de 50 %. Actualizar después de una mejora confirmada.",
+  "GET /posts": {
+    "p95_ms": 80
+  },
+  "GET /posts/{id}": {
+    "p95_ms": 40
+  },
+  "GET /posts/{id}/comments": {
+    "p95_ms": 60
+  },
+  "POST /posts": {
+    "p95_ms": 60
+  },
+  "PUT /posts/{id}": {
+    "p95_ms": 60
+  }
+}
