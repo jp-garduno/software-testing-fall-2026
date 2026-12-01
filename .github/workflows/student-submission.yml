@@ -14,6 +14,13 @@ permissions:
 jobs:
   validate-submission:
     name: Validate Student Work
+    # A pull request whose source is this repository's own main branch is not a
+    # submission: every push to main counts as a push to it, so the validator
+    # reran over every student's work and failed on main's commits (PR #113,
+    # opened from main into a team branch).
+    if: >-
+      !(github.event.pull_request.head.repo.full_name == github.repository &&
+        github.event.pull_request.head.ref == github.event.repository.default_branch)
     runs-on: ubuntu-latest
     # Student tests run here; one that hangs should not hold a runner for the
     # default six hours.
