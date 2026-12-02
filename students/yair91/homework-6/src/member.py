@@ -19,9 +19,8 @@ class Member:
         self.name = name
         self.category = category
         self.borrowed_books: list[str] = []
-        if max_borrow_limit is None:
-            max_borrow_limit = borrow_limit_for(category)
-        self.max_borrow_limit = max_borrow_limit
+        category_limit = borrow_limit_for(category)
+        self.max_borrow_limit = category_limit if max_borrow_limit is None else max_borrow_limit
 
     def can_borrow(self) -> bool:
         """Return True while the member is below their borrow limit."""
