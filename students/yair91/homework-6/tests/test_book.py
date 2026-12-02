@@ -90,3 +90,9 @@ def test_book_with_every_copy_on_the_shelf_rejects_a_return():
     # Act / Assert
     with pytest.raises(ValueError):
         book.return_copy()
+
+
+def test_book_with_an_isbn_of_the_wrong_length_is_rejected():
+    # Act / Assert
+    with pytest.raises(ValueError):
+        Book("12345", "Clean Code", "Robert C. Martin")
