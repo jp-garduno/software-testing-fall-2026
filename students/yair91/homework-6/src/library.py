@@ -52,3 +52,8 @@ class Library:
         book = self.find_book(isbn)
         member.return_book(isbn)
         book.return_copy()
+
+    def search_by_title(self, title: str) -> list[Book]:
+        """Return the catalogue books whose title contains title, ignoring case."""
+        needle = title.lower()
+        return [book for book in self.catalog.values() if needle in book.title.lower()]
