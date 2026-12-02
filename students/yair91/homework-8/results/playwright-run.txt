@@ -1,0 +1,28 @@
+$ npx playwright test
+
+Running 22 tests using 4 workers
+
+  ✓   4 [chromium] › tests/todo-crud.spec.js:14:3 › Todo creation › add todo single item appears in list (445ms)
+  ✓   1 [chromium] › tests/todo-crud.spec.js:35:3 › Todo creation › add todo whitespace only text is not added (450ms)
+  ✓   3 [chromium] › tests/todo-crud.spec.js:23:3 › Todo creation › add todo three items appear in insertion order (491ms)
+  ✓   2 [chromium] › tests/todo-crud.spec.js:56:3 › Todo completion › toggle todo active item is marked completed (587ms)
+  ✓   6 [chromium] › tests/todo-crud.spec.js:69:3 › Todo completion › toggle todo completed item returns to active (435ms)
+  ✓   5 [chromium] › tests/todo-crud.spec.js:83:3 › Todo completion › toggle all active list completes every item (439ms)
+  ✓   7 [chromium] › tests/todo-crud.spec.js:105:3 › Todo deletion › delete todo active item is removed from list (439ms)
+  ✓   8 [chromium] › tests/todo-crud.spec.js:116:3 › Todo deletion › delete todo completed item is removed from list (462ms)
+  ✓  11 [chromium] › tests/todo-crud.spec.js:166:3 › Todo editing › edit todo escape pressed leaves the editor open (356ms)
+  ✓  10 [chromium] › tests/todo-crud.spec.js:154:3 › Todo editing › edit todo new text replaces the original (413ms)
+  ✓  12 [chromium] › tests/todo-crud.spec.js:178:3 › Todo editing › edit todo draft not submitted keeps the stored text (369ms)
+  ✓   9 [chromium] › tests/todo-crud.spec.js:128:3 › Todo deletion › clear completed mixed list keeps only active items (614ms)
+  ✓  13 [chromium] › tests/todo-filter.spec.js:34:3 › Todo filtering › filter active mixed list shows only unfinished items (534ms)
+  ✓  14 [chromium] › tests/todo-filter.spec.js:21:3 › Todo filtering › filter all mixed list shows every item (582ms)
+  ✓  16 [chromium] › tests/todo-filter.spec.js:60:3 › Todo filtering › active count one of three completed reports two items left (441ms)
+  ✓  15 [chromium] › tests/todo-filter.spec.js:47:3 › Todo filtering › filter completed mixed list shows only finished items (518ms)
+  ✓  18 [chromium] › tests/todo-filter.spec.js:81:3 › Todo filtering › clear completed list without completed items hides the button (322ms)
+  ✓  19 [chromium] › tests/todo-performance.spec.js:35:3 › Performance measurements › page load first and repeat navigation complete within the ceiling (317ms)
+  ✓  17 [chromium] › tests/todo-filter.spec.js:69:3 › Todo filtering › filter active item completed while filtered disappears from the view (495ms)
+  ✓  20 [chromium] › tests/todo-performance.spec.js:55:3 › Performance measurements › list operations batch of ten items completes within the ceiling (647ms)
+  ✓  22 [chromium] › tests/todo-visual.spec.js:35:3 › Visual regression › three item list matches the committed baseline (466ms)
+  ✓  21 [chromium] › tests/todo-visual.spec.js:11:3 › Visual regression › empty list add and delete round trip renders the same pixels (534ms)
+
+  22 passed (3.3s)

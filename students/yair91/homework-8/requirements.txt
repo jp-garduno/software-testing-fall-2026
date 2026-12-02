@@ -1,0 +1,4 @@
+# The Python side of this homework: the Selenium suite and the behave feature.
+# Kept at the root as well as in selenium/ because the submission validator
+# installs the requirements file it finds next to the tests it runs.
+-r selenium/requirements.txt
