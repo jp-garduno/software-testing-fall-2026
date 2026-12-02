@@ -19,3 +19,7 @@ class Member:
         if not self.can_borrow():
             raise ValueError(f"member {self.member_id} is at their borrow limit")
         self.borrowed_books.append(isbn)
+
+    def return_book(self, isbn: str) -> None:
+        """Drop isbn from the books the member is holding."""
+        self.borrowed_books.remove(isbn)
