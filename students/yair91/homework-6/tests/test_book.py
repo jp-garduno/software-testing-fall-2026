@@ -1,5 +1,7 @@
 """Tests for the Book entity."""
 
+import pytest
+
 from src.book import Book
 
 
@@ -58,3 +60,12 @@ def test_book_borrowed_once_has_one_fewer_available_copy():
 
     # Assert
     assert book.available_copies == 2
+
+
+def test_book_without_available_copies_rejects_borrow():
+    # Arrange
+    book = Book("1234567890", "Clean Code", "Robert C. Martin", copies=0)
+
+    # Act / Assert
+    with pytest.raises(ValueError):
+        book.borrow()
