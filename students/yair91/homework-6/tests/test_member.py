@@ -17,3 +17,11 @@ def test_new_member_starts_with_no_borrowed_books():
 
     # Assert
     assert member.borrowed_books == []
+
+
+def test_member_without_an_explicit_limit_may_hold_three_books():
+    # Arrange / Act
+    member = Member("M-001", "Emmanuel Arias")
+
+    # Assert
+    assert member.max_borrow_limit == 3
