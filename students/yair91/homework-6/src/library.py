@@ -45,3 +45,10 @@ class Library:
             raise ValueError(f"member {member_id} is at their borrow limit")
         book.borrow()
         member.add_borrowed_book(isbn)
+
+    def return_book(self, member_id: str, isbn: str) -> None:
+        """Take one copy of isbn back from the member."""
+        member = self.find_member(member_id)
+        book = self.find_book(isbn)
+        member.return_book(isbn)
+        book.return_copy()
