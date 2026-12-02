@@ -84,10 +84,12 @@ class Library:
         """Take one copy of isbn back from the member and return the fee charged."""
         member = self.find_member(member_id)
         book = self.find_book(isbn)
-        charged = self.late_fee_for_loan(member_id, isbn, on_date)
+        returned_on = self._loan_day(on_date)
+        charged = self.late_fee_for_loan(member_id, isbn, returned_on)
         member.return_book(isbn)
         book.return_copy()
         del self.loans[(member_id, isbn)]
+        self.history.record_return(member_id, isbn, returned_on, charged)
         return charged
 
     def member_history(self, member_id: str) -> list[dict]:
