@@ -25,3 +25,14 @@ def test_member_without_an_explicit_limit_may_hold_three_books():
 
     # Assert
     assert member.max_borrow_limit == 3
+
+
+def test_member_holding_no_books_can_borrow():
+    # Arrange
+    member = Member("M-001", "Emmanuel Arias")
+
+    # Act
+    allowed = member.can_borrow()
+
+    # Assert
+    assert allowed is True
