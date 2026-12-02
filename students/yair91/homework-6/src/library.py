@@ -31,8 +31,14 @@ class Library:
             raise ValueError(f"unknown member {member_id}")
         return self.members[member_id]
 
+    def find_book(self, isbn: str) -> Book:
+        """Return the catalogue book with this isbn."""
+        if isbn not in self.catalog:
+            raise ValueError(f"unknown book {isbn}")
+        return self.catalog[isbn]
+
     def borrow_book(self, member_id: str, isbn: str) -> None:
         """Lend one copy of isbn to the member."""
         member = self.find_member(member_id)
-        self.catalog[isbn].borrow()
+        self.find_book(isbn).borrow()
         member.add_borrowed_book(isbn)
