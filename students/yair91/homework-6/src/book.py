@@ -14,3 +14,7 @@ class Book:
     def is_available(self) -> bool:
         """Return True while at least one copy is on the shelf."""
         return self.available_copies > 0
+
+    def borrow(self) -> None:
+        """Take one copy off the shelf."""
+        self.available_copies -= 1
