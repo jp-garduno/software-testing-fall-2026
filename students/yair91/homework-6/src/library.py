@@ -1,6 +1,7 @@
 """Library catalogue and lending operations."""
 
 from src.book import Book
+from src.member import Member
 
 
 class Library:
@@ -8,6 +9,7 @@ class Library:
 
     def __init__(self) -> None:
         self.catalog: dict[str, Book] = {}
+        self.members: dict[str, Member] = {}
 
     def add_book(self, book: Book) -> None:
         """Add a book to the catalogue."""
@@ -18,3 +20,11 @@ class Library:
     def get_available_books(self) -> list[Book]:
         """Return the books with at least one copy on the shelf."""
         return [book for book in self.catalog.values() if book.is_available()]
+
+    def register_member(self, member: Member) -> None:
+        """Register a member so they can borrow from the catalogue."""
+        self.members[member.member_id] = member
+
+    def find_member(self, member_id: str) -> Member:
+        """Return the registered member with this id."""
+        return self.members[member_id]
