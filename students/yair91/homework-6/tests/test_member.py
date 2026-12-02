@@ -18,7 +18,7 @@ def test_new_member_starts_with_no_borrowed_books():
     member = Member("M-001", "Emmanuel Arias")
 
     # Assert
-    assert member.borrowed_books == []
+    assert not member.borrowed_books
 
 
 def test_member_without_an_explicit_limit_may_hold_three_books():
@@ -83,7 +83,7 @@ def test_member_returning_a_held_book_drops_its_isbn():
     member.return_book("1234567890")
 
     # Assert
-    assert member.borrowed_books == []
+    assert not member.borrowed_books
 
 
 def test_member_returning_a_book_they_never_borrowed_is_rejected():
