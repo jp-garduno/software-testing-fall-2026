@@ -22,4 +22,6 @@ class Member:
 
     def return_book(self, isbn: str) -> None:
         """Drop isbn from the books the member is holding."""
+        if isbn not in self.borrowed_books:
+            raise ValueError(f"member {self.member_id} is not holding {isbn}")
         self.borrowed_books.remove(isbn)
