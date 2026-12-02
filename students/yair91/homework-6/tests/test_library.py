@@ -106,3 +106,14 @@ def test_library_search_by_title_matches_part_of_the_title_ignoring_case(library
 
     # Assert
     assert [book.isbn for book in found] == ["1234567890"]
+
+
+def test_library_search_by_author_matches_part_of_the_name_ignoring_case(library):
+    # Arrange
+    library.add_book(Book("1234567891", "Refactoring", "Martin Fowler"))
+
+    # Act
+    found = library.search_by_author("fowler")
+
+    # Assert
+    assert [book.isbn for book in found] == ["1234567891"]
