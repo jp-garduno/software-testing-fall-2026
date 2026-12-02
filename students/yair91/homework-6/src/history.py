@@ -17,7 +17,7 @@ class BorrowingHistory:
 
     def for_member(self, member_id: str) -> list[dict]:
         """Return the history entries that belong to one member."""
-        return self.entries
+        return [entry for entry in self.entries if entry["member_id"] == member_id]
 
     def record_return(self, member_id: str, isbn: str, on_date: date, fee: float) -> None:
         """Add a return, and the fee it was charged, to the history."""
