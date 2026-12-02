@@ -2,6 +2,7 @@
 
 from collections import Counter
 from datetime import date
+from typing import Optional
 
 
 class BorrowingHistory:
@@ -26,7 +27,9 @@ class BorrowingHistory:
             {"event": "return", "member_id": member_id, "isbn": isbn, "on_date": on_date, "fee": fee}
         )
 
-    def most_borrowed_isbn(self) -> str:
-        """Return the isbn that was borrowed more often than any other."""
+    def most_borrowed_isbn(self) -> Optional[str]:
+        """Return the isbn borrowed more often than any other, or None when nothing was lent."""
         borrows = Counter(entry["isbn"] for entry in self.entries if entry["event"] == "borrow")
+        if not borrows:
+            return None
         return borrows.most_common(1)[0][0]
