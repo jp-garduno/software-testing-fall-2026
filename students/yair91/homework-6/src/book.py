@@ -5,6 +5,8 @@ class Book:
     """A catalogue title and the copies the library holds of it."""
 
     def __init__(self, isbn: str, title: str, author: str, copies: int = 1) -> None:
+        if len(isbn) not in (10, 13):
+            raise ValueError(f"isbn must be 10 or 13 digits, got {isbn!r}")
         self.isbn = isbn
         self.title = title
         self.author = author
