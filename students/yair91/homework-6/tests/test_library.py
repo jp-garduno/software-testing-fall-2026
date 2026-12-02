@@ -53,3 +53,17 @@ def test_library_with_a_registered_member_finds_them_by_id():
 
     # Assert
     assert library.find_member("M-001") is member
+
+
+def test_library_lending_a_book_takes_a_copy_off_the_shelf():
+    # Arrange
+    library = Library()
+    book = Book("1234567890", "Clean Code", "Robert C. Martin", copies=2)
+    library.add_book(book)
+    library.register_member(Member("M-001", "Emmanuel Arias"))
+
+    # Act
+    library.borrow_book("M-001", "1234567890")
+
+    # Assert
+    assert book.available_copies == 1
