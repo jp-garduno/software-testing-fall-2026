@@ -2,6 +2,7 @@
 
 from datetime import date
 
+from src.book import Book
 from src.fees import due_date, late_fee
 
 
@@ -38,3 +39,16 @@ def test_library_reports_the_fee_for_one_loan_that_is_still_out(library):
 
     # Assert
     assert owed == 5.0
+
+
+def test_library_totals_the_fees_across_the_open_loans_of_a_member(library):
+    # Arrange
+    library.add_book(Book("1234567891", "Refactoring", "Martin Fowler", copies=1))
+    library.borrow_book("M-001", "1234567890", on_date=date(2026, 1, 1))
+    library.borrow_book("M-001", "1234567891", on_date=date(2026, 1, 3))
+
+    # Act
+    owed = library.late_fees_for_member("M-001", on_date=date(2026, 1, 20))
+
+    # Assert
+    assert owed == 8.0
