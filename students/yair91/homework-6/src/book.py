@@ -20,3 +20,7 @@ class Book:
         if not self.is_available():
             raise ValueError(f"no copies of {self.isbn} are available")
         self.available_copies -= 1
+
+    def return_copy(self) -> None:
+        """Put one copy back on the shelf."""
+        self.available_copies += 1
