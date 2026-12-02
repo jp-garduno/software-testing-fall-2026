@@ -1,10 +1,12 @@
 """Member entity for the library management system."""
 
+DEFAULT_BORROW_LIMIT = 3
+
 
 class Member:
     """A library member and the books they are holding."""
 
-    def __init__(self, member_id: str, name: str, max_borrow_limit: int = 3) -> None:
+    def __init__(self, member_id: str, name: str, max_borrow_limit: int = DEFAULT_BORROW_LIMIT) -> None:
         self.member_id = member_id
         self.name = name
         self.borrowed_books: list[str] = []
