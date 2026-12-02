@@ -1,0 +1,68 @@
+Mutation checks on the TaskFlow suite
+=====================================
+
+Coverage says a line ran. It does not say a test would notice if the line were
+wrong. To check that, seven single-edit mutants were introduced in src/, the
+full suite was run against each one, and the file was restored afterwards
+(`git status` clean between runs).
+
+Baseline: 155 passed in 0.16s, 100% statement and 100% branch coverage.
+
+M1  src/task.py, Task.is_overdue
+    return current_time() > self.due_date   ->   >=
+    KILLED. 1 failed, 154 passed.
+      test_task_unit.py::TestOverdueDetection::test_is_not_overdue_exactly_at_the_due_date
+
+M2  src/task.py, Task.can_transition
+    removed the two lines that make ARCHIVED terminal
+        if self.status is TaskStatus.ARCHIVED:
+            return False
+    KILLED. 2 failed, 153 passed.
+      test_task_unit.py::TestStatusTransitions::
+        test_archived_cannot_transition_to_any_state[TaskStatus.ARCHIVED]
+      test_task_service_integration.py::TestTaskRemovalWithDoubles::
+        test_delete_task_twice_raises_because_archived_is_terminal
+
+M3  src/task_service.py, TaskService.create_task
+    moved the notification above the repository write
+    KILLED. 3 failed, 152 passed.
+      test_task_service_integration.py::TestTaskServiceWithDoubles::
+        test_create_task_saves_before_notifying
+      test_mocking.py::TestMocksVerifyInteractions::
+        test_create_urgent_task_calls_its_collaborators_in_order
+      test_mocking.py::TestInjectedFailures::
+        test_repository_failure_on_save_stops_the_use_case
+
+M4  src/notification_service.py, NotificationService._deliver
+    if attempt < self.max_attempts   ->   <=        (one sleep too many)
+    KILLED. 2 failed, 153 passed.
+      test_coverage_edge_cases.py::TestNotificationRetries::
+        test_send_email_raises_after_exhausting_every_attempt
+      test_coverage_edge_cases.py::TestNotificationRetries::
+        test_send_email_keeps_the_last_transport_failure_as_the_cause
+
+M5  src/task_service.py, TaskService._apply_title
+    removed the duplicate-title check on rename
+    KILLED. 1 failed, 154 passed.
+      test_task_service_integration.py::TestTaskRemovalWithDoubles::
+        test_update_task_with_a_title_another_task_owns_raises
+
+M6  src/task_service.py, TaskService.search_tasks
+    if after is not None and task.due_date < after   ->   <=
+    SURVIVED on the first run: 155 passed with the mutant in place.
+    The suite had no task due at exactly the lower bound of the window, so the
+    inclusive/exclusive edge was never observed even at 100% branch coverage.
+    Fixed by adding
+      test_coverage_edge_cases.py::TestSearchDateFilters::
+        test_search_includes_a_task_due_exactly_at_the_lower_bound
+    Re-run after the fix: KILLED, 1 failed, 154 passed.
+
+M7  src/task_service.py, TaskService.search_tasks
+    if before is not None and task.due_date > before   ->   >=
+    KILLED. 2 failed, 153 passed.
+      test_coverage_edge_cases.py::TestSearchDateFilters::
+        test_search_includes_a_task_due_exactly_at_the_upper_bound
+      test_mocking.py::TestFakeRepositoryRunsWholeWorkflows::
+        test_search_and_sort_work_against_the_fake
+
+Result: 7 of 7 mutants killed, one of them only after the suite was extended.
