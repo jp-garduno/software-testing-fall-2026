@@ -7,6 +7,8 @@ class Book:
     def __init__(self, isbn: str, title: str, author: str, copies: int = 1) -> None:
         if len(isbn) not in (10, 13) or not isbn.isdigit():
             raise ValueError(f"isbn must be 10 or 13 digits, got {isbn!r}")
+        if not title.strip():
+            raise ValueError("title is required")
         self.isbn = isbn
         self.title = title
         self.author = author
