@@ -8,17 +8,17 @@ because a test failed without it, and the commit history is the record of that.
 ## Results
 
 ```
-50 passed in 0.03s
-Coverage of src/   100 % statements (166/166) and 100 % branches (28/28)
+51 passed in 0.03s
+Coverage of src/   100 % statements (165/165) and 100 % branches (26/26)
 Pylint             10.00/10
-Commits            109 (49 red, 50 green, 9 refactor, 1 skeleton)
+Commits            115 (50 red, 51 green, 9 refactor, 4 docs, 1 skeleton)
 ```
 
 | Part | Deliverable | Where |
 | --- | --- | --- |
 | 1 · Core implementation | `Book`, `Member`, `Library` | `src/book.py`, `src/member.py`, `src/library.py` · 33 tests |
 | 2 · TDD documentation | 6 Red-Green-Refactor cycles | [`docs/tdd-process.md`](docs/tdd-process.md) |
-| 3 · Advanced features | late fees, member categories, borrowing history | `src/fees.py`, `src/categories.py`, `src/history.py` · 17 tests |
+| 3 · Advanced features | late fees, member categories, borrowing history | `src/fees.py`, `src/categories.py`, `src/history.py` · 18 tests |
 | 4 · Coverage and quality | statement and branch report | [`coverage/index.html`](coverage/index.html), [`coverage/coverage.txt`](coverage/coverage.txt) |
 | 5 · Reflection | 654 words | [`docs/reflection.md`](docs/reflection.md) |
 
@@ -138,7 +138,7 @@ answers which title has gone out most often, or `None` before anything is lent.
 | `tests/test_member.py` | 9 | held books, the borrow limit, returns |
 | `tests/test_library.py` | 12 | catalogue, registration, lending, returns, search |
 | `tests/test_late_fees.py` | 7 | due dates, overdue days, fees per loan and per member |
-| `tests/test_member_categories.py` | 5 | limits and fee rates per category |
+| `tests/test_member_categories.py` | 6 | limits and fee rates per category |
 | `tests/test_history.py` | 5 | borrow and return records, per-member reports, statistics |
 
 `tests/conftest.py` holds the `clean_code`, `member` and `library` fixtures that
@@ -147,7 +147,7 @@ the suite passes in any order.
 
 ## Notes
 
-- The suite needs no network, no database and no clock. 0.03 seconds for 50
+- The suite needs no network, no database and no clock. 0.03 seconds for 51
   tests is why the refactor phases were cheap.
 - Nothing is skipped and nothing is commented out.
 - `docs/tdd-process.md` also records the two places where the discipline bent:

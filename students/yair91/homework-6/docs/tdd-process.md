@@ -15,8 +15,8 @@ goes inside the subject instead of replacing it:
 | GREEN | `feat(homework-6): green - <the smallest code that answers it>` |
 | REFACTOR | `refactor(homework-6): refactor - <what was cleaned up>` |
 
-109 commits in all: 49 red, 50 green, 9 refactor and the one chore that created
-the project skeleton.
+115 commits in all: 50 red, 51 green, 9 refactor, 4 that add these documents and
+the coverage report, and the one chore that created the project skeleton.
 
 ---
 
