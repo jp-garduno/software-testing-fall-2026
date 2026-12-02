@@ -1,0 +1,92 @@
+{
+  "table": "| Phase | Window (s) | Users (max active) | Throughput (req/s) | Avg (ms) | p95 (ms) | p99 (ms) | Max (ms) | Errors |\n| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |\n| Before the spike | 15-58 | 50 | 25 | 3.0 | 4 | 5 | 8 | 0.00% |\n| First 2 s after the release | 63-65 | 1550 | 4775 | 51.9 | 249 | 461 | 472 | 15.79% |\n| Sustained spike (from +10 s) | 73-95 | 1550 | 5614 | 3.9 | 6 | 8 | 28 | 0.00% |\n| After the spike (from +10 s) | 105-239 | 50 | 25 | 3.5 | 5 | 6 | 33 | 0.00% |",
+  "per_second_table": "| Second | Samples | Errors | p95 (ms) | Max (ms) | Active users |\n| ---: | ---: | ---: | ---: | ---: | ---: |\n| 60 | 26 | 0 | 4 | 4 | 768 |\n| 61 | 25 | 0 | 5 | 5 | 1040 |\n| 62 | 28 | 0 | 5 | 6 | 1438 |\n| 63 **(release)** | 2518 | 1383 | 347 | 472 | 1550 |\n| 64 | 5314 | 125 | 22 | 342 | 1550 |\n| 65 | 4959 | 0 | 238 | 272 | 1550 |\n| 66 | 5656 | 0 | 52 | 79 | 1550 |\n| 67 | 5581 | 0 | 58 | 87 | 1550 |\n| 68 | 5482 | 0 | 105 | 149 | 1550 |\n| 69 | 5855 | 0 | 8 | 19 | 1550 |\n| 70 | 5903 | 0 | 7 | 29 | 1550 |\n| 71 | 5969 | 0 | 6 | 8 | 1550 |\n| 72 | 5884 | 0 | 6 | 18 | 1550 |\n| 73 | 5895 | 0 | 6 | 9 | 1550 |\n| 74 | 5850 | 0 | 6 | 18 | 1550 |\n| 75 | 5886 | 0 | 5 | 8 | 1550 |",
+  "stats": {
+    "baseline": {
+      "samples": 1087,
+      "avg": 3.0432382704691814,
+      "median": 3,
+      "p90": 4,
+      "p95": 4,
+      "p99": 5,
+      "max": 8,
+      "throughput": 25.27906976744186,
+      "error_pct": 0.0
+    },
+    "onset": {
+      "samples": 9550,
+      "avg": 51.93821989528796,
+      "median": 5,
+      "p90": 212,
+      "p95": 249,
+      "p99": 461,
+      "max": 472,
+      "throughput": 4775.0,
+      "error_pct": 15.790575916230367
+    },
+    "sustained": {
+      "samples": 120977,
+      "avg": 3.8804235515841854,
+      "median": 4,
+      "p90": 6,
+      "p95": 6,
+      "p99": 8,
+      "max": 28,
+      "throughput": 5614.042414961251,
+      "error_pct": 0.0
+    },
+    "after": {
+      "samples": 3324,
+      "avg": 3.5087244283995185,
+      "median": 3,
+      "p90": 5,
+      "p95": 5,
+      "p99": 6,
+      "max": 33,
+      "throughput": 24.839336422059485,
+      "error_pct": 0.0
+    }
+  },
+  "release_s": 63.451,
+  "recovery_threshold_ms": 20,
+  "recovery_after_release_s": 5.5489999999999995,
+  "recovery_after_spike_end_s": 0,
+  "errors_total": 1508,
+  "errors_first_s": 63.59,
+  "errors_last_s": 64.038,
+  "errors": {
+    "connection error / timeout (java.net.SocketException)": 1508
+  },
+  "overall": {
+    "samples": 181787,
+    "avg": 7.685461556656967,
+    "median": 4,
+    "p90": 7,
+    "p95": 14,
+    "p99": 141,
+    "max": 472,
+    "throughput": 761.1883426848673,
+    "error_pct": 0.8295422664987046
+  },
+  "monitor_base": {
+    "server_cpu_med": 1.5,
+    "server_cpu_max": 4.5,
+    "server_rss_max": 95.7,
+    "jmeter_cpu_med": 22.5,
+    "machine_idle_med": 83.84
+  },
+  "monitor_spike": {
+    "server_cpu_med": 66.8,
+    "server_cpu_max": 69.0,
+    "server_rss_max": 157.2,
+    "jmeter_cpu_med": 89.75,
+    "machine_idle_med": 69.12
+  },
+  "monitor_after": {
+    "server_cpu_med": 2.2,
+    "server_cpu_max": 5.2,
+    "server_rss_max": 95.0,
+    "jmeter_cpu_med": 2.2,
+    "machine_idle_med": 89.98
+  }
+}
