@@ -47,3 +47,16 @@ def test_member_given_a_borrowed_book_records_its_isbn():
 
     # Assert
     assert member.borrowed_books == ["1234567890"]
+
+
+def test_member_at_their_limit_cannot_borrow():
+    # Arrange
+    member = Member("M-001", "Emmanuel Arias", max_borrow_limit=2)
+    member.add_borrowed_book("1234567890")
+    member.add_borrowed_book("1234567891")
+
+    # Act
+    allowed = member.can_borrow()
+
+    # Assert
+    assert allowed is False
