@@ -27,3 +27,14 @@ def test_a_loan_three_days_past_the_due_date_owes_three_dollars():
 
     # Assert
     assert owed == 3.0
+
+
+def test_library_reports_the_fee_for_one_loan_that_is_still_out(library):
+    # Arrange
+    library.borrow_book("M-001", "1234567890", on_date=date(2026, 1, 1))
+
+    # Act
+    owed = library.late_fee_for_loan("M-001", "1234567890", on_date=date(2026, 1, 20))
+
+    # Assert
+    assert owed == 5.0
