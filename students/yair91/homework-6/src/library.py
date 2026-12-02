@@ -57,3 +57,8 @@ class Library:
         """Return the catalogue books whose title contains title, ignoring case."""
         needle = title.lower()
         return [book for book in self.catalog.values() if needle in book.title.lower()]
+
+    def search_by_author(self, author: str) -> list[Book]:
+        """Return the catalogue books whose author contains author, ignoring case."""
+        needle = author.lower()
+        return [book for book in self.catalog.values() if needle in book.author.lower()]
