@@ -51,3 +51,9 @@ def test_a_public_overdue_day_costs_a_dollar_and_a_half(library):
 
     # Assert
     assert owed == 6.0
+
+
+def test_an_unknown_category_is_rejected_even_with_an_explicit_limit():
+    # Act / Assert
+    with pytest.raises(ValueError, match="unknown category"):
+        Member("M-005", "Dario Luna", max_borrow_limit=2, category="founder")
