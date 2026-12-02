@@ -9,3 +9,11 @@ def test_member_with_id_and_name_stores_them():
 
     # Assert
     assert (member.member_id, member.name) == ("M-001", "Emmanuel Arias")
+
+
+def test_new_member_starts_with_no_borrowed_books():
+    # Arrange / Act
+    member = Member("M-001", "Emmanuel Arias")
+
+    # Assert
+    assert member.borrowed_books == []
