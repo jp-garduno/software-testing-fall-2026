@@ -47,3 +47,14 @@ def test_book_without_copies_on_the_shelf_is_not_available():
 
     # Assert
     assert available is False
+
+
+def test_book_borrowed_once_has_one_fewer_available_copy():
+    # Arrange
+    book = Book("1234567890", "Clean Code", "Robert C. Martin", copies=3)
+
+    # Act
+    book.borrow()
+
+    # Assert
+    assert book.available_copies == 2
