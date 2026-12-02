@@ -25,3 +25,14 @@ def test_book_with_copies_starts_with_all_copies_available():
 
     # Assert
     assert book.available_copies == 5
+
+
+def test_book_with_copies_on_the_shelf_is_available():
+    # Arrange
+    book = Book("1234567890", "Clean Code", "Robert C. Martin", copies=1)
+
+    # Act
+    available = book.is_available()
+
+    # Assert
+    assert available is True
