@@ -72,3 +72,15 @@ def test_member_at_their_limit_rejects_another_borrowed_book():
     # Act / Assert
     with pytest.raises(ValueError):
         member.add_borrowed_book("1234567891")
+
+
+def test_member_returning_a_held_book_drops_its_isbn():
+    # Arrange
+    member = Member("M-001", "Emmanuel Arias")
+    member.add_borrowed_book("1234567890")
+
+    # Act
+    member.return_book("1234567890")
+
+    # Assert
+    assert member.borrowed_books == []
