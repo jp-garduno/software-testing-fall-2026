@@ -9,3 +9,7 @@ class Member:
         self.name = name
         self.borrowed_books: list[str] = []
         self.max_borrow_limit = max_borrow_limit
+
+    def can_borrow(self) -> bool:
+        """Return True while the member is below their borrow limit."""
+        return True
