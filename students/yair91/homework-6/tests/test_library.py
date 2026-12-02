@@ -95,3 +95,14 @@ def test_library_returning_a_book_puts_the_copy_back(library, clean_code):
 
     # Assert
     assert clean_code.available_copies == 2
+
+
+def test_library_search_by_title_matches_part_of_the_title_ignoring_case(library):
+    # Arrange
+    library.add_book(Book("1234567891", "Refactoring", "Martin Fowler"))
+
+    # Act
+    found = library.search_by_title("clean")
+
+    # Assert
+    assert [book.isbn for book in found] == ["1234567890"]
