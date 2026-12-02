@@ -53,12 +53,15 @@ class Library:
         member.return_book(isbn)
         book.return_copy()
 
+    def _search(self, term: str, field: str) -> list[Book]:
+        """Return the catalogue books whose field contains term, ignoring case."""
+        needle = term.lower()
+        return [book for book in self.catalog.values() if needle in getattr(book, field).lower()]
+
     def search_by_title(self, title: str) -> list[Book]:
         """Return the catalogue books whose title contains title, ignoring case."""
-        needle = title.lower()
-        return [book for book in self.catalog.values() if needle in book.title.lower()]
+        return self._search(title, "title")
 
     def search_by_author(self, author: str) -> list[Book]:
         """Return the catalogue books whose author contains author, ignoring case."""
-        needle = author.lower()
-        return [book for book in self.catalog.values() if needle in book.author.lower()]
+        return self._search(author, "author")
