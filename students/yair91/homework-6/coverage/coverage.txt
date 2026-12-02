@@ -1,0 +1,31 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.14.5, pytest-9.2.0, pluggy-1.7.0
+rootdir: students/yair91/homework-6
+configfile: pytest.ini
+testpaths: tests
+plugins: cov-7.1.0, platformdirs-4.14.9
+collected 51 items
+
+tests/test_book.py ............                                          [ 23%]
+tests/test_history.py .....                                              [ 33%]
+tests/test_late_fees.py .......                                          [ 47%]
+tests/test_library.py ............                                       [ 70%]
+tests/test_member.py .........                                           [ 88%]
+tests/test_member_categories.py ......                                   [100%]
+
+================================ tests coverage ================================
+_______________ coverage: platform darwin, python 3.14.5-final-0 _______________
+
+Name                Stmts   Miss Branch BrPart  Cover   Missing
+---------------------------------------------------------------
+src/__init__.py         0      0      0      0   100%
+src/book.py            29      0      8      0   100%
+src/categories.py      12      0      2      0   100%
+src/fees.py             9      0      0      0   100%
+src/history.py         21      0      2      0   100%
+src/library.py         74      0     10      0   100%
+src/member.py          20      0      4      0   100%
+---------------------------------------------------------------
+TOTAL                 165      0     26      0   100%
+Coverage HTML written to dir coverage
+============================== 51 passed in 0.10s ==============================
