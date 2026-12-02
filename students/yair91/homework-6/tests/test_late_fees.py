@@ -2,6 +2,8 @@
 
 from datetime import date
 
+import pytest
+
 from src.book import Book
 from src.fees import due_date, late_fee
 
@@ -63,3 +65,9 @@ def test_library_returning_a_late_book_charges_the_days_it_was_overdue(library):
 
     # Assert
     assert charged == 3.0
+
+
+def test_library_cannot_price_a_loan_the_member_does_not_hold(library):
+    # Act / Assert
+    with pytest.raises(ValueError, match="no open loan"):
+        library.late_fee_for_loan("M-001", "1234567890", on_date=date(2026, 1, 20))
