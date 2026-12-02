@@ -96,3 +96,9 @@ def test_book_with_an_isbn_of_the_wrong_length_is_rejected():
     # Act / Assert
     with pytest.raises(ValueError):
         Book("12345", "Clean Code", "Robert C. Martin")
+
+
+def test_book_with_letters_in_the_isbn_is_rejected():
+    # Act / Assert
+    with pytest.raises(ValueError):
+        Book("12345abcde", "Clean Code", "Robert C. Martin")
