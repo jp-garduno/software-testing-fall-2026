@@ -68,13 +68,15 @@ class Library:
         )
         return round(owed, 2)
 
-    def return_book(self, member_id: str, isbn: str) -> None:
-        """Take one copy of isbn back from the member."""
+    def return_book(self, member_id: str, isbn: str, on_date: Optional[date] = None) -> float:
+        """Take one copy of isbn back from the member and return the fee charged."""
         member = self.find_member(member_id)
         book = self.find_book(isbn)
+        charged = self.late_fee_for_loan(member_id, isbn, on_date)
         member.return_book(isbn)
         book.return_copy()
         del self.loans[(member_id, isbn)]
+        return charged
 
     def _search(self, term: str, field: str) -> list[Book]:
         """Return the catalogue books whose field contains term, ignoring case."""
