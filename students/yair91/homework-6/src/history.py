@@ -14,7 +14,7 @@ class BorrowingHistory:
     def __init__(self) -> None:
         self.entries: list[dict] = []
 
-    def _record(self, event: str, member_id: str, isbn: str, on_date: date, fee: float) -> None:
+    def _record(self, event: str, member_id: str, isbn: str, on_date: date, *, fee: float) -> None:
         """Append one entry to the history."""
         self.entries.append(
             {"event": event, "member_id": member_id, "isbn": isbn, "on_date": on_date, "fee": fee}
@@ -22,11 +22,11 @@ class BorrowingHistory:
 
     def record_borrow(self, member_id: str, isbn: str, on_date: date) -> None:
         """Add a borrow to the history."""
-        self._record(BORROW, member_id, isbn, on_date, 0.0)
+        self._record(BORROW, member_id, isbn, on_date, fee=0.0)
 
     def record_return(self, member_id: str, isbn: str, on_date: date, fee: float) -> None:
         """Add a return, and the fee it was charged, to the history."""
-        self._record(RETURN, member_id, isbn, on_date, fee)
+        self._record(RETURN, member_id, isbn, on_date, fee=fee)
 
     def for_member(self, member_id: str) -> list[dict]:
         """Return the history entries that belong to one member."""
