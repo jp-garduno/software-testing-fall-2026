@@ -16,6 +16,11 @@ class Library:
         self.members: dict[str, Member] = {}
         self.loans: dict[tuple[str, str], date] = {}
 
+    @staticmethod
+    def _loan_day(on_date: Optional[date]) -> date:
+        """Return the day a lending operation happens on, defaulting to today."""
+        return on_date or date.today()
+
     def add_book(self, book: Book) -> None:
         """Add a book to the catalogue."""
         if book.isbn in self.catalog:
@@ -50,13 +55,13 @@ class Library:
             raise ValueError(f"member {member_id} is at their borrow limit")
         book.borrow()
         member.add_borrowed_book(isbn)
-        self.loans[(member_id, isbn)] = on_date or date.today()
+        self.loans[(member_id, isbn)] = self._loan_day(on_date)
 
     def late_fee_for_loan(self, member_id: str, isbn: str, on_date: Optional[date] = None) -> float:
         """Return the fee a member owes for one loan they still hold."""
         if (member_id, isbn) not in self.loans:
             raise ValueError(f"member {member_id} has no open loan of {isbn}")
-        return late_fee(self.loans[(member_id, isbn)], on_date or date.today())
+        return late_fee(self.loans[(member_id, isbn)], self._loan_day(on_date))
 
     def late_fees_for_member(self, member_id: str, on_date: Optional[date] = None) -> float:
         """Return the fees a member owes across every loan they still hold."""
