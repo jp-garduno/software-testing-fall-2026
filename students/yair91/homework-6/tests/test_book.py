@@ -69,3 +69,15 @@ def test_book_without_available_copies_rejects_borrow():
     # Act / Assert
     with pytest.raises(ValueError):
         book.borrow()
+
+
+def test_book_with_a_returned_copy_has_it_available_again():
+    # Arrange
+    book = Book("1234567890", "Clean Code", "Robert C. Martin", copies=3)
+    book.borrow()
+
+    # Act
+    book.return_copy()
+
+    # Assert
+    assert book.available_copies == 3
