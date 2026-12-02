@@ -57,3 +57,11 @@ def test_the_most_borrowed_book_is_the_one_taken_out_most_often(library):
 
     # Assert
     assert favourite.isbn == "1234567890"
+
+
+def test_a_library_without_any_loans_has_no_most_borrowed_book(library):
+    # Act
+    favourite = library.most_borrowed_book()
+
+    # Assert
+    assert favourite is None
