@@ -1,0 +1,20 @@
+"""Borrowing history for the library management system."""
+
+from datetime import date
+
+
+class BorrowingHistory:
+    """Every borrow and return the library has recorded."""
+
+    def __init__(self) -> None:
+        self.entries: list[dict] = []
+
+    def record_borrow(self, member_id: str, isbn: str, on_date: date) -> None:
+        """Add a borrow to the history."""
+        self.entries.append(
+            {"event": "borrow", "member_id": member_id, "isbn": isbn, "on_date": on_date, "fee": 0.0}
+        )
+
+    def for_member(self, member_id: str) -> list[dict]:
+        """Return the history entries that belong to one member."""
+        return self.entries

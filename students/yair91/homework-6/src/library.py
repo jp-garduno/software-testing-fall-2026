@@ -6,6 +6,7 @@ from typing import Optional
 from src.book import Book
 from src.categories import daily_fee_rate_for
 from src.fees import late_fee
+from src.history import BorrowingHistory
 from src.member import Member
 
 
@@ -16,6 +17,7 @@ class Library:
         self.catalog: dict[str, Book] = {}
         self.members: dict[str, Member] = {}
         self.loans: dict[tuple[str, str], date] = {}
+        self.history = BorrowingHistory()
 
     @staticmethod
     def _loan_day(on_date: Optional[date]) -> date:
@@ -56,7 +58,9 @@ class Library:
             raise ValueError(f"member {member_id} is at their borrow limit")
         book.borrow()
         member.add_borrowed_book(isbn)
-        self.loans[(member_id, isbn)] = self._loan_day(on_date)
+        borrowed_on = self._loan_day(on_date)
+        self.loans[(member_id, isbn)] = borrowed_on
+        self.history.record_borrow(member_id, isbn, borrowed_on)
 
     def late_fee_for_loan(self, member_id: str, isbn: str, on_date: Optional[date] = None) -> float:
         """Return the fee a member owes for one loan they still hold."""
@@ -85,6 +89,10 @@ class Library:
         book.return_copy()
         del self.loans[(member_id, isbn)]
         return charged
+
+    def member_history(self, member_id: str) -> list[dict]:
+        """Return everything the history holds about one member."""
+        return self.history.for_member(member_id)
 
     def _search(self, term: str, field: str) -> list[Book]:
         """Return the catalogue books whose field contains term, ignoring case."""
