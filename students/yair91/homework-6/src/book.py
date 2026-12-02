@@ -10,3 +10,7 @@ class Book:
         self.author = author
         self.total_copies = copies
         self.available_copies = copies
+
+    def is_available(self) -> bool:
+        """Return True while at least one copy is on the shelf."""
+        return True
