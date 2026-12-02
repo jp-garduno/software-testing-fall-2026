@@ -1,15 +1,26 @@
 """Member entity for the library management system."""
 
-DEFAULT_BORROW_LIMIT = 3
+from typing import Optional
+
+from src.categories import STUDENT, borrow_limit_for
 
 
 class Member:
     """A library member and the books they are holding."""
 
-    def __init__(self, member_id: str, name: str, max_borrow_limit: int = DEFAULT_BORROW_LIMIT) -> None:
+    def __init__(
+        self,
+        member_id: str,
+        name: str,
+        max_borrow_limit: Optional[int] = None,
+        category: str = STUDENT,
+    ) -> None:
         self.member_id = member_id
         self.name = name
+        self.category = category
         self.borrowed_books: list[str] = []
+        if max_borrow_limit is None:
+            max_borrow_limit = borrow_limit_for(category)
         self.max_borrow_limit = max_borrow_limit
 
     def can_borrow(self) -> bool:
