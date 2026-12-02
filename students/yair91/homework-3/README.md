@@ -142,9 +142,10 @@ print(low_stock_report(inventory))
 - **Security linting** — bandit, configured in `bandit.yaml` and wired into
   the pre-commit hooks. Reports 0 issues.
 - **Team style guide** — [`STYLE_GUIDE.md`](STYLE_GUIDE.md).
-- **CI for static analysis** — [`ci/static-analysis.yml`](ci/static-analysis.yml).
-  It is under `ci/` rather than `.github/workflows/` because GitHub only reads
-  workflows from the repository root, and this project lives in a
-  subdirectory; placing it there would run against the entire course repo. In
-  a standalone repository the file goes to
-  `.github/workflows/static-analysis.yml` unchanged.
+- **CI for static analysis** — two copies of the same job, on purpose.
+  [`ci/static-analysis.yml`](ci/static-analysis.yml) is the one this project
+  would ship with as a standalone repository, at its natural path. GitHub only
+  reads workflows from the repository root, so the copy that actually runs
+  lives at `.github/workflows/homework-3-yair91.yml`, with a `paths` filter so
+  it stays off every other pull request in the course repo and a
+  `working-directory` pointing back here.

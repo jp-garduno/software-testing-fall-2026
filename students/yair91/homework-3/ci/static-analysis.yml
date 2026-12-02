@@ -1,10 +1,9 @@
 # Static analysis in CI (bonus).
 #
-# In a standalone repository this file lives at
-# .github/workflows/static-analysis.yml. It is kept under ci/ here because
-# this project sits in a subdirectory of the course repository, where GitHub
-# only reads workflows from the repository root; putting it there would run
-# against the whole course repo, not this project.
+# This is the copy the project would ship with as a standalone repository,
+# at the path it belongs in. GitHub only reads workflows from the repository
+# root, so the copy that actually runs in the course repo is
+# .github/workflows/homework-3-yair91.yml, scoped with a paths filter.
 #
 # It runs the same three tools as the pre-commit hooks, over every file rather
 # than only the staged ones, because pre-commit can be skipped with
