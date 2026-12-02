@@ -58,6 +58,16 @@ class Library:
             raise ValueError(f"member {member_id} has no open loan of {isbn}")
         return late_fee(self.loans[(member_id, isbn)], on_date or date.today())
 
+    def late_fees_for_member(self, member_id: str, on_date: Optional[date] = None) -> float:
+        """Return the fees a member owes across every loan they still hold."""
+        self.find_member(member_id)
+        owed = sum(
+            self.late_fee_for_loan(member_id, isbn, on_date)
+            for borrower, isbn in self.loans
+            if borrower == member_id
+        )
+        return round(owed, 2)
+
     def return_book(self, member_id: str, isbn: str) -> None:
         """Take one copy of isbn back from the member."""
         member = self.find_member(member_id)
