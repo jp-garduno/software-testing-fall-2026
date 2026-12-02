@@ -17,4 +17,6 @@ class Book:
 
     def borrow(self) -> None:
         """Take one copy off the shelf."""
+        if not self.is_available():
+            raise ValueError(f"no copies of {self.isbn} are available")
         self.available_copies -= 1
