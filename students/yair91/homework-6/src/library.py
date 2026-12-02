@@ -7,12 +7,14 @@ class Library:
     """The catalogue, the members and the lending rules between them."""
 
     def __init__(self) -> None:
-        self.books: list[Book] = []
+        self.catalog: dict[str, Book] = {}
 
     def add_book(self, book: Book) -> None:
         """Add a book to the catalogue."""
-        self.books.append(book)
+        if book.isbn in self.catalog:
+            raise ValueError(f"isbn {book.isbn} is already in the catalogue")
+        self.catalog[book.isbn] = book
 
     def get_available_books(self) -> list[Book]:
         """Return the books with at least one copy on the shelf."""
-        return self.books
+        return list(self.catalog.values())
