@@ -1,0 +1,7 @@
+label,samples,mean_ms,min_ms,p50_ms,p90_ms,p95_ms,p99_ms,max_ms,throughput_rps,http_error_pct,jmeter_failed_pct
+GET /plans (list),3653,5.2,1,4,7,8,16,91,12.29,0.0,0.0
+GET /plans/{id},2423,4.2,1,3,5,6,15,92,8.23,0.0,0.0
+PATCH /plans/{id},800,6.9,2,6,11,12,14,83,2.74,0.0,0.0
+POST /auth/login,60,85.7,65,90,96,96,97,97,1.02,0.0,0.0
+POST /plans,1208,7.0,2,6,11,12,15,91,4.1,0.0,0.0
+TOTAL,8144,6.0,1,4,8,11,67,97,27.16,0.0,0.0
