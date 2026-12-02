@@ -13,3 +13,7 @@ class Member:
     def can_borrow(self) -> bool:
         """Return True while the member is below their borrow limit."""
         return True
+
+    def add_borrowed_book(self, isbn: str) -> None:
+        """Record that the member took a copy of isbn."""
+        self.borrowed_books.append(isbn)
