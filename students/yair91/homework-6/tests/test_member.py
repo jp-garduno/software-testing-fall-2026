@@ -84,3 +84,12 @@ def test_member_returning_a_held_book_drops_its_isbn():
 
     # Assert
     assert member.borrowed_books == []
+
+
+def test_member_returning_a_book_they_never_borrowed_is_rejected():
+    # Arrange
+    member = Member("M-001", "Emmanuel Arias")
+
+    # Act / Assert
+    with pytest.raises(ValueError, match="is not holding"):
+        member.return_book("1234567890")
