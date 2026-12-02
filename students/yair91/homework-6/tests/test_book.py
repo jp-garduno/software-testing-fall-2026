@@ -102,3 +102,9 @@ def test_book_with_letters_in_the_isbn_is_rejected():
     # Act / Assert
     with pytest.raises(ValueError):
         Book("12345abcde", "Clean Code", "Robert C. Martin")
+
+
+def test_book_with_a_blank_title_is_rejected():
+    # Act / Assert
+    with pytest.raises(ValueError):
+        Book("1234567890", "   ", "Robert C. Martin")
