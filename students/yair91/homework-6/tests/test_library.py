@@ -62,3 +62,9 @@ def test_library_lending_to_an_unknown_member_is_rejected(library):
     # Act / Assert
     with pytest.raises(ValueError, match="unknown member"):
         library.borrow_book("M-999", "1234567890")
+
+
+def test_library_lending_an_isbn_outside_the_catalogue_is_rejected(library):
+    # Act / Assert
+    with pytest.raises(ValueError, match="unknown book"):
+        library.borrow_book("M-001", "9999999999")
