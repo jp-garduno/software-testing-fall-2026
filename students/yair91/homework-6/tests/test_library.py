@@ -4,6 +4,7 @@ import pytest
 
 from src.book import Book
 from src.library import Library
+from src.member import Member
 
 
 def test_library_with_one_added_book_lists_it_as_available():
@@ -40,3 +41,15 @@ def test_library_does_not_list_a_book_with_every_copy_on_loan():
 
     # Assert
     assert available == []
+
+
+def test_library_with_a_registered_member_finds_them_by_id():
+    # Arrange
+    library = Library()
+    member = Member("M-001", "Emmanuel Arias")
+
+    # Act
+    library.register_member(member)
+
+    # Assert
+    assert library.find_member("M-001") is member
