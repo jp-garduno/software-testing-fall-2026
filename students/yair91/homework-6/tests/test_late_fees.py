@@ -19,3 +19,11 @@ def test_a_loan_inside_the_lending_period_owes_no_fee():
 
     # Assert
     assert owed == 0.0
+
+
+def test_a_loan_three_days_past_the_due_date_owes_three_dollars():
+    # Act
+    owed = late_fee(date(2026, 1, 1), date(2026, 1, 18))
+
+    # Assert
+    assert owed == 3.0
