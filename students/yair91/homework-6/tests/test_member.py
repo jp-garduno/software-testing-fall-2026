@@ -1,5 +1,7 @@
 """Tests for the Member entity."""
 
+import pytest
+
 from src.member import Member
 
 
@@ -60,3 +62,13 @@ def test_member_at_their_limit_cannot_borrow():
 
     # Assert
     assert allowed is False
+
+
+def test_member_at_their_limit_rejects_another_borrowed_book():
+    # Arrange
+    member = Member("M-001", "Emmanuel Arias", max_borrow_limit=1)
+    member.add_borrowed_book("1234567890")
+
+    # Act / Assert
+    with pytest.raises(ValueError):
+        member.add_borrowed_book("1234567891")
