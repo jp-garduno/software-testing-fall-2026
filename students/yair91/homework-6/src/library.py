@@ -31,4 +31,6 @@ class Library:
 
     def borrow_book(self, member_id: str, isbn: str) -> None:
         """Lend one copy of isbn to the member."""
+        member = self.find_member(member_id)
         self.catalog[isbn].borrow()
+        member.add_borrowed_book(isbn)
