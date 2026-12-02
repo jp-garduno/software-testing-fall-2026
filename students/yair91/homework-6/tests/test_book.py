@@ -36,3 +36,14 @@ def test_book_with_copies_on_the_shelf_is_available():
 
     # Assert
     assert available is True
+
+
+def test_book_without_copies_on_the_shelf_is_not_available():
+    # Arrange
+    book = Book("1234567890", "Clean Code", "Robert C. Martin", copies=0)
+
+    # Act
+    available = book.is_available()
+
+    # Assert
+    assert available is False
