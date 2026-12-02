@@ -16,4 +16,6 @@ class Member:
 
     def add_borrowed_book(self, isbn: str) -> None:
         """Record that the member took a copy of isbn."""
+        if not self.can_borrow():
+            raise ValueError(f"member {self.member_id} is at their borrow limit")
         self.borrowed_books.append(isbn)
