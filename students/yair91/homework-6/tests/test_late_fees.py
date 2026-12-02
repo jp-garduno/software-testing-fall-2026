@@ -52,3 +52,14 @@ def test_library_totals_the_fees_across_the_open_loans_of_a_member(library):
 
     # Assert
     assert owed == 8.0
+
+
+def test_library_returning_a_late_book_charges_the_days_it_was_overdue(library):
+    # Arrange
+    library.borrow_book("M-001", "1234567890", on_date=date(2026, 1, 1))
+
+    # Act
+    charged = library.return_book("M-001", "1234567890", on_date=date(2026, 1, 18))
+
+    # Assert
+    assert charged == 3.0
