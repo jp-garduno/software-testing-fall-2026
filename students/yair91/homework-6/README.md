@@ -72,9 +72,9 @@ the repository requires:
 
 | Phase | Subject | What the commit contains |
 | --- | --- | --- |
-| RED | `test(homework-6): red - …` | one new failing test, nothing else |
-| GREEN | `feat(homework-6): green - …` | the smallest code that makes it pass |
-| REFACTOR | `refactor(homework-6): refactor - …` | a change with the same behaviour and the same passing tests |
+| RED | `test(homework-6): red - ...` | one new failing test, nothing else |
+| GREEN | `feat(homework-6): green - ...` | the smallest code that makes it pass |
+| REFACTOR | `refactor(homework-6): refactor - ...` | a change with the same behaviour and the same passing tests |
 
 To read it as cycles:
 

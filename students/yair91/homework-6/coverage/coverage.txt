@@ -1,6 +1,6 @@
 ============================= test session starts ==============================
 platform darwin -- Python 3.14.5, pytest-9.2.0, pluggy-1.7.0
-rootdir: /Users/emmanuelarias/Documents/Projects/software-testing-fall-2026/.claude/worktrees/agent-a78562ff08e7faab2/students/yair91/homework-6
+rootdir: students/yair91/homework-6
 configfile: pytest.ini
 testpaths: tests
 plugins: cov-7.1.0, platformdirs-4.14.9
