@@ -39,3 +39,15 @@ def test_a_faculty_overdue_day_costs_a_quarter_of_a_dollar(library):
 
     # Assert
     assert owed == 1.0
+
+
+def test_a_public_overdue_day_costs_a_dollar_and_a_half(library):
+    # Arrange
+    library.register_member(Member("M-003", "Luis Mora", category="public"))
+    library.borrow_book("M-003", "1234567890", on_date=date(2026, 1, 1))
+
+    # Act
+    owed = library.late_fee_for_loan("M-003", "1234567890", on_date=date(2026, 1, 19))
+
+    # Assert
+    assert owed == 6.0
