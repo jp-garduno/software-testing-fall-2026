@@ -9,3 +9,11 @@ def test_book_with_required_fields_stores_them():
 
     # Assert
     assert (book.isbn, book.title, book.author) == ("1234567890", "Clean Code", "Robert C. Martin")
+
+
+def test_book_with_copies_tracks_total_copies():
+    # Arrange / Act
+    book = Book("1234567890", "Clean Code", "Robert C. Martin", copies=5)
+
+    # Assert
+    assert book.total_copies == 5
