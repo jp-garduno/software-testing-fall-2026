@@ -168,6 +168,12 @@ class FakeDatabase:
 
 
 @pytest.fixture
+def make_database() -> Callable[..., FakeDatabase]:
+    """Factory for a database client, optionally failing on one operation."""
+    return FakeDatabase
+
+
+@pytest.fixture
 def fake_database() -> FakeDatabase:
     """A working in-memory database client."""
     return FakeDatabase()
