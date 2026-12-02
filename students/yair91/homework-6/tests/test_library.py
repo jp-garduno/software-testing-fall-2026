@@ -3,6 +3,7 @@
 import pytest
 
 from src.book import Book
+from src.member import Member
 
 
 def test_library_with_one_added_book_lists_it_as_available(library, clean_code):
@@ -68,3 +69,18 @@ def test_library_lending_an_isbn_outside_the_catalogue_is_rejected(library):
     # Act / Assert
     with pytest.raises(ValueError, match="unknown book"):
         library.borrow_book("M-001", "9999999999")
+
+
+def test_library_lending_past_the_member_limit_leaves_the_copy_on_the_shelf(library, clean_code):
+    # Arrange
+    strict = Member("M-002", "Ana Lopez", max_borrow_limit=1)
+    library.register_member(strict)
+    library.add_book(Book("1234567891", "Refactoring", "Martin Fowler", copies=2))
+    library.borrow_book("M-002", "1234567891")
+
+    # Act
+    with pytest.raises(ValueError, match="borrow limit"):
+        library.borrow_book("M-002", "1234567890")
+
+    # Assert
+    assert clean_code.available_copies == 2
