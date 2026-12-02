@@ -7,3 +7,4 @@ class Member:
     def __init__(self, member_id: str, name: str) -> None:
         self.member_id = member_id
         self.name = name
+        self.borrowed_books: list[str] = []
