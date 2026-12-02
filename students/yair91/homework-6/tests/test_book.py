@@ -81,3 +81,12 @@ def test_book_with_a_returned_copy_has_it_available_again():
 
     # Assert
     assert book.available_copies == 3
+
+
+def test_book_with_every_copy_on_the_shelf_rejects_a_return():
+    # Arrange
+    book = Book("1234567890", "Clean Code", "Robert C. Martin", copies=2)
+
+    # Act / Assert
+    with pytest.raises(ValueError):
+        book.return_copy()
