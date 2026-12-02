@@ -67,3 +67,17 @@ def test_library_lending_a_book_takes_a_copy_off_the_shelf():
 
     # Assert
     assert book.available_copies == 1
+
+
+def test_library_lending_a_book_records_it_on_the_member():
+    # Arrange
+    library = Library()
+    library.add_book(Book("1234567890", "Clean Code", "Robert C. Martin", copies=2))
+    member = Member("M-001", "Emmanuel Arias")
+    library.register_member(member)
+
+    # Act
+    library.borrow_book("M-001", "1234567890")
+
+    # Assert
+    assert member.borrowed_books == ["1234567890"]
