@@ -216,9 +216,9 @@ failure mode is also the right one: under overload it queues and gets slow, it n
 
 The first is sign-in. 16 per second is a hard ceiling with no rate limit in front of it, so a
 single person with a script can make the application unusable for everyone, and the spike test
-is what that looks like: 300 ordinary users arriving at once was enough to make a third of them
-wait more than 13 s and 31 of them fail outright. Recommendations 1 and 2 are the fix and both
-are small.
+is what that looks like: of 300 ordinary users arriving at once, 145 waited more than 10 s, 69
+waited more than 13 s, and 31 failed outright. Recommendations 1 and 2 are the fix and both are
+small.
 
 The second is that the capacity decays with use. Losing 52% of the ceiling while 9,000 records
 accumulate is not a load problem that more hardware solves; it is the storage design, and

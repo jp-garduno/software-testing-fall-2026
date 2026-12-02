@@ -208,6 +208,12 @@ fixed rate looks like:
 17,384 ms divided by 269 sign-ins is **64.6 ms per sign-in**, and the queue advanced at that
 rate from the first user to the last. `ANALYSIS_REPORT.md` shows where that number comes from.
 
+Counted against the 1500 ms sign-in target instead of against the HTTP status: of the 300 people
+in the crowd, **277 missed it**, 145 waited longer than 10 s, 69 waited longer than 13 s and 31
+never got a connection at all. Only 23 signed in inside the target. The error rate on the
+`POST /auth/login` row is 10.33%, but by the measure that matters to a user, 92% of the crowd
+was failed.
+
 ### The users who were already there
 
 The base group of 40 users is the one that matters for the pass criteria, because those are
