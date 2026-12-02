@@ -28,3 +28,7 @@ class Library:
     def find_member(self, member_id: str) -> Member:
         """Return the registered member with this id."""
         return self.members[member_id]
+
+    def borrow_book(self, member_id: str, isbn: str) -> None:
+        """Lend one copy of isbn to the member."""
+        self.catalog[isbn].borrow()
