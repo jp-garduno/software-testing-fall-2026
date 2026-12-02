@@ -17,4 +17,4 @@ class Library:
 
     def get_available_books(self) -> list[Book]:
         """Return the books with at least one copy on the shelf."""
-        return list(self.catalog.values())
+        return [book for book in self.catalog.values() if book.is_available()]
