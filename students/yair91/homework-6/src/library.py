@@ -1,6 +1,10 @@
 """Library catalogue and lending operations."""
 
+from datetime import date
+from typing import Optional
+
 from src.book import Book
+from src.fees import late_fee
 from src.member import Member
 
 
@@ -10,6 +14,7 @@ class Library:
     def __init__(self) -> None:
         self.catalog: dict[str, Book] = {}
         self.members: dict[str, Member] = {}
+        self.loans: dict[tuple[str, str], date] = {}
 
     def add_book(self, book: Book) -> None:
         """Add a book to the catalogue."""
@@ -37,7 +42,7 @@ class Library:
             raise ValueError(f"unknown book {isbn}")
         return self.catalog[isbn]
 
-    def borrow_book(self, member_id: str, isbn: str) -> None:
+    def borrow_book(self, member_id: str, isbn: str, on_date: Optional[date] = None) -> None:
         """Lend one copy of isbn to the member."""
         member = self.find_member(member_id)
         book = self.find_book(isbn)
@@ -45,6 +50,13 @@ class Library:
             raise ValueError(f"member {member_id} is at their borrow limit")
         book.borrow()
         member.add_borrowed_book(isbn)
+        self.loans[(member_id, isbn)] = on_date or date.today()
+
+    def late_fee_for_loan(self, member_id: str, isbn: str, on_date: Optional[date] = None) -> float:
+        """Return the fee a member owes for one loan they still hold."""
+        if (member_id, isbn) not in self.loans:
+            raise ValueError(f"member {member_id} has no open loan of {isbn}")
+        return late_fee(self.loans[(member_id, isbn)], on_date or date.today())
 
     def return_book(self, member_id: str, isbn: str) -> None:
         """Take one copy of isbn back from the member."""
@@ -52,6 +64,7 @@ class Library:
         book = self.find_book(isbn)
         member.return_book(isbn)
         book.return_copy()
+        del self.loans[(member_id, isbn)]
 
     def _search(self, term: str, field: str) -> list[Book]:
         """Return the catalogue books whose field contains term, ignoring case."""
