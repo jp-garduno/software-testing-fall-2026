@@ -2,9 +2,10 @@
 
 Two levels of integration appear here:
 
-* ``TestTaskServiceWithDoubles`` runs the service against doubles for the
-  repository and the notification gateway. That is where interaction is
-  checked: what was saved, what was announced, and in which order.
+* the three ``...WithDoubles`` classes run the service against doubles for
+  the repository and the notification gateway, one class per group of use
+  cases. That is where interaction is checked: what was saved, what was
+  announced, and in which order.
 * ``TestServiceOverRealRepository`` runs the service against a real
   ``TaskRepository`` backed by the in-memory ``FakeDatabase``. Only the
   database client and the notification gateway are substituted, so the
@@ -134,6 +135,10 @@ class TestTaskServiceWithDoubles:
         subjects = [args[0][1] for args in mock_notification_service.send_email.call_args_list]
         assert subjects == ["Task Status Updated", "Task Status Updated"]
 
+
+class TestTaskRemovalWithDoubles:
+    """Soft delete, permanent delete and the rules around an archived task."""
+
     def test_delete_task_marks_the_task_as_archived(
         self, task_service, mock_repository, stored_task
     ):
@@ -144,9 +149,8 @@ class TestTaskServiceWithDoubles:
         mock_repository.save.assert_called_once_with(stored_task)
         mock_repository.delete.assert_not_called()
 
-    def test_delete_task_twice_raises_because_archived_is_terminal(
-        self, task_service, stored_task
-    ):
+    @pytest.mark.usefixtures("stored_task")
+    def test_delete_task_twice_raises_because_archived_is_terminal(self, task_service):
         """An archived task cannot be archived again, so it cannot be restored."""
         task_service.delete_task(1)
 
@@ -160,8 +164,9 @@ class TestTaskServiceWithDoubles:
         with pytest.raises(InvalidTransitionError, match="archived task cannot be modified"):
             task_service.update_task(1, {"priority": TaskPriority.HIGH})
 
+    @pytest.mark.usefixtures("stored_task")
     def test_purge_task_deletes_the_row_and_notifies(
-        self, task_service, mock_repository, mock_notification_service, stored_task
+        self, task_service, mock_repository, mock_notification_service
     ):
         """A permanent delete removes the row and announces it."""
         assert task_service.purge_task(1) is True
@@ -169,8 +174,9 @@ class TestTaskServiceWithDoubles:
         mock_repository.delete.assert_called_once_with(1)
         assert mock_notification_service.send_email.call_args[0][1] == "Task Deleted"
 
+    @pytest.mark.usefixtures("stored_task")
     def test_purge_task_when_the_row_is_already_gone_raises(
-        self, task_service, mock_repository, mock_notification_service, stored_task
+        self, task_service, mock_repository, mock_notification_service
     ):
         """A delete that removed nothing is reported, not silently accepted."""
         mock_repository.delete.return_value = False
@@ -202,8 +208,9 @@ class TestTaskServiceWithDoubles:
         assert updated.due_date == new_due
         mock_repository.save.assert_called_once_with(stored_task)
 
+    @pytest.mark.usefixtures("stored_task")
     def test_update_task_with_a_title_another_task_owns_raises(
-        self, task_service, mock_repository, stored_task
+        self, task_service, mock_repository
     ):
         """The unique-title rule also applies to updates."""
         mock_repository.find_by_title.return_value = Task("Taken title")
@@ -222,23 +229,27 @@ class TestTaskServiceWithDoubles:
         mock_repository.find_by_title.assert_not_called()
         mock_repository.save.assert_called_once()
 
-    def test_update_task_with_an_unknown_field_raises(
-        self, task_service, mock_repository, stored_task
-    ):
+    @pytest.mark.usefixtures("stored_task")
+    def test_update_task_with_an_unknown_field_raises(self, task_service, mock_repository):
         """Only the four documented fields can be updated."""
         with pytest.raises(ValueError, match="Fields cannot be updated: status"):
             task_service.update_task(1, {"status": TaskStatus.DONE})
 
         mock_repository.save.assert_not_called()
 
+    @pytest.mark.usefixtures("stored_task")
     def test_update_task_with_a_past_due_date_raises(
-        self, task_service, mock_repository, stored_task, past_date
+        self, task_service, mock_repository, past_date
     ):
         """The future-due-date rule is enforced on updates too."""
         with pytest.raises(ValidationError, match="must be in the future"):
             task_service.update_task(1, {"due_date": past_date})
 
         mock_repository.save.assert_not_called()
+
+
+class TestOverdueSweepWithDoubles:
+    """The periodic overdue check and the notifications it produces."""
 
     def test_check_overdue_tasks_notifies_only_the_overdue_ones(
         self, task_service, mock_repository, mock_notification_service, make_overdue_task, todo_task
@@ -336,36 +347,40 @@ class TestServiceOverRealRepository:
         assert fake_database.rows == {}
         assert repository.find_by_id(created.task_id) is None
 
-    def test_search_tasks_by_status_returns_only_that_status(self, service, seeded_repository):
+    @pytest.mark.usefixtures("seeded_repository")
+    def test_search_tasks_by_status_returns_only_that_status(self, service):
         """A status filter narrows the result to one task."""
         results = service.search_tasks(status=TaskStatus.IN_PROGRESS)
 
         assert [task.title for task in results] == ["Review the pull request"]
 
-    def test_filter_tasks_by_priority_returns_only_that_priority(self, service, seeded_repository):
+    @pytest.mark.usefixtures("seeded_repository")
+    def test_filter_tasks_by_priority_returns_only_that_priority(self, service):
         """A priority filter narrows the result to one task."""
         results = service.search_tasks(priority=TaskPriority.URGENT)
 
         assert [task.title for task in results] == ["Ship the release"]
 
-    def test_search_tasks_by_partial_title_is_case_insensitive(self, service, seeded_repository):
+    @pytest.mark.usefixtures("seeded_repository")
+    def test_search_tasks_by_partial_title_is_case_insensitive(self, service):
         """A fragment of the title is enough to find a task."""
         results = service.search_tasks(title="SPRINT")
 
         assert [task.title for task in results] == ["Plan the sprint"]
 
-    def test_search_tasks_combining_filters_requires_every_condition(
-        self, service, seeded_repository
-    ):
+    @pytest.mark.usefixtures("seeded_repository")
+    def test_search_tasks_combining_filters_requires_every_condition(self, service):
         """Filters are combined with AND, so one mismatch excludes the task."""
         assert service.search_tasks(status=TaskStatus.TODO, priority=TaskPriority.HIGH)
         assert service.search_tasks(status=TaskStatus.TODO, priority=TaskPriority.URGENT) == []
 
-    def test_search_tasks_without_filters_returns_everything(self, service, seeded_repository):
+    @pytest.mark.usefixtures("seeded_repository")
+    def test_search_tasks_without_filters_returns_everything(self, service):
         """No filter is not a filter."""
         assert len(service.search_tasks()) == 3
 
-    def test_list_by_priority_sorts_from_urgent_down_to_low(self, service, seeded_repository):
+    @pytest.mark.usefixtures("seeded_repository")
+    def test_list_by_priority_sorts_from_urgent_down_to_low(self, service):
         """Sorting follows URGENT > HIGH > MEDIUM > LOW."""
         titles = [task.title for task in service.list_by_priority()]
 

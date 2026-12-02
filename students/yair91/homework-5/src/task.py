@@ -63,7 +63,13 @@ FORWARD_TRANSITIONS = {
 
 
 class Task:
-    """A single task with validation and lifecycle rules."""
+    """A single task with validation and lifecycle rules.
+
+    The eight attributes are the ones the system specification lists, which is
+    one more than pylint's default taste for a data holder.
+    """
+
+    # pylint: disable=too-many-instance-attributes
 
     def __init__(
         self,
@@ -91,9 +97,7 @@ class Task:
 
     def __repr__(self) -> str:
         """Return a short representation useful in test failure output."""
-        return "Task(title={0!r}, status={1}, priority={2})".format(
-            self.title, self.status.value, self.priority.value
-        )
+        return f"Task(title={self.title!r}, status={self.status.value}, priority={self.priority.name})"
 
     @staticmethod
     def validate_title(title: Any) -> None:
@@ -165,9 +169,7 @@ class Task:
             raise ValidationError("Status must be a TaskStatus")
         if not self.can_transition(new_status):
             raise InvalidTransitionError(
-                "Invalid transition from {0} to {1}".format(
-                    self.status.value, new_status.value
-                )
+                f"Invalid transition from {self.status.value} to {new_status.value}"
             )
         self.status = new_status
         self.touch()

@@ -117,7 +117,7 @@ class TestRepositoryPersistence:
             "delete": lambda: repository.delete(1),
         }
 
-        with pytest.raises(DatabaseError, match="{0} failed on table tasks".format(reported_as)):
+        with pytest.raises(DatabaseError, match=f"{reported_as} failed on table tasks"):
             use_cases[broken_call]()
 
     def test_database_error_keeps_the_original_failure_as_its_cause(self, repository):
@@ -306,6 +306,24 @@ class TestSearchDateFilters:
         results = dated_service.search_tasks(due_between=(None, future_date + timedelta(days=90)))
 
         assert "No deadline" not in [task.title for task in results]
+
+    def test_search_includes_a_task_due_exactly_at_the_lower_bound(
+        self, task_service, mock_repository, future_date
+    ):
+        """The window is inclusive, so the first instant counts as inside it."""
+        task = Task("Due on the boundary", "", TaskPriority.LOW, future_date)
+        mock_repository.find_all.return_value = [task]
+
+        assert task_service.search_tasks(due_between=(future_date, None)) == [task]
+
+    def test_search_includes_a_task_due_exactly_at_the_upper_bound(
+        self, task_service, mock_repository, future_date
+    ):
+        """The last instant of the window counts as inside it too."""
+        task = Task("Due on the boundary", "", TaskPriority.LOW, future_date)
+        mock_repository.find_all.return_value = [task]
+
+        assert task_service.search_tasks(due_between=(None, future_date)) == [task]
 
     def test_search_with_an_empty_range_pair_behaves_as_no_filter(self, dated_service):
         """``(None, None)`` filters nothing out, undated tasks included."""

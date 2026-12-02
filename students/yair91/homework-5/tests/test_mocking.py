@@ -247,8 +247,9 @@ class TestInjectedFailures:
 
         mock_repository.save.assert_not_called()
 
+    @pytest.mark.usefixtures("stored_task")
     def test_repository_failure_during_a_status_change_leaves_no_notification(
-        self, task_service, mock_repository, mock_notification_service, stored_task
+        self, task_service, mock_repository, mock_notification_service
     ):
         """The status change is announced only once it is stored."""
         mock_repository.save.side_effect = DatabaseError("update failed on table tasks")
@@ -272,8 +273,9 @@ class TestInjectedFailures:
         mock_repository.save.assert_called_once()
         mock_notification_service.send_email.assert_called_once()
 
+    @pytest.mark.usefixtures("stored_task")
     def test_notification_failure_does_not_break_a_status_change(
-        self, task_service, mock_repository, mock_notification_service, stored_task
+        self, task_service, mock_repository, mock_notification_service
     ):
         """The same holds for every other use case that notifies."""
         mock_notification_service.send_email.side_effect = NotificationError("gateway down")

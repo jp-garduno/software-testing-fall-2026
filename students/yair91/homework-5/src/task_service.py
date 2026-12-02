@@ -63,16 +63,16 @@ class TaskService:
             ValidationError: when the data breaks a model rule.
         """
         if self.repository.find_by_title(title) is not None:
-            raise DuplicateTaskError("Task with title '{0}' already exists".format(title))
+            raise DuplicateTaskError(f"Task with title '{title}' already exists")
 
         task = Task(title, description, priority, due_date)
         self.repository.save(task)
 
         self._notify_email(
-            "New Task Created", "Task '{0}' has been created".format(task.title)
+            "New Task Created", f"Task '{task.title}' has been created"
         )
         if task.priority is TaskPriority.URGENT:
-            self._notify_sms("Urgent task '{0}' has been created".format(task.title))
+            self._notify_sms(f"Urgent task '{task.title}' has been created")
         return task
 
     def update_task(self, task_id: int, changes: Dict[str, Any]) -> Task:
@@ -93,7 +93,7 @@ class TaskService:
 
         unknown = [field for field in changes if field not in UPDATABLE_FIELDS]
         if unknown:
-            raise ValueError("Fields cannot be updated: {0}".format(", ".join(sorted(unknown))))
+            raise ValueError(f"Fields cannot be updated: {', '.join(sorted(unknown))}")
 
         if "title" in changes:
             self._apply_title(task, changes["title"])
@@ -126,9 +126,7 @@ class TaskService:
 
         self._notify_email(
             "Task Status Updated",
-            "Task '{0}' changed from {1} to {2}".format(
-                task.title, old_status.value, new_status.value
-            ),
+            f"Task '{task.title}' changed from {old_status.value} to {new_status.value}",
         )
         return task
 
@@ -149,10 +147,10 @@ class TaskService:
         """
         task = self._require_task(task_id)
         if not self.repository.delete(task_id):
-            raise TaskNotFoundError("Task {0} could not be deleted".format(task_id))
+            raise TaskNotFoundError(f"Task {task_id} could not be deleted")
 
         self._notify_email(
-            "Task Deleted", "Task '{0}' was permanently deleted".format(task.title)
+            "Task Deleted", f"Task '{task.title}' was permanently deleted"
         )
         return True
 
@@ -161,10 +159,10 @@ class TaskService:
         overdue = [task for task in self.repository.find_all() if task.is_overdue()]
         for task in overdue:
             self._notify_email(
-                "Task Overdue", "Task '{0}' is overdue!".format(task.title)
+                "Task Overdue", f"Task '{task.title}' is overdue!"
             )
             if task.priority is TaskPriority.URGENT:
-                self._notify_sms("Urgent task '{0}' is overdue".format(task.title))
+                self._notify_sms(f"Urgent task '{task.title}' is overdue")
         return overdue
 
     def search_tasks(
@@ -211,14 +209,14 @@ class TaskService:
         if new_title == task.title:
             return
         if self.repository.find_by_title(new_title) is not None:
-            raise DuplicateTaskError("Task with title '{0}' already exists".format(new_title))
+            raise DuplicateTaskError(f"Task with title '{new_title}' already exists")
         task.title = new_title
 
     def _require_task(self, task_id: int) -> Task:
         """Return the task with that id or raise TaskNotFoundError."""
         task = self.repository.find_by_id(task_id)
         if task is None:
-            raise TaskNotFoundError("Task {0} not found".format(task_id))
+            raise TaskNotFoundError(f"Task {task_id} not found")
         return task
 
     def _notify_email(self, subject: str, body: str) -> bool:

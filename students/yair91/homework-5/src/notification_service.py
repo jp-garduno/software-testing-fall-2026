@@ -88,5 +88,5 @@ class NotificationService:
                 if attempt < self.max_attempts:
                     self.sleep(RETRY_DELAY_SECONDS * attempt)
         raise NotificationError(
-            "{0} delivery failed after {1} attempts".format(channel, self.max_attempts)
+            f"{channel} delivery failed after {self.max_attempts} attempts"
         ) from last_error

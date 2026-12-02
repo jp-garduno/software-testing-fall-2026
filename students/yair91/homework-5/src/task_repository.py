@@ -74,5 +74,5 @@ class TaskRepository:
             return call(*args)
         except (ConnectionError, TimeoutError, OSError) as error:
             raise DatabaseError(
-                "{0} failed on table {1}: {2}".format(operation, self.TABLE, error)
+                f"{operation} failed on table {self.TABLE}: {error}"
             ) from error

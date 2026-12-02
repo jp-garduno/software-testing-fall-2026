@@ -11,6 +11,10 @@ The fixtures fall into three groups:
 Every fixture is function scoped, so no state leaks from one test to the next.
 """
 
+# A fixture that builds on another one takes it as a parameter, which pylint
+# reads as shadowing the fixture function of the same name.
+# pylint: disable=redefined-outer-name
+
 from datetime import datetime, timedelta
 from typing import Any, Callable, Dict, List, Optional
 from unittest.mock import Mock
@@ -162,7 +166,7 @@ class FakeDatabase:
     def _guard(self, operation: str, table: str) -> None:
         """Raise a transport error when this operation is the configured one."""
         if table != TaskRepository.TABLE:
-            raise ValueError("unknown table {0}".format(table))
+            raise ValueError(f"unknown table {table}")
         if self.fail_on == operation:
             raise ConnectionError("connection to the task database was reset")
 
