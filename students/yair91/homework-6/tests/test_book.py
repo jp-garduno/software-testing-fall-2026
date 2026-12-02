@@ -1,0 +1,11 @@
+"""Tests for the Book entity."""
+
+from src.book import Book
+
+
+def test_book_with_required_fields_stores_them():
+    # Arrange / Act
+    book = Book("1234567890", "Clean Code", "Robert C. Martin")
+
+    # Assert
+    assert (book.isbn, book.title, book.author) == ("1234567890", "Clean Code", "Robert C. Martin")
