@@ -40,5 +40,8 @@ class Library:
     def borrow_book(self, member_id: str, isbn: str) -> None:
         """Lend one copy of isbn to the member."""
         member = self.find_member(member_id)
-        self.find_book(isbn).borrow()
+        book = self.find_book(isbn)
+        if not member.can_borrow():
+            raise ValueError(f"member {member_id} is at their borrow limit")
+        book.borrow()
         member.add_borrowed_book(isbn)
