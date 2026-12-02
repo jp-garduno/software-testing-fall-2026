@@ -23,4 +23,6 @@ class Book:
 
     def return_copy(self) -> None:
         """Put one copy back on the shelf."""
+        if self.available_copies >= self.total_copies:
+            raise ValueError(f"every copy of {self.isbn} is already on the shelf")
         self.available_copies += 1
