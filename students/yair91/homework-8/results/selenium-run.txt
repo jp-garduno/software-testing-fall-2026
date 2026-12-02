@@ -1,0 +1,36 @@
+$ pytest -v
+============================= test session starts ==============================
+platform darwin -- Python 3.9.6, pytest-8.4.2, pluggy-1.6.0 -- /Users/emmanuelarias/Documents/Projects/software-testing-fall-2026/students/yair91/homework-8/venv/bin/python
+rootdir: /Users/emmanuelarias/Documents/Projects/software-testing-fall-2026/students/yair91/homework-8
+configfile: pytest.ini
+testpaths: selenium/tests
+collecting ... collected 20 items
+
+selenium/tests/test_todo_crud.py::TestTaskCreation::test_add_todo_single_item_appears_in_list PASSED [  5%]
+selenium/tests/test_todo_crud.py::TestTaskCreation::test_add_todo_three_items_appear_in_insertion_order PASSED [ 10%]
+selenium/tests/test_todo_crud.py::TestTaskCreation::test_add_todo_whitespace_only_text_is_not_added PASSED [ 15%]
+selenium/tests/test_todo_crud.py::TestTaskCompletion::test_toggle_todo_active_item_is_marked_completed PASSED [ 20%]
+selenium/tests/test_todo_crud.py::TestTaskCompletion::test_toggle_todo_completed_item_returns_to_active PASSED [ 25%]
+selenium/tests/test_todo_crud.py::TestTaskCompletion::test_toggle_all_active_list_completes_every_item PASSED [ 30%]
+selenium/tests/test_todo_crud.py::TestTaskDeletion::test_delete_todo_active_item_is_removed_from_list PASSED [ 35%]
+selenium/tests/test_todo_crud.py::TestTaskDeletion::test_delete_todo_completed_item_is_removed_from_list PASSED [ 40%]
+selenium/tests/test_todo_crud.py::TestTaskDeletion::test_clear_completed_mixed_list_keeps_only_active_items PASSED [ 45%]
+selenium/tests/test_todo_crud.py::TestTaskEditing::test_edit_todo_new_text_replaces_the_original PASSED [ 50%]
+selenium/tests/test_todo_crud.py::TestTaskEditing::test_edit_todo_escape_pressed_leaves_the_editor_open PASSED [ 55%]
+selenium/tests/test_todo_crud.py::TestTaskEditing::test_edit_todo_draft_not_submitted_keeps_the_stored_text PASSED [ 60%]
+selenium/tests/test_todo_filter.py::test_filter_all_mixed_list_shows_every_item PASSED [ 65%]
+selenium/tests/test_todo_filter.py::test_filter_active_mixed_list_shows_only_unfinished_items PASSED [ 70%]
+selenium/tests/test_todo_filter.py::test_filter_completed_mixed_list_shows_only_finished_items PASSED [ 75%]
+selenium/tests/test_todo_filter.py::test_active_count_one_of_three_completed_reports_two_items_left PASSED [ 80%]
+selenium/tests/test_todo_filter.py::test_filter_active_item_completed_while_filtered_disappears_from_the_view PASSED [ 85%]
+selenium/tests/test_todo_filter.py::test_clear_completed_list_without_completed_items_hides_the_button PASSED [ 90%]
+selenium/tests/test_todo_performance.py::test_page_load_repeat_navigation_completes_within_the_ceiling PASSED [ 95%]
+selenium/tests/test_todo_performance.py::test_list_operations_batch_of_ten_items_completes_within_the_ceiling PASSED [100%]
+
+=============================== warnings summary ===============================
+venv/lib/python3.9/site-packages/urllib3/__init__.py:35
+  /Users/emmanuelarias/Documents/Projects/software-testing-fall-2026/students/yair91/homework-8/venv/lib/python3.9/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 20 passed, 1 warning in 6.33s =========================
