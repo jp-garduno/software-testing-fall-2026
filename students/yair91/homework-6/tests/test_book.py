@@ -17,3 +17,11 @@ def test_book_with_copies_tracks_total_copies():
 
     # Assert
     assert book.total_copies == 5
+
+
+def test_book_with_copies_starts_with_all_copies_available():
+    # Arrange / Act
+    book = Book("1234567890", "Clean Code", "Robert C. Martin", copies=5)
+
+    # Assert
+    assert book.available_copies == 5
