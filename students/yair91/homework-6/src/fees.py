@@ -16,6 +16,6 @@ def days_overdue(borrowed_on: date, on_date: date) -> int:
     return max((on_date - due_date(borrowed_on)).days, 0)
 
 
-def late_fee(borrowed_on: date, on_date: date) -> float:
+def late_fee(borrowed_on: date, on_date: date, daily_rate: float = DAILY_LATE_FEE) -> float:
     """Return the fee owed for a loan taken on borrowed_on and still out on on_date."""
-    return round(days_overdue(borrowed_on, on_date) * DAILY_LATE_FEE, 2)
+    return round(days_overdue(borrowed_on, on_date) * daily_rate, 2)

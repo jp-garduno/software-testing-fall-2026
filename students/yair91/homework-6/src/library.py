@@ -4,6 +4,7 @@ from datetime import date
 from typing import Optional
 
 from src.book import Book
+from src.categories import daily_fee_rate_for
 from src.fees import late_fee
 from src.member import Member
 
@@ -59,9 +60,11 @@ class Library:
 
     def late_fee_for_loan(self, member_id: str, isbn: str, on_date: Optional[date] = None) -> float:
         """Return the fee a member owes for one loan they still hold."""
+        member = self.find_member(member_id)
         if (member_id, isbn) not in self.loans:
             raise ValueError(f"member {member_id} has no open loan of {isbn}")
-        return late_fee(self.loans[(member_id, isbn)], self._loan_day(on_date))
+        borrowed_on = self.loans[(member_id, isbn)]
+        return late_fee(borrowed_on, self._loan_day(on_date), daily_fee_rate_for(member.category))
 
     def late_fees_for_member(self, member_id: str, on_date: Optional[date] = None) -> float:
         """Return the fees a member owes across every loan they still hold."""
