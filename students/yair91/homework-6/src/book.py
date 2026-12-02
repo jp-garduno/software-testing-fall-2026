@@ -9,3 +9,4 @@ class Book:
         self.title = title
         self.author = author
         self.total_copies = copies
+        self.available_copies = copies
