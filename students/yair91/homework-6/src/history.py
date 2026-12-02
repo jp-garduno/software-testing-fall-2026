@@ -1,5 +1,6 @@
 """Borrowing history for the library management system."""
 
+from collections import Counter
 from datetime import date
 
 
@@ -24,3 +25,8 @@ class BorrowingHistory:
         self.entries.append(
             {"event": "return", "member_id": member_id, "isbn": isbn, "on_date": on_date, "fee": fee}
         )
+
+    def most_borrowed_isbn(self) -> str:
+        """Return the isbn that was borrowed more often than any other."""
+        borrows = Counter(entry["isbn"] for entry in self.entries if entry["event"] == "borrow")
+        return borrows.most_common(1)[0][0]

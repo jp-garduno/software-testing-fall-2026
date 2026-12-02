@@ -96,6 +96,10 @@ class Library:
         """Return everything the history holds about one member."""
         return self.history.for_member(member_id)
 
+    def most_borrowed_book(self) -> Book:
+        """Return the book that members borrowed more often than any other."""
+        return self.find_book(self.history.most_borrowed_isbn())
+
     def _search(self, term: str, field: str) -> list[Book]:
         """Return the catalogue books whose field contains term, ignoring case."""
         needle = term.lower()
