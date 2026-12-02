@@ -11,6 +11,11 @@ class Book:
         self.total_copies = copies
         self.available_copies = copies
 
+    @property
+    def copies_on_loan(self) -> int:
+        """Return how many copies are out with members right now."""
+        return self.total_copies - self.available_copies
+
     def is_available(self) -> bool:
         """Return True while at least one copy is on the shelf."""
         return self.available_copies > 0
@@ -23,6 +28,6 @@ class Book:
 
     def return_copy(self) -> None:
         """Put one copy back on the shelf."""
-        if self.available_copies >= self.total_copies:
+        if self.copies_on_loan == 0:
             raise ValueError(f"every copy of {self.isbn} is already on the shelf")
         self.available_copies += 1
