@@ -26,3 +26,17 @@ def test_library_with_a_duplicate_isbn_rejects_the_second_book():
     # Act / Assert
     with pytest.raises(ValueError, match="already in the catalogue"):
         library.add_book(Book("1234567890", "Clean Code", "Robert C. Martin"))
+
+
+def test_library_does_not_list_a_book_with_every_copy_on_loan():
+    # Arrange
+    library = Library()
+    book = Book("1234567890", "Clean Code", "Robert C. Martin", copies=1)
+    library.add_book(book)
+    book.borrow()
+
+    # Act
+    available = library.get_available_books()
+
+    # Assert
+    assert available == []
