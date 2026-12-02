@@ -2,6 +2,8 @@
 
 from datetime import date
 
+from src.member import Member
+
 
 def test_the_history_records_what_a_member_borrowed(library):
     # Arrange
@@ -26,3 +28,16 @@ def test_the_history_records_a_return_with_the_fee_it_charged(library):
         ("borrow", 0.0),
         ("return", 3.0),
     ]
+
+
+def test_the_history_of_one_member_leaves_out_the_loans_of_another(library):
+    # Arrange
+    library.register_member(Member("M-002", "Ana Lopez"))
+    library.borrow_book("M-001", "1234567890", on_date=date(2026, 1, 1))
+    library.borrow_book("M-002", "1234567890", on_date=date(2026, 1, 2))
+
+    # Act
+    entries = library.member_history("M-002")
+
+    # Assert
+    assert [entry["member_id"] for entry in entries] == ["M-002"]
