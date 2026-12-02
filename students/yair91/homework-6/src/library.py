@@ -27,6 +27,8 @@ class Library:
 
     def find_member(self, member_id: str) -> Member:
         """Return the registered member with this id."""
+        if member_id not in self.members:
+            raise ValueError(f"unknown member {member_id}")
         return self.members[member_id]
 
     def borrow_book(self, member_id: str, isbn: str) -> None:
