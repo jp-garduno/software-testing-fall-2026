@@ -84,3 +84,14 @@ def test_library_lending_past_the_member_limit_leaves_the_copy_on_the_shelf(libr
 
     # Assert
     assert clean_code.available_copies == 2
+
+
+def test_library_returning_a_book_puts_the_copy_back(library, clean_code):
+    # Arrange
+    library.borrow_book("M-001", "1234567890")
+
+    # Act
+    library.return_book("M-001", "1234567890")
+
+    # Assert
+    assert clean_code.available_copies == 2
