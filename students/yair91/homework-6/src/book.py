@@ -1,14 +1,26 @@
 """Book entity for the library management system."""
 
+ISBN_LENGTHS = (10, 13)
+
+
+def validate_isbn(isbn: str) -> None:
+    """Raise ValueError unless the isbn is 10 or 13 digits."""
+    if len(isbn) not in ISBN_LENGTHS or not isbn.isdigit():
+        raise ValueError(f"isbn must be 10 or 13 digits, got {isbn!r}")
+
+
+def validate_title(title: str) -> None:
+    """Raise ValueError when the title is missing or blank."""
+    if not title.strip():
+        raise ValueError("title is required")
+
 
 class Book:
     """A catalogue title and the copies the library holds of it."""
 
     def __init__(self, isbn: str, title: str, author: str, copies: int = 1) -> None:
-        if len(isbn) not in (10, 13) or not isbn.isdigit():
-            raise ValueError(f"isbn must be 10 or 13 digits, got {isbn!r}")
-        if not title.strip():
-            raise ValueError("title is required")
+        validate_isbn(isbn)
+        validate_title(title)
         self.isbn = isbn
         self.title = title
         self.author = author
