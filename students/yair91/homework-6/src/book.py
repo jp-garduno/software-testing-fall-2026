@@ -1,0 +1,10 @@
+"""Book entity for the library management system."""
+
+
+class Book:
+    """A catalogue title and the copies the library holds of it."""
+
+    def __init__(self, isbn: str, title: str, author: str) -> None:
+        self.isbn = isbn
+        self.title = title
+        self.author = author
