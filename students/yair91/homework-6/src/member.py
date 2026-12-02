@@ -4,7 +4,8 @@
 class Member:
     """A library member and the books they are holding."""
 
-    def __init__(self, member_id: str, name: str) -> None:
+    def __init__(self, member_id: str, name: str, max_borrow_limit: int = 3) -> None:
         self.member_id = member_id
         self.name = name
         self.borrowed_books: list[str] = []
+        self.max_borrow_limit = max_borrow_limit
