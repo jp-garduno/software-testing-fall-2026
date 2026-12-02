@@ -1,0 +1,6 @@
+node_modules/
+__pycache__/
+*.pyc
+# Full-size sample files (the stress test alone has millions of rows); see README, "Result files"
+results/raw/
+jmeter.log

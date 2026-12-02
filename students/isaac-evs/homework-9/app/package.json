@@ -1,0 +1,12 @@
+{
+  "name": "jsonplaceholder-local-replica",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local replica of the JSONPlaceholder API used as the system under test for Homework 9",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "json-server": "0.17.4"
+  }
+}
