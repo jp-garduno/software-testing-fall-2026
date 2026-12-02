@@ -1,0 +1,121 @@
+planId,planName,calories,protein,carbs,fat,tag,ingredientA,gramsA,ingredientB,gramsB,favorite
+plan-001,Desayuno proteico 001,300,25,34,7,deficit,avena,90,arroz,60,true
+plan-002,Comida ligero 002,430,27,58,10,maintenance,atun,90,jitomate,70,false
+plan-003,Cena de volumen 003,645,51,65,20,surplus,platano,120,pasta,160,false
+plan-004,Snack de oficina 004,350,26,39,10,deficit,aguacate,180,aceite,40,false
+plan-005,Pre entreno rapido 005,460,30,54,14,maintenance,espinaca,160,atun,140,true
+plan-006,Post entreno balanceado 006,625,40,85,14,surplus,aguacate,140,brocoli,160,false
+plan-007,Desayuno sin lacteos 007,305,19,42,7,deficit,frijol,170,brocoli,110,false
+plan-008,Comida alto en fibra 008,505,37,58,14,maintenance,tortilla,50,jitomate,110,false
+plan-009,Cena economico 009,650,38,80,20,surplus,aguacate,100,pasta,140,true
+plan-010,Snack de domingo 010,295,19,37,8,deficit,huevo,110,jitomate,120,false
+plan-011,Pre entreno proteico 011,500,36,64,11,maintenance,jitomate,120,avena,70,false
+plan-012,Post entreno ligero 012,625,46,81,13,surplus,pollo,170,arroz,60,false
+plan-001,Desayuno de volumen 013,370,31,44,8,deficit,pasta,190,platano,190,true
+plan-002,Comida de oficina 014,470,36,59,10,maintenance,leche,70,avena,60,false
+plan-003,Cena rapido 015,645,37,86,17,surplus,atun,180,jitomate,190,false
+plan-004,Snack balanceado 016,285,19,36,7,deficit,avena,150,brocoli,110,false
+plan-005,Pre entreno sin lacteos 017,500,40,51,15,maintenance,aceite,60,tortilla,110,true
+plan-006,Post entreno alto en fibra 018,655,52,64,21,surplus,atun,40,frijol,130,false
+plan-007,Desayuno economico 019,325,21,44,7,deficit,frijol,50,camote,60,false
+plan-008,Comida de domingo 020,450,35,55,10,maintenance,pasta,120,platano,190,false
+plan-009,Cena proteico 021,680,45,76,22,surplus,espinaca,160,jitomate,180,true
+plan-010,Snack ligero 022,345,26,44,7,deficit,pollo,40,huevo,150,false
+plan-011,Pre entreno de volumen 023,495,37,60,12,maintenance,huevo,90,aguacate,170,false
+plan-012,Post entreno de oficina 024,670,55,70,19,surplus,brocoli,150,avena,90,false
+plan-001,Desayuno rapido 025,300,17,44,6,deficit,pasta,160,jitomate,190,true
+plan-002,Comida balanceado 026,495,35,64,11,maintenance,platano,80,tortilla,140,false
+plan-003,Cena sin lacteos 027,685,45,88,17,surplus,pollo,150,atun,90,false
+plan-004,Snack alto en fibra 028,310,18,37,10,deficit,espinaca,60,yogur,100,false
+plan-005,Pre entreno economico 029,465,36,56,11,maintenance,res,130,leche,90,true
+plan-006,Post entreno de domingo 030,690,53,72,21,surplus,jitomate,50,tortilla,60,false
+plan-007,Desayuno proteico 031,290,16,41,7,deficit,pasta,80,yogur,150,false
+plan-008,Comida ligero 032,510,32,68,12,maintenance,aguacate,40,brocoli,120,false
+plan-009,Cena de volumen 033,640,39,90,14,surplus,pasta,80,frijol,100,true
+plan-010,Snack de oficina 034,370,23,45,11,deficit,arroz,80,avena,160,false
+plan-011,Pre entreno rapido 035,465,29,54,15,maintenance,camote,160,aguacate,140,false
+plan-012,Post entreno balanceado 036,685,55,67,22,surplus,espinaca,180,jitomate,50,false
+plan-001,Desayuno sin lacteos 037,345,28,38,9,deficit,frijol,50,yogur,190,true
+plan-002,Comida alto en fibra 038,440,32,53,11,maintenance,aceite,140,leche,170,false
+plan-003,Cena economico 039,615,41,77,16,surplus,huevo,40,arroz,150,false
+plan-004,Snack de domingo 040,330,25,35,10,deficit,res,180,espinaca,180,false
+plan-005,Pre entreno proteico 041,500,31,62,14,maintenance,yogur,80,leche,80,true
+plan-006,Post entreno ligero 042,675,51,70,21,surplus,arroz,80,platano,140,false
+plan-007,Desayuno de volumen 043,295,18,36,9,deficit,atun,90,jitomate,40,false
+plan-008,Comida de oficina 044,440,34,47,13,maintenance,jitomate,170,avena,120,false
+plan-009,Cena rapido 045,675,40,82,21,surplus,huevo,40,camote,150,true
+plan-010,Snack balanceado 046,280,19,38,6,deficit,frijol,160,avena,70,false
+plan-011,Pre entreno sin lacteos 047,515,36,66,12,maintenance,brocoli,60,jitomate,50,false
+plan-012,Post entreno alto en fibra 048,685,55,80,16,surplus,platano,70,jitomate,160,false
+plan-001,Desayuno economico 049,330,24,36,10,deficit,tortilla,110,yogur,160,true
+plan-002,Comida de domingo 050,425,26,53,12,maintenance,tortilla,120,frijol,50,false
+plan-003,Cena proteico 051,610,50,60,19,surplus,avena,180,leche,170,false
+plan-004,Snack ligero 052,340,26,41,8,deficit,brocoli,90,yogur,40,false
+plan-005,Pre entreno de volumen 053,490,27,60,16,maintenance,aguacate,110,yogur,60,true
+plan-006,Post entreno de oficina 054,665,45,85,16,surplus,huevo,190,pollo,110,false
+plan-007,Desayuno rapido 055,365,24,45,10,deficit,camote,80,platano,80,false
+plan-008,Comida balanceado 056,480,40,58,10,maintenance,tortilla,180,frijol,70,false
+plan-009,Cena sin lacteos 057,675,46,80,19,surplus,aguacate,130,aceite,80,true
+plan-010,Snack alto en fibra 058,315,23,38,8,deficit,platano,190,pollo,140,false
+plan-011,Pre entreno economico 059,445,33,54,11,maintenance,huevo,60,jitomate,70,false
+plan-012,Post entreno de domingo 060,630,50,65,19,surplus,huevo,40,platano,90,false
+plan-001,Desayuno proteico 061,330,25,37,9,deficit,tortilla,160,leche,170,true
+plan-002,Comida ligero 062,495,35,64,11,maintenance,camote,160,aceite,160,false
+plan-003,Cena de volumen 063,675,46,87,16,surplus,espinaca,40,aceite,170,false
+plan-004,Snack de oficina 064,345,22,48,7,deficit,jitomate,100,frijol,70,false
+plan-005,Pre entreno rapido 065,515,41,58,13,maintenance,pollo,60,avena,150,true
+plan-006,Post entreno balanceado 066,675,45,83,18,surplus,brocoli,110,jitomate,190,false
+plan-007,Desayuno sin lacteos 067,335,28,31,11,deficit,espinaca,60,leche,110,false
+plan-008,Comida alto en fibra 068,435,26,60,10,maintenance,arroz,40,camote,190,false
+plan-009,Cena economico 069,695,59,83,14,surplus,platano,70,espinaca,90,true
+plan-010,Snack de domingo 070,330,28,32,10,deficit,arroz,70,leche,160,false
+plan-011,Pre entreno proteico 071,500,32,68,11,maintenance,jitomate,110,camote,140,false
+plan-012,Post entreno ligero 072,615,52,59,19,surplus,pollo,50,leche,160,false
+plan-001,Desayuno de volumen 073,370,25,52,7,deficit,leche,140,frijol,100,true
+plan-002,Comida de oficina 074,445,26,63,10,maintenance,atun,150,res,50,false
+plan-003,Cena rapido 075,680,39,90,18,surplus,aguacate,160,atun,150,false
+plan-004,Snack balanceado 076,355,28,36,11,deficit,espinaca,130,atun,90,false
+plan-005,Pre entreno sin lacteos 077,465,30,59,12,maintenance,leche,170,avena,180,true
+plan-006,Post entreno alto en fibra 078,695,52,70,23,surplus,platano,60,yogur,100,false
+plan-007,Desayuno economico 079,345,27,39,9,deficit,camote,160,atun,160,false
+plan-008,Comida de domingo 080,460,33,55,12,maintenance,yogur,60,atun,130,false
+plan-009,Cena proteico 081,675,40,79,22,surplus,huevo,50,yogur,70,true
+plan-010,Snack ligero 082,345,29,32,11,deficit,brocoli,70,tortilla,80,false
+plan-011,Pre entreno de volumen 083,425,29,55,10,maintenance,leche,50,avena,160,false
+plan-012,Post entreno de oficina 084,650,38,82,19,surplus,leche,40,res,40,false
+plan-001,Desayuno rapido 085,305,18,40,8,deficit,brocoli,80,pasta,80,true
+plan-002,Comida balanceado 086,450,35,50,12,maintenance,brocoli,110,aceite,100,false
+plan-003,Cena sin lacteos 087,610,34,82,16,surplus,brocoli,110,aguacate,130,false
+plan-004,Snack alto en fibra 088,325,23,42,7,deficit,arroz,130,aceite,70,false
+plan-005,Pre entreno economico 089,500,28,70,12,maintenance,avena,70,atun,100,true
+plan-006,Post entreno de domingo 090,645,54,71,16,surplus,frijol,80,tortilla,180,false
+plan-007,Desayuno proteico 091,355,21,52,7,deficit,pollo,80,yogur,180,false
+plan-008,Comida ligero 092,485,30,60,14,maintenance,pasta,80,yogur,160,false
+plan-009,Cena de volumen 093,650,46,87,13,surplus,tortilla,50,platano,140,true
+plan-010,Snack de oficina 094,355,22,49,8,deficit,huevo,120,camote,60,false
+plan-011,Pre entreno rapido 095,425,34,48,11,maintenance,camote,140,tortilla,150,false
+plan-012,Post entreno balanceado 096,660,45,88,14,surplus,jitomate,60,avena,100,false
+plan-001,Desayuno sin lacteos 097,280,23,27,9,deficit,aguacate,160,frijol,90,true
+plan-002,Comida alto en fibra 098,515,36,64,13,maintenance,res,70,avena,120,false
+plan-003,Cena economico 099,685,41,96,15,surplus,yogur,190,pollo,120,false
+plan-004,Snack de domingo 100,365,28,45,8,deficit,platano,90,atun,90,false
+plan-005,Pre entreno proteico 101,445,26,52,15,maintenance,tortilla,130,leche,100,true
+plan-006,Post entreno ligero 102,670,38,82,21,surplus,leche,170,jitomate,110,false
+plan-007,Desayuno de volumen 103,315,24,32,10,deficit,tortilla,110,atun,160,false
+plan-008,Comida de oficina 104,455,29,60,11,maintenance,atun,50,huevo,100,false
+plan-009,Cena rapido 105,690,57,66,22,surplus,brocoli,90,avena,50,true
+plan-010,Snack balanceado 106,345,25,39,10,deficit,brocoli,160,tortilla,60,false
+plan-011,Pre entreno sin lacteos 107,470,33,58,12,maintenance,avena,190,atun,160,false
+plan-012,Post entreno alto en fibra 108,680,54,80,16,surplus,arroz,180,leche,160,false
+plan-001,Desayuno economico 109,335,19,49,7,deficit,frijol,100,aguacate,110,true
+plan-002,Comida de domingo 110,485,40,59,10,maintenance,avena,140,arroz,140,false
+plan-003,Cena proteico 111,630,46,80,14,surplus,leche,190,aceite,150,false
+plan-004,Snack ligero 112,350,29,34,11,deficit,brocoli,190,avena,50,false
+plan-005,Pre entreno de volumen 113,480,38,50,14,maintenance,frijol,160,tortilla,100,true
+plan-006,Post entreno de oficina 114,610,41,78,15,surplus,avena,70,brocoli,110,false
+plan-007,Desayuno rapido 115,340,20,45,9,deficit,pasta,50,platano,140,false
+plan-008,Comida balanceado 116,425,31,55,9,maintenance,atun,100,espinaca,80,false
+plan-009,Cena sin lacteos 117,640,39,80,18,surplus,res,100,atun,180,true
+plan-010,Snack alto en fibra 118,335,24,37,10,deficit,avena,150,atun,160,false
+plan-011,Pre entreno economico 119,485,36,63,10,maintenance,avena,80,camote,50,false
+plan-012,Post entreno de domingo 120,695,52,79,19,surplus,espinaca,190,res,40,false

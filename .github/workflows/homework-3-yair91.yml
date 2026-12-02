@@ -1,0 +1,60 @@
+# Bonus for homework 3: run the static analysis in CI, not only in the hooks.
+#
+# Pre-commit can be skipped with --no-verify, so the same three tools run here
+# over every file in the project. The paths filter keeps this off every other
+# pull request in the course repository.
+
+name: Static testing - yair91 homework 3
+
+on:
+  pull_request:
+    paths:
+      - students/yair91/homework-3/**
+      - .github/workflows/homework-3-yair91.yml
+  push:
+    branches: [feat/yair91/homework-3]
+    paths:
+      - students/yair91/homework-3/**
+      - .github/workflows/homework-3-yair91.yml
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    working-directory: students/yair91/homework-3
+
+jobs:
+  static-analysis:
+    name: Lint, format check and security scan
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out the code
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install the tools
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Check formatting with black
+        run: black --check --diff --line-length=120 src/
+
+      - name: Check import order with isort
+        run: isort --check-only --diff --profile=black --line-length=120 src/
+
+      - name: Lint with pylint
+        # --fail-under keeps the build honest: a score that drops below 10
+        # fails instead of being quietly reported.
+        run: pylint --rcfile=.pylintrc --fail-under=10 src/
+
+      - name: Security scan with bandit
+        run: bandit -c bandit.yaml -r src/

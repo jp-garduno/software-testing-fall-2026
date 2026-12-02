@@ -1,0 +1,4 @@
+# results/ holds the HTML dashboards JMeter generates. They ship their own copies of
+# jQuery, Bootstrap and Flot, which are third party minified files: linting them says
+# nothing about this submission and buries any real finding under thousands of lines.
+results/

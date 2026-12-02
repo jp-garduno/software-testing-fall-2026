@@ -1,0 +1,50 @@
+Coverage of src/ as each suite was added, measured with
+  pytest -q --cov=src --cov-branch --cov-report=term-missing <suites>
+
+Step 1: tests/test_task_unit.py
+Name                          Stmts   Miss Branch BrPart  Cover   Missing
+-------------------------------------------------------------------------
+src/__init__.py                   0      0      0      0   100%
+src/notification_service.py      37     25     12      0    24%   39-44, 53-55, 66-70, 74-90
+src/task.py                     109      0     38      0   100%
+src/task_repository.py           30     18      2      0    38%   32, 40-45, 49-52, 56-59, 63-64, 68-69, 73-76
+src/task_service.py             116     91     42      0    16%   47-50, 65-76, 90-112, 121-131, 140, 148-155, 159-166, 181-197, 201, 207-213, 217-220, 224-229, 233-238
+-------------------------------------------------------------------------
+TOTAL                           292    134     94      0    51%
+56 passed in 0.12s
+
+Step 2: + tests/test_task_service_integration.py
+Name                          Stmts   Miss Branch BrPart  Cover   Missing
+-------------------------------------------------------------------------
+src/__init__.py                   0      0      0      0   100%
+src/notification_service.py      37     25     12      0    24%   39-44, 53-55, 66-70, 74-90
+src/task.py                     109      0     38      0   100%
+src/task_repository.py           30      2      2      0    94%   75-76
+src/task_service.py             116      9     42      3    92%   191, 193, 195, 227-229, 236-238
+-------------------------------------------------------------------------
+TOTAL                           292     36     94      3    87%
+90 passed in 0.17s
+
+Step 3: + tests/test_mocking.py
+Name                          Stmts   Miss Branch BrPart  Cover   Missing
+-------------------------------------------------------------------------
+src/__init__.py                   0      0      0      0   100%
+src/notification_service.py      37      7     12      2    73%   40, 54, 66-70
+src/task.py                     109      0     38      0   100%
+src/task_repository.py           30      2      2      0    94%   75-76
+src/task_service.py             116      2     42      2    97%   193, 195
+-------------------------------------------------------------------------
+TOTAL                           292     11     94      4    95%
+115 passed in 0.16s
+
+Step 4: + tests/test_coverage_edge_cases.py (full suite)
+Name                          Stmts   Miss Branch BrPart  Cover   Missing
+-------------------------------------------------------------------------
+src/__init__.py                   0      0      0      0   100%
+src/notification_service.py      37      0     12      0   100%
+src/task.py                     109      0     38      0   100%
+src/task_repository.py           30      0      2      0   100%
+src/task_service.py             116      0     42      0   100%
+-------------------------------------------------------------------------
+TOTAL                           292      0     94      0   100%
+155 passed in 0.20s
